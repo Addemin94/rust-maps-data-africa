@@ -1,0 +1,670 @@
+{
+  "binaries": "latest",
+  "pipeline_suffix": "r2",
+  "data_repo": "Addemin94/rust-maps-data-africa",
+  "hub_repo": "Addemin94/rust-maps-data",
+  "sources": [
+    {
+      "name": "openstreetmap.fr",
+      "region_key": "osmfr",
+      "pbf": "https://download.openstreetmap.fr/extracts/{path}-latest.osm.pbf",
+      "md5": null,
+      "state": "https://download.openstreetmap.fr/extracts/{path}.state.txt",
+      "poly": "https://download.openstreetmap.fr/polygons/{path}.poly"
+    },
+    {
+      "name": "openstreetmap.fr-parent",
+      "region_key": "osmfr_parent",
+      "pbf": "https://download.openstreetmap.fr/extracts/{path}-latest.osm.pbf",
+      "md5": null,
+      "state": "https://download.openstreetmap.fr/extracts/{path}.state.txt",
+      "poly": null
+    }
+  ],
+  "keep_releases_per_region": 2,
+  "patches": {
+    "enabled": true,
+    "bases": 2,
+    "epoch_max_days": 28,
+    "state_release": "builder-state",
+    "hourly": true,
+    "levels": [
+      24
+    ],
+    "epoch_edge": false,
+    "keep_patch_days": 28,
+    "resync_days": 35,
+    "note": "rust-maps builder: every build of an epoch is encoded against the previous build's epoch and ships patches from the previous build and the last daily anchor (levels [24]: the first build of each UTC day is a daily anchor with full files); a fresh epoch after epoch_max_days or a pipeline_version change. hourly: every run (6 h cron) rolls each region forward with the planet's hourly diffs (`replication`, downloaded once per run), clipped to the region's extract polygon (builder --poly); the OSM state (the PBF, saved by each daily anchor; the builds in between re-apply the run's cached planet diffs since) lives in `state_release`; an extract (openstreetmap.fr) only for the first build or a resync every resync_days (35); nodes the OSM API budget left out at the edge stay pending and later anchors ask for them; regions without an osm.fr extract are cut from its europe extract by bases.yml (never re-downloaded automatically).",
+    "replication": "https://planet.openstreetmap.org/replication/hour",
+    "api_budget_per_run": 500,
+    "api_budget_per_region": 6
+  },
+  "keep_binary_releases": 5,
+  "cut_sets": {},
+  "regions": [
+    {
+      "id": "algeria",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/algeria.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "angola",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/angola.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "benin",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/benin.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "botswana",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/botswana.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "burkina-faso",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/burkina-faso.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "burundi",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/burundi.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "cameroon",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/cameroon.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "cape-verde",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/cape-verde.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "central-african-republic",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/central-african-republic.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "chad",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/chad.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "comoros",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/comoros.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "congo-brazzaville",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/congo-brazzaville.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "congo-kinshasa",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/congo-kinshasa.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "djibouti",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/djibouti.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "egypt",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/egypt.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1,
+      "test_route": {
+        "from": [
+          30.0444,
+          31.2357
+        ],
+        "to": [
+          31.2001,
+          29.9187
+        ],
+        "profile": "car"
+      }
+    },
+    {
+      "id": "equatorial-guinea",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/equatorial-guinea.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "eritrea",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/eritrea.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "eswatini",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/eswatini.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "ethiopia",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/ethiopia.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "gabon",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/gabon.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "gambia",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/gambia.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "ghana",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/ghana.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "guinea-bissau",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/guinea-bissau.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "guinea",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/guinea.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "ivory-coast",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/ivory-coast.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "kenya",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/kenya.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1,
+      "test_route": {
+        "from": [
+          -1.2921,
+          36.8219
+        ],
+        "to": [
+          -0.3031,
+          36.08
+        ],
+        "profile": "car"
+      }
+    },
+    {
+      "id": "lesotho",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/lesotho.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "liberia",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/liberia.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "libya",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/libya.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "madagascar",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/madagascar.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "malawi",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/malawi.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "mali",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/mali.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "mauritania",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/mauritania.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "mauritius",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/mauritius.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "mayotte",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/mayotte.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "morocco",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/morocco.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "mozambique",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/mozambique.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "namibia",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/namibia.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "niger",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/niger.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "nigeria",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/nigeria.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1,
+      "test_route": {
+        "from": [
+          6.5244,
+          3.3792
+        ],
+        "to": [
+          7.3775,
+          3.947
+        ],
+        "profile": "car"
+      }
+    },
+    {
+      "id": "reunion",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/reunion.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "rwanda",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/rwanda.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "saint-helena",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/saint-helena.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "sao-tome-and-principe",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/sao-tome-and-principe.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "senegal",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/senegal.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "seychelles",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/seychelles.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "sierra-leone",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/sierra-leone.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "somalia",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/somalia.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "south-africa",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/south-africa.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1,
+      "test_route": {
+        "from": [
+          -26.2041,
+          28.0473
+        ],
+        "to": [
+          -25.7479,
+          28.2293
+        ],
+        "profile": "car"
+      }
+    },
+    {
+      "id": "south-sudan",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/south-sudan.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "sudan",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/sudan.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "tanzania",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/tanzania.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "togo",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/togo.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "tunisia",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/tunisia.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "uganda",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/uganda.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "western-sahara",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/western-sahara.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "zambia",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/zambia.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    },
+    {
+      "id": "zimbabwe",
+      "osmfr_parent": "africa",
+      "poly": "pipeline/polys/zimbabwe.geojson",
+      "sources": [
+        "openstreetmap.fr-parent"
+      ],
+      "enabled": true,
+      "tolerance": 1
+    }
+  ]
+}
