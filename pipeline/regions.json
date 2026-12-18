@@ -50,7 +50,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 312
     },
     {
       "id": "angola",
@@ -110,7 +111,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 236
     },
     {
       "id": "cape-verde",
@@ -130,7 +132,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 101
     },
     {
       "id": "chad",
@@ -140,7 +143,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 145
     },
     {
       "id": "comoros",
@@ -170,7 +174,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 457
     },
     {
       "id": "djibouti",
@@ -191,6 +196,7 @@
       ],
       "enabled": true,
       "tolerance": 1,
+      "size_mb": 196,
       "test_route": {
         "from": [
           30.0444,
@@ -241,7 +247,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 149
     },
     {
       "id": "gabon",
@@ -271,7 +278,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 129
     },
     {
       "id": "guinea-bissau",
@@ -291,7 +299,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 122
     },
     {
       "id": "ivory-coast",
@@ -312,6 +321,7 @@
       ],
       "enabled": true,
       "tolerance": 1,
+      "size_mb": 378,
       "test_route": {
         "from": [
           -1.2921,
@@ -332,7 +342,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 134
     },
     {
       "id": "liberia",
@@ -362,7 +373,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 401
     },
     {
       "id": "malawi",
@@ -372,7 +384,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 174
     },
     {
       "id": "mali",
@@ -382,7 +395,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 180
     },
     {
       "id": "mauritania",
@@ -422,7 +436,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 265
     },
     {
       "id": "mozambique",
@@ -432,7 +447,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 279
     },
     {
       "id": "namibia",
@@ -463,6 +479,7 @@
       ],
       "enabled": true,
       "tolerance": 1,
+      "size_mb": 757,
       "test_route": {
         "from": [
           6.5244,
@@ -564,6 +581,7 @@
       ],
       "enabled": true,
       "tolerance": 1,
+      "size_mb": 591,
       "test_route": {
         "from": [
           -26.2041,
@@ -584,7 +602,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 143
     },
     {
       "id": "sudan",
@@ -594,7 +613,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 205
     },
     {
       "id": "tanzania",
@@ -604,7 +624,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 763
     },
     {
       "id": "togo",
@@ -634,7 +655,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 392
     },
     {
       "id": "western-sahara",
@@ -654,7 +676,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 272
     },
     {
       "id": "zimbabwe",
@@ -664,7 +687,8 @@
         "openstreetmap.fr-parent"
       ],
       "enabled": true,
-      "tolerance": 1
+      "tolerance": 1,
+      "size_mb": 191
     }
   ]
 }
