@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:32:29Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "niger.1m.hxb",
+      "sha256": "c2375fe9a461f69b3a012ed1694bb29681ca39c2d55bf63a1310bd1561bcdfba",
+      "size": 21552237
+     },
+     {
+      "name": "niger.route",
+      "sha256": "1f4070ff1a306b7eba269485b94c188b38fbfebfdbf49b93a330a5366cb5fbc8",
+      "size": 8395864
+     },
+     {
+      "name": "niger.areas",
+      "sha256": "041a4dcf1478ad269cd881418c918822f8d17cf87b05f052af90c0a0ecf144ab",
+      "size": 9005
+     },
+     {
+      "name": "niger.search",
+      "sha256": "3cf63e499a0f9ed25de243c6b6248c6f96e63833f075463f77bb0d33b0a00c89",
+      "size": 2076442
+     },
+     {
+      "name": "niger.coverage.geojson",
+      "sha256": "875b896673df49e3fb75f8bb018983578f7b10cc970be9548d8fc900b035f963",
+      "size": 3685
+     }
+    ],
+    "name": "niger.tar.zst",
+    "sha256": "5a0edcceb440006787aa4f8e51dbad71bd3488cc6940034114a8b32dcdd2eab9",
+    "size": 28573436
+   },
+   "epoch": "5207269c54fc10cc",
+   "epoch_started": "2026-12-21T08:32:29Z",
+   "files": {
+    "areas": {
+     "name": "niger.areas",
+     "sha256": "041a4dcf1478ad269cd881418c918822f8d17cf87b05f052af90c0a0ecf144ab",
+     "size": 9005
+    },
+    "hxb": {
+     "name": "niger.1m.hxb",
+     "sha256": "c2375fe9a461f69b3a012ed1694bb29681ca39c2d55bf63a1310bd1561bcdfba",
+     "size": 21552237
+    },
+    "route": {
+     "name": "niger.route",
+     "sha256": "1f4070ff1a306b7eba269485b94c188b38fbfebfdbf49b93a330a5366cb5fbc8",
+     "size": 8395864
+    },
+    "search": {
+     "name": "niger.search",
+     "sha256": "3cf63e499a0f9ed25de243c6b6248c6f96e63833f075463f77bb0d33b0a00c89",
+     "size": 2076442
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "niger",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "5207269c54fc10cc",
+ "region": "niger",
+ "schema": 1
+}
