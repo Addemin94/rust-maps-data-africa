@@ -67,6 +67,80 @@
    "sequenceNumber": 125113,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-21T08:00:00Z"
+  },
+  {
+   "build": "20261221T1900Z",
+   "built": "2026-12-21T19:14:40Z",
+   "epoch": "1ecf300a64661e88",
+   "epoch_started": "2026-12-21T08:19:00Z",
+   "files": {
+    "areas": {
+     "name": "algeria.areas",
+     "sha256": "010b8933fdd1b72c444442b6ab7c09683d0440fdb8f4716e14bfdfbe704e7a55",
+     "size": 150627
+    },
+    "hxb": {
+     "logical_sha256": "d191712a0805576fb27b24550354fe815dc9bd761dbf9fdec057495023988ac9",
+     "name": "algeria.1m.hxb",
+     "sha256": "1713460ef58af6f420e472f018c1c5854d09295a8e736bfae475fdd072c1726a",
+     "size": 65816950
+    },
+    "route": {
+     "name": "algeria.route",
+     "sha256": "09065ae62884d2af09b7040076f86facdb7511eec7c9779d1ef4fcfedbc14c2a",
+     "size": 24097920
+    },
+    "search": {
+     "name": "algeria.search",
+     "sha256": "bdc4827293ea81501c8ed4789dda0a49c86f103baec30b4935121cfcdd686ac1",
+     "size": 11862396
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "67158df1601955141d2fb9f6f086987dd0245b171c2e040d0a631a9773e5d671",
+      "from": "20261221T0800Z",
+      "name": "algeria.20261221T1900Z.areas.from-67158df16019.patch",
+      "sha256": "e343b9ae70ba5c361ff60e2a4820446326387b986565238d7b3abc3fc7253f1f",
+      "size": 217
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "eb0353e1282f214e3601e4d7e7bba7813d0d5369161116a1e73aacddc1f83fd1",
+      "from": "20261221T0800Z",
+      "name": "algeria.20261221T1900Z.1m.from-eb0353e1282f.patch",
+      "sha256": "3c1c64fbfcac56762faf1769fa5d4bb9b9f275a7e6c487c2b2ece4434388280f",
+      "size": 421474
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "039546e56bee8c0b6fdf2fc1e7b09acd4627737ae72651fe34b3fb13683557b5",
+      "from": "20261221T0800Z",
+      "name": "algeria.20261221T1900Z.route.from-039546e56bee.patch",
+      "sha256": "3d9b03504271a3066bbea669fadea1f9eb2c9a6950709e62f5900e09fc6680e2",
+      "size": 36841
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "fb4e68b885d14829fdcdfde7bfc2f74c4d2e424289892d4f0946d47d49ed2268",
+      "from": "20261221T0800Z",
+      "name": "algeria.20261221T1900Z.search.from-fb4e68b885d1.patch",
+      "sha256": "ec058fd4bf789a40c0d8a29ba2ecee9c37d8525f09968a663c0b32cf901619d9",
+      "size": 1995
+     }
+    ]
+   },
+   "region": "algeria",
+   "release": "patches-2026-12-21",
+   "sequenceNumber": 125124,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T19:00:00Z"
   }
  ],
  "day": "20261221",
