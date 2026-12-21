@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:30:28Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "tunisia.1m.hxb",
+      "sha256": "aaa52cf801b3b4539c2d8d220508a5f4657d5cff70461d3e8429647a5a78bb65",
+      "size": 17742520
+     },
+     {
+      "name": "tunisia.route",
+      "sha256": "731f6d45875f367b2445d2726f3df864246885aed39ef07c8dbd4b4e66c34694",
+      "size": 13233856
+     },
+     {
+      "name": "tunisia.areas",
+      "sha256": "7aa1c90832d28f651dc6be995610711447420a63df3c13fde8419545bef204ac",
+      "size": 140299
+     },
+     {
+      "name": "tunisia.search",
+      "sha256": "12558cef93cce52bc14d8e292f0ce605d5a7e6e883e37e2ca32beb11eab37b8e",
+      "size": 4253851
+     },
+     {
+      "name": "tunisia.coverage.geojson",
+      "sha256": "19bd3c5a22a9c5a4d1bb8b0835198fc0c5cc88efbb19ea515206e7cf4f732d2b",
+      "size": 6376
+     }
+    ],
+    "name": "tunisia.tar.zst",
+    "sha256": "33b850b4c573a573c1cca80e38fd2510b15befa27af5acaa070534e578106b28",
+    "size": 27565464
+   },
+   "epoch": "2a2b44d649fd7d32",
+   "epoch_started": "2026-12-21T08:30:28Z",
+   "files": {
+    "areas": {
+     "name": "tunisia.areas",
+     "sha256": "7aa1c90832d28f651dc6be995610711447420a63df3c13fde8419545bef204ac",
+     "size": 140299
+    },
+    "hxb": {
+     "name": "tunisia.1m.hxb",
+     "sha256": "aaa52cf801b3b4539c2d8d220508a5f4657d5cff70461d3e8429647a5a78bb65",
+     "size": 17742520
+    },
+    "route": {
+     "name": "tunisia.route",
+     "sha256": "731f6d45875f367b2445d2726f3df864246885aed39ef07c8dbd4b4e66c34694",
+     "size": 13233856
+    },
+    "search": {
+     "name": "tunisia.search",
+     "sha256": "12558cef93cce52bc14d8e292f0ce605d5a7e6e883e37e2ca32beb11eab37b8e",
+     "size": 4253851
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "tunisia",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "2a2b44d649fd7d32",
+ "region": "tunisia",
+ "schema": 1
+}
