@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:33:18Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "libya.1m.hxb",
+      "sha256": "66da46547c3d97c6962313ab931d22467f7d9467417eafb740fee060ee530f0e",
+      "size": 19682179
+     },
+     {
+      "name": "libya.route",
+      "sha256": "5da0c4c92bf18552d8cc74da3086e2ad90fcd8833c5e6161d58927e22939e1e2",
+      "size": 9437064
+     },
+     {
+      "name": "libya.areas",
+      "sha256": "8a9a7935f1db653d44969043d3414529efbe9b18a55d9d0b5ca5a1e42991a373",
+      "size": 1754
+     },
+     {
+      "name": "libya.search",
+      "sha256": "64f06fab7c4ee21364930919b4d70ce4bd4c93206847648d6645672015a8600d",
+      "size": 3602184
+     },
+     {
+      "name": "libya.coverage.geojson",
+      "sha256": "ba604c93b53b9e588790b50fddd2d9dac1e96d503d800a73021f176f9a358ab4",
+      "size": 44908
+     }
+    ],
+    "name": "libya.tar.zst",
+    "sha256": "17ceb1317d448bd6f7924bb8e9a56c3d451d18e1d65a1ea00a81ec0a59e80997",
+    "size": 27599948
+   },
+   "epoch": "c4619f27128fd391",
+   "epoch_started": "2026-12-21T08:33:18Z",
+   "files": {
+    "areas": {
+     "name": "libya.areas",
+     "sha256": "8a9a7935f1db653d44969043d3414529efbe9b18a55d9d0b5ca5a1e42991a373",
+     "size": 1754
+    },
+    "hxb": {
+     "name": "libya.1m.hxb",
+     "sha256": "66da46547c3d97c6962313ab931d22467f7d9467417eafb740fee060ee530f0e",
+     "size": 19682179
+    },
+    "route": {
+     "name": "libya.route",
+     "sha256": "5da0c4c92bf18552d8cc74da3086e2ad90fcd8833c5e6161d58927e22939e1e2",
+     "size": 9437064
+    },
+    "search": {
+     "name": "libya.search",
+     "sha256": "64f06fab7c4ee21364930919b4d70ce4bd4c93206847648d6645672015a8600d",
+     "size": 3602184
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "libya",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "c4619f27128fd391",
+ "region": "libya",
+ "schema": 1
+}
