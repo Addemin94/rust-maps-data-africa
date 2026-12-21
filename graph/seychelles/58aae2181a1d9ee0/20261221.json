@@ -67,6 +67,80 @@
    "sequenceNumber": 125113,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-21T08:00:00Z"
+  },
+  {
+   "build": "20261221T1900Z",
+   "built": "2026-12-21T19:22:59Z",
+   "epoch": "58aae2181a1d9ee0",
+   "epoch_started": "2026-12-21T08:42:12Z",
+   "files": {
+    "areas": {
+     "name": "seychelles.areas",
+     "sha256": "8640fe5d0a2ae1ca9f5dbe8ba83938cc503e65a2b617f74ecaac6c78922532c7",
+     "size": 2464
+    },
+    "hxb": {
+     "logical_sha256": "7881351eb55dea546330cab82ff833b66b0d801e5e0ca541ede6edd03980f286",
+     "name": "seychelles.1m.hxb",
+     "sha256": "9a6e947eeeb2d4b1d698af692c55a536867f449fce4bb86ac70091dac9ef2e30",
+     "size": 731952
+    },
+    "route": {
+     "name": "seychelles.route",
+     "sha256": "eeab1ca235ef7e66fa3ec34731ccd83a1454db15e8d00939138f7cc0f384566f",
+     "size": 79136
+    },
+    "search": {
+     "name": "seychelles.search",
+     "sha256": "a2ba9585854495023b7c7c8268457382c7e82267f6c03d6a24a9e77ae77893f3",
+     "size": 186905
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "c047c8e878420fa8db37e86e9c4aa1f8d5a26bd3f44b6a9a517e4f5da2bfcb17",
+      "from": "20261221T0800Z",
+      "name": "seychelles.20261221T1900Z.areas.from-c047c8e87842.patch",
+      "sha256": "95815aa477adba00cc890f30dcbed345e1059e88e282200360dd4d74a72d09b9",
+      "size": 120
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "d422d2cffa4b848d9986492573c032c71ba56740f466df8fab2989b7111647ad",
+      "from": "20261221T0800Z",
+      "name": "seychelles.20261221T1900Z.1m.from-d422d2cffa4b.patch",
+      "sha256": "9ec55a814260e816c56afef811f1363c511a053ecb378037a26559b0239b19e1",
+      "size": 27833
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "23a5b9b8f1f15f3ed33dabd881a80953f4a421be6597dfa4a0ced711677728ac",
+      "from": "20261221T0800Z",
+      "name": "seychelles.20261221T1900Z.route.from-23a5b9b8f1f1.patch",
+      "sha256": "372b1dbe5748a8d48b7be7dc90926f2323e9b571861443fde0656718904aa062",
+      "size": 1506
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "a4d92b1b639f4013b3c4ecead46b9fbb08ba342afdc31f6d88f1648e73e6984c",
+      "from": "20261221T0800Z",
+      "name": "seychelles.20261221T1900Z.search.from-a4d92b1b639f.patch",
+      "sha256": "f92392ca7407ced09487f7719e689c3ef9fd3a9b88155fce85a071ae5782556b",
+      "size": 619
+     }
+    ]
+   },
+   "region": "seychelles",
+   "release": "patches-2026-12-21",
+   "sequenceNumber": 125124,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T19:00:00Z"
   }
  ],
  "day": "20261221",
