@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:22:17Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "sudan.1m.hxb",
+      "sha256": "078819748af3d22bf3b38a930c516a794aaa8d71651f2b267865ba13d0abc7a7",
+      "size": 55502318
+     },
+     {
+      "name": "sudan.route",
+      "sha256": "fd6f52df8180784370e033b0d45ed55c8c49f59389ca62f758769ed3c91f72c4",
+      "size": 22782712
+     },
+     {
+      "name": "sudan.areas",
+      "sha256": "75fe4fab6c7e8db08073ad5a0d29b0b41648a179f4b54654f748cd646e3d7666",
+      "size": 17265
+     },
+     {
+      "name": "sudan.search",
+      "sha256": "2d99816836dd62f3969401aa95594cb9ce7d15d291fbd069195861258e8fccbd",
+      "size": 3415744
+     },
+     {
+      "name": "sudan.coverage.geojson",
+      "sha256": "dd922dcc4229d5a49d17eb85ba5809dbbf6847712a89c707ac5167b134f04e98",
+      "size": 7138
+     }
+    ],
+    "name": "sudan.tar.zst",
+    "sha256": "a945f9634990c65a54a7b5d25593df42e57a20b420ff554eedd1f3753a1f060a",
+    "size": 70648735
+   },
+   "epoch": "285f6c74e3f87deb",
+   "epoch_started": "2026-12-21T08:22:17Z",
+   "files": {
+    "areas": {
+     "name": "sudan.areas",
+     "sha256": "75fe4fab6c7e8db08073ad5a0d29b0b41648a179f4b54654f748cd646e3d7666",
+     "size": 17265
+    },
+    "hxb": {
+     "name": "sudan.1m.hxb",
+     "sha256": "078819748af3d22bf3b38a930c516a794aaa8d71651f2b267865ba13d0abc7a7",
+     "size": 55502318
+    },
+    "route": {
+     "name": "sudan.route",
+     "sha256": "fd6f52df8180784370e033b0d45ed55c8c49f59389ca62f758769ed3c91f72c4",
+     "size": 22782712
+    },
+    "search": {
+     "name": "sudan.search",
+     "sha256": "2d99816836dd62f3969401aa95594cb9ce7d15d291fbd069195861258e8fccbd",
+     "size": 3415744
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "sudan",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "285f6c74e3f87deb",
+ "region": "sudan",
+ "schema": 1
+}
