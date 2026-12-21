@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:31:16Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "angola.1m.hxb",
+      "sha256": "db0ae65c545b839a06f8c9dcc3726c3e40d9a0c093cdcb851a506cb98c9f5144",
+      "size": 23464553
+     },
+     {
+      "name": "angola.route",
+      "sha256": "a6fdb4e6ec75b463409338fd2370936d8f0f8e030db113fd04a911caa5c42d19",
+      "size": 9808016
+     },
+     {
+      "name": "angola.areas",
+      "sha256": "8c1807ee0b9fd3bb04ed5d5ee13d637eb14ce7bc92f6fc82bacc5e1a8a0e0605",
+      "size": 8274
+     },
+     {
+      "name": "angola.search",
+      "sha256": "13f7327ff4ce1304960f3c55b55b4837dac096453195499353dd9aae5fe150b2",
+      "size": 2052144
+     },
+     {
+      "name": "angola.coverage.geojson",
+      "sha256": "851936fe5f2f8f72bb732a79715697f749b6a35e2d2151b421805871c10c5e2d",
+      "size": 11420
+     }
+    ],
+    "name": "angola.tar.zst",
+    "sha256": "d50e123fef17547830652a9713a394417afb100334678e02d4b6ee409ea0a281",
+    "size": 31131101
+   },
+   "epoch": "0ec881934851c672",
+   "epoch_started": "2026-12-21T08:31:16Z",
+   "files": {
+    "areas": {
+     "name": "angola.areas",
+     "sha256": "8c1807ee0b9fd3bb04ed5d5ee13d637eb14ce7bc92f6fc82bacc5e1a8a0e0605",
+     "size": 8274
+    },
+    "hxb": {
+     "name": "angola.1m.hxb",
+     "sha256": "db0ae65c545b839a06f8c9dcc3726c3e40d9a0c093cdcb851a506cb98c9f5144",
+     "size": 23464553
+    },
+    "route": {
+     "name": "angola.route",
+     "sha256": "a6fdb4e6ec75b463409338fd2370936d8f0f8e030db113fd04a911caa5c42d19",
+     "size": 9808016
+    },
+    "search": {
+     "name": "angola.search",
+     "sha256": "13f7327ff4ce1304960f3c55b55b4837dac096453195499353dd9aae5fe150b2",
+     "size": 2052144
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "angola",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "0ec881934851c672",
+ "region": "angola",
+ "schema": 1
+}
