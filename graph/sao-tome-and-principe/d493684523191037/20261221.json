@@ -67,6 +67,80 @@
    "sequenceNumber": 125113,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-21T08:00:00Z"
+  },
+  {
+   "build": "20261221T1900Z",
+   "built": "2026-12-21T19:23:01Z",
+   "epoch": "d493684523191037",
+   "epoch_started": "2026-12-21T08:43:55Z",
+   "files": {
+    "areas": {
+     "name": "sao-tome-and-principe.areas",
+     "sha256": "60eb187f2f51c20d17fd198d22489f001ff5fa607d6b82109d6c797c3bd425d4",
+     "size": 2262
+    },
+    "hxb": {
+     "logical_sha256": "9001d77b8881d558cf2f9634fb44a7955fe5d7c6a3458e8458f8f87a6457c26e",
+     "name": "sao-tome-and-principe.1m.hxb",
+     "sha256": "653e8d0a225101ad3a0879ff574f9a485044de53d6a6f19352b1d30b9e83f2b7",
+     "size": 429775
+    },
+    "route": {
+     "name": "sao-tome-and-principe.route",
+     "sha256": "4ec5e32ff97b87b933031e8fbee453a3597285e84c42bb6cbf22061ed8e6eb1f",
+     "size": 58368
+    },
+    "search": {
+     "name": "sao-tome-and-principe.search",
+     "sha256": "5cef54cedc8580504881aeeccec7eb3d3b04810b70af6bdf27d8a8bc47f0b94e",
+     "size": 93318
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "6c63d56ce4ef07bed809ec2cb0fd7ce007ebaa61226321a3ed8e620709613961",
+      "from": "20261221T0800Z",
+      "name": "sao-tome-and-principe.20261221T1900Z.areas.from-6c63d56ce4ef.patch",
+      "sha256": "057ba21c626f703533b025ef3bb79de97ae1879e76778c34b181097e5bf8b1aa",
+      "size": 120
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "011493a7d1341bb64705854bcf8f23b773c6ea15ec6250d2520e3aa73aef9ad2",
+      "from": "20261221T0800Z",
+      "name": "sao-tome-and-principe.20261221T1900Z.1m.from-011493a7d134.patch",
+      "sha256": "38425578c1ba8cb5608f6ebf570ba2151d0b59beab343c8010787f39be8073d7",
+      "size": 4569
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "5f0abd8b6ee1439dce3dc04e01561c3dafdd650fcfc7bfcc270f9b5e11e9e0ed",
+      "from": "20261221T0800Z",
+      "name": "sao-tome-and-principe.20261221T1900Z.route.from-5f0abd8b6ee1.patch",
+      "sha256": "3ae6bb18ee2d527e37d761d4faa388f8e939a9ef265beff958be4f1f671e9380",
+      "size": 1495
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "e96c009983c204ec4e9ec76cdbdfa40ef40a2654979b0fc092f4ab9b98246178",
+      "from": "20261221T0800Z",
+      "name": "sao-tome-and-principe.20261221T1900Z.search.from-e96c009983c2.patch",
+      "sha256": "720074669799a3a880d3f1791174d76f71ef94b908c294ca15f37d57be4658f8",
+      "size": 587
+     }
+    ]
+   },
+   "region": "sao-tome-and-principe",
+   "release": "patches-2026-12-21",
+   "sequenceNumber": 125124,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T19:00:00Z"
   }
  ],
  "day": "20261221",
