@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:37:06Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "liberia.1m.hxb",
+      "sha256": "75793d76265902e3829b70a39854d44b41ef410bf7142e49ddd71993d6eee56a",
+      "size": 8895851
+     },
+     {
+      "name": "liberia.route",
+      "sha256": "636f6eced8edd4da85678e070de3c4082addc78f8160cc6e23b01ddce9584dca",
+      "size": 1493456
+     },
+     {
+      "name": "liberia.areas",
+      "sha256": "e620243b6b80730455e3d351b62147c7477f98d875e7b6b038b4bcd8e2d52ee5",
+      "size": 19233
+     },
+     {
+      "name": "liberia.search",
+      "sha256": "042c9ee7742d52af96bb08fd5e2e909f5d0cea35952b92f37e182f446eb42b9a",
+      "size": 1486632
+     },
+     {
+      "name": "liberia.coverage.geojson",
+      "sha256": "e71046263df63d7f0a1c3dc5571e05b52e3d6a6b0a23a85cc7c40e1dc67d2ffe",
+      "size": 46128
+     }
+    ],
+    "name": "liberia.tar.zst",
+    "sha256": "82eeea37f1186710ac886c5100620f2bc4d171140785f87d2a8d4085f3de32db",
+    "size": 10579064
+   },
+   "epoch": "f3c1230523cc9dec",
+   "epoch_started": "2026-12-21T08:37:06Z",
+   "files": {
+    "areas": {
+     "name": "liberia.areas",
+     "sha256": "e620243b6b80730455e3d351b62147c7477f98d875e7b6b038b4bcd8e2d52ee5",
+     "size": 19233
+    },
+    "hxb": {
+     "name": "liberia.1m.hxb",
+     "sha256": "75793d76265902e3829b70a39854d44b41ef410bf7142e49ddd71993d6eee56a",
+     "size": 8895851
+    },
+    "route": {
+     "name": "liberia.route",
+     "sha256": "636f6eced8edd4da85678e070de3c4082addc78f8160cc6e23b01ddce9584dca",
+     "size": 1493456
+    },
+    "search": {
+     "name": "liberia.search",
+     "sha256": "042c9ee7742d52af96bb08fd5e2e909f5d0cea35952b92f37e182f446eb42b9a",
+     "size": 1486632
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "liberia",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "f3c1230523cc9dec",
+ "region": "liberia",
+ "schema": 1
+}
