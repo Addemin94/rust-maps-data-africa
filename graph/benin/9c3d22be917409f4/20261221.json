@@ -67,6 +67,80 @@
    "sequenceNumber": 125113,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-21T08:00:00Z"
+  },
+  {
+   "build": "20261221T1900Z",
+   "built": "2026-12-21T19:20:36Z",
+   "epoch": "9c3d22be917409f4",
+   "epoch_started": "2026-12-21T08:34:50Z",
+   "files": {
+    "areas": {
+     "name": "benin.areas",
+     "sha256": "d4176651a00c6a55162fe74fc20994fddfefcfcea0ebd811a4d40a33a4b556e6",
+     "size": 9607
+    },
+    "hxb": {
+     "logical_sha256": "d22cabcd202f951fe4d175d81972299de92e2aaeee7d5cc510bddd86e3f72e80",
+     "name": "benin.1m.hxb",
+     "sha256": "510a9e559c98452831432ecaf1aab5905f50c9cecd9323e1922e9e20a0209d91",
+     "size": 12259843
+    },
+    "route": {
+     "name": "benin.route",
+     "sha256": "90984611d85e05cc5ce042704cfb731269f6c9be34a60fb7b90faeb474b3d8ad",
+     "size": 4079688
+    },
+    "search": {
+     "name": "benin.search",
+     "sha256": "64f203a51511c5345228b0a453b737c8b48b199834a9f034a7c04dc75d1b1afd",
+     "size": 1996086
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "f624510f1b53b6052fb16a71ac0dd686dd223f5f7b38df66d570f9aa2049cd7e",
+      "from": "20261221T0800Z",
+      "name": "benin.20261221T1900Z.areas.from-f624510f1b53.patch",
+      "sha256": "50fff73f7b1793eff203504f8c426805405be3b4ce41ff871bb6968bddd1266d",
+      "size": 122
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "e307434521c9a486cc3cfaf1c54b5e91eb9fef8f5793dfdeedecaf46c7df898c",
+      "from": "20261221T0800Z",
+      "name": "benin.20261221T1900Z.1m.from-e307434521c9.patch",
+      "sha256": "c468847f16a99827879988cec94831c5a4d79e93035f800c88142e7fd2aa6b14",
+      "size": 56337
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "7d010840fe91a51596474536f937508449f6af26ab7a79b1f6e38ba11f192085",
+      "from": "20261221T0800Z",
+      "name": "benin.20261221T1900Z.route.from-7d010840fe91.patch",
+      "sha256": "7e4fdb04aacda48011c805fc210a2a58187449d0aa2c0fa2c86a50828c524d09",
+      "size": 2481
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "8da669d1e0837438db5060330a2ebfb191603aadbc9cc65ba3f9649219de24ff",
+      "from": "20261221T0800Z",
+      "name": "benin.20261221T1900Z.search.from-8da669d1e083.patch",
+      "sha256": "8a4ee7cb1ff8335be5966429ada9ce70258c0216ea2d7cb72ad4101264ee99cb",
+      "size": 596
+     }
+    ]
+   },
+   "region": "benin",
+   "release": "patches-2026-12-21",
+   "sequenceNumber": 125124,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T19:00:00Z"
   }
  ],
  "day": "20261221",
