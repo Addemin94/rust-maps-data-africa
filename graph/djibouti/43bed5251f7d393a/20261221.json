@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:41:58Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "djibouti.1m.hxb",
+      "sha256": "ff279aba9ebe80e601fcc66669bda4d4608336611ff3f8a5eb2b2bce1381e368",
+      "size": 1938141
+     },
+     {
+      "name": "djibouti.route",
+      "sha256": "30878f839550c6073213feedabd700150bb63881b1afa206ec316d4b8b4a4bdc",
+      "size": 307488
+     },
+     {
+      "name": "djibouti.areas",
+      "sha256": "b5bedd157e0b6cdabcbfd34e323fd641cb79d245581d44db69bc4629234666bb",
+      "size": 1569
+     },
+     {
+      "name": "djibouti.search",
+      "sha256": "d39fc6ff3e6a00e21426df71efb48cd6afdbeac4f061c9fbe6a63d310db99f3b",
+      "size": 320175
+     },
+     {
+      "name": "djibouti.coverage.geojson",
+      "sha256": "02c0322d83b1c02a7b44bbcb36162db657173a06b725ff705fbea9f1184c06de",
+      "size": 1938
+     }
+    ],
+    "name": "djibouti.tar.zst",
+    "sha256": "8d4394fe0e88106e5b181d2d0c203be0c2b6099e2bfe7f5daeb23d46efc6bc09",
+    "size": 2305928
+   },
+   "epoch": "43bed5251f7d393a",
+   "epoch_started": "2026-12-21T08:41:58Z",
+   "files": {
+    "areas": {
+     "name": "djibouti.areas",
+     "sha256": "b5bedd157e0b6cdabcbfd34e323fd641cb79d245581d44db69bc4629234666bb",
+     "size": 1569
+    },
+    "hxb": {
+     "name": "djibouti.1m.hxb",
+     "sha256": "ff279aba9ebe80e601fcc66669bda4d4608336611ff3f8a5eb2b2bce1381e368",
+     "size": 1938141
+    },
+    "route": {
+     "name": "djibouti.route",
+     "sha256": "30878f839550c6073213feedabd700150bb63881b1afa206ec316d4b8b4a4bdc",
+     "size": 307488
+    },
+    "search": {
+     "name": "djibouti.search",
+     "sha256": "d39fc6ff3e6a00e21426df71efb48cd6afdbeac4f061c9fbe6a63d310db99f3b",
+     "size": 320175
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "djibouti",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "43bed5251f7d393a",
+ "region": "djibouti",
+ "schema": 1
+}
