@@ -67,6 +67,80 @@
    "sequenceNumber": 125113,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-21T08:00:00Z"
+  },
+  {
+   "build": "20261221T1900Z",
+   "built": "2026-12-21T19:16:06Z",
+   "epoch": "52331c776ba21a5d",
+   "epoch_started": "2026-12-21T08:20:45Z",
+   "files": {
+    "areas": {
+     "name": "cameroon.areas",
+     "sha256": "8f67f86a7f2078d36811cd78b5d37aadc948da3baf92284e50296da43e61cce2",
+     "size": 47686
+    },
+    "hxb": {
+     "logical_sha256": "c37581d7f09e60ca133a9f4be763a26ce891b99dca441ae9c11fbab49ba8619f",
+     "name": "cameroon.1m.hxb",
+     "sha256": "68ea66e568426e413b0dbfe264f8b5d4e1e0668d108810e24c4e03ab11ddb18a",
+     "size": 67277972
+    },
+    "route": {
+     "name": "cameroon.route",
+     "sha256": "9bf8afa0a6d9e3806275074dd972756b8bd465c0e7545e2ec2fccf0ef86ec3b8",
+     "size": 8915224
+    },
+    "search": {
+     "name": "cameroon.search",
+     "sha256": "2fe8431535cdeaab46c6cdc129f9d6db3fcd43946d4fa8c837e9d7b8983ba6c7",
+     "size": 3700214
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "dc842d7b056761e9a93540cacc99a1c6b151e6db2f1b5630dbe2bf64f9ecc8da",
+      "from": "20261221T0800Z",
+      "name": "cameroon.20261221T1900Z.areas.from-dc842d7b0567.patch",
+      "sha256": "bd7b9006286596031b5997da7c7ff346b57e82586fbc7a842b9c84ded417b56c",
+      "size": 157
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "1852c7e2ef9d03ec1500679e8804e9f38b72ea6c97cb61c3e63ed383c7a7ca31",
+      "from": "20261221T0800Z",
+      "name": "cameroon.20261221T1900Z.1m.from-1852c7e2ef9d.patch",
+      "sha256": "286a49669c5b465dbeb70ada430cdbce1f9d97653a4746fcbc287f8479d70805",
+      "size": 112827
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "b6948aace407d32e1f932090b28db1ac6da4761a6a8a705d14a3a50b26330212",
+      "from": "20261221T0800Z",
+      "name": "cameroon.20261221T1900Z.route.from-b6948aace407.patch",
+      "sha256": "788602693a3951c0570f86b24f56429709d97b98a9633b8eb274c3de7146f4ba",
+      "size": 7800
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "83c7a4e81354c8d855a428fec8f0a25f2c75cde2c8e0e15b610f152d76ea6521",
+      "from": "20261221T0800Z",
+      "name": "cameroon.20261221T1900Z.search.from-83c7a4e81354.patch",
+      "sha256": "6a70bd8878e0e8bd84f3ec94611613a2866862a60fd88a1d9bcb18acd9e670cd",
+      "size": 617
+     }
+    ]
+   },
+   "region": "cameroon",
+   "release": "patches-2026-12-21",
+   "sequenceNumber": 125124,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T19:00:00Z"
   }
  ],
  "day": "20261221",
