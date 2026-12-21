@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:23:07Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "egypt.1m.hxb",
+      "sha256": "59207d1c01c30cb3925567695601d4276f9ee954797e23d81f7df44d8d93b030",
+      "size": 46961012
+     },
+     {
+      "name": "egypt.route",
+      "sha256": "5a1e7544f2332d40723e40028e23ea951e00192baf08862cb418a067c63b2058",
+      "size": 58723072
+     },
+     {
+      "name": "egypt.areas",
+      "sha256": "dba83f75e0eeda3d833cd6d600cea43873c87c7ed93f06c41cf7fec1651dc791",
+      "size": 4134
+     },
+     {
+      "name": "egypt.search",
+      "sha256": "f6e4c562e496c2a537c5d115aff7ef5d1392dca437168f1980f23ebe7d42db62",
+      "size": 47495433
+     },
+     {
+      "name": "egypt.coverage.geojson",
+      "sha256": "5e5e185835f0974903b4e24ef68c04b0c93182c34b68dc2888d9ca0c088c7f5f",
+      "size": 1066
+     }
+    ],
+    "name": "egypt.tar.zst",
+    "sha256": "c7361f40dddef3fddee61647dcb2b4bcbb8e88f3820da8cf01a11021a437bcbd",
+    "size": 105761397
+   },
+   "epoch": "33be4f06ee1fbd12",
+   "epoch_started": "2026-12-21T08:23:07Z",
+   "files": {
+    "areas": {
+     "name": "egypt.areas",
+     "sha256": "dba83f75e0eeda3d833cd6d600cea43873c87c7ed93f06c41cf7fec1651dc791",
+     "size": 4134
+    },
+    "hxb": {
+     "name": "egypt.1m.hxb",
+     "sha256": "59207d1c01c30cb3925567695601d4276f9ee954797e23d81f7df44d8d93b030",
+     "size": 46961012
+    },
+    "route": {
+     "name": "egypt.route",
+     "sha256": "5a1e7544f2332d40723e40028e23ea951e00192baf08862cb418a067c63b2058",
+     "size": 58723072
+    },
+    "search": {
+     "name": "egypt.search",
+     "sha256": "f6e4c562e496c2a537c5d115aff7ef5d1392dca437168f1980f23ebe7d42db62",
+     "size": 47495433
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "egypt",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "33be4f06ee1fbd12",
+ "region": "egypt",
+ "schema": 1
+}
