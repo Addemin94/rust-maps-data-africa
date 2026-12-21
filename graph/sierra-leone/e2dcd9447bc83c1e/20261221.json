@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:35:50Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "sierra-leone.1m.hxb",
+      "sha256": "3ce9550579ca6c9b767f751c4a8408cc7dde6268b1a64359520f898fdf6c9536",
+      "size": 11114383
+     },
+     {
+      "name": "sierra-leone.route",
+      "sha256": "6bfdeab99007808e411895323f2bd1e7e81aca00486e76a8f15e74ab8cf66665",
+      "size": 2458248
+     },
+     {
+      "name": "sierra-leone.areas",
+      "sha256": "fcf256572928e8cac04b18d4c35e9ebd553e9e39194a8ffaf730e427c443d220",
+      "size": 5492
+     },
+     {
+      "name": "sierra-leone.search",
+      "sha256": "51643e7fe7d07ccbd1280c31d98e771d988ae4b44e4986d72a0d94496f36a2f4",
+      "size": 1192579
+     },
+     {
+      "name": "sierra-leone.coverage.geojson",
+      "sha256": "8b0afd29af6e767fceb66b5d332167744a5f2e15b2718c731dfae871c6b18a6c",
+      "size": 45220
+     }
+    ],
+    "name": "sierra-leone.tar.zst",
+    "sha256": "fdcdc3b3a916c3aeba9193bca8e7084cb7f0ef72b67a3df5024237b416519e5b",
+    "size": 13458022
+   },
+   "epoch": "e2dcd9447bc83c1e",
+   "epoch_started": "2026-12-21T08:35:50Z",
+   "files": {
+    "areas": {
+     "name": "sierra-leone.areas",
+     "sha256": "fcf256572928e8cac04b18d4c35e9ebd553e9e39194a8ffaf730e427c443d220",
+     "size": 5492
+    },
+    "hxb": {
+     "name": "sierra-leone.1m.hxb",
+     "sha256": "3ce9550579ca6c9b767f751c4a8408cc7dde6268b1a64359520f898fdf6c9536",
+     "size": 11114383
+    },
+    "route": {
+     "name": "sierra-leone.route",
+     "sha256": "6bfdeab99007808e411895323f2bd1e7e81aca00486e76a8f15e74ab8cf66665",
+     "size": 2458248
+    },
+    "search": {
+     "name": "sierra-leone.search",
+     "sha256": "51643e7fe7d07ccbd1280c31d98e771d988ae4b44e4986d72a0d94496f36a2f4",
+     "size": 1192579
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "sierra-leone",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "e2dcd9447bc83c1e",
+ "region": "sierra-leone",
+ "schema": 1
+}
