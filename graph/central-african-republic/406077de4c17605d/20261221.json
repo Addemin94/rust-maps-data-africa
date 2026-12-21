@@ -67,6 +67,80 @@
    "sequenceNumber": 125113,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-21T08:00:00Z"
+  },
+  {
+   "build": "20261221T1900Z",
+   "built": "2026-12-21T19:18:43Z",
+   "epoch": "406077de4c17605d",
+   "epoch_started": "2026-12-21T08:29:26Z",
+   "files": {
+    "areas": {
+     "name": "central-african-republic.areas",
+     "sha256": "3c5d80e856b4fb1b56029c9f880d6dfcc1223190b84377c68b64f902b039b6df",
+     "size": 5480
+    },
+    "hxb": {
+     "logical_sha256": "a75572e12abd02783244ed6c4eea70a0dde6f301c996cf649d26129ea9e18bb2",
+     "name": "central-african-republic.1m.hxb",
+     "sha256": "4c373f9f1a268014a47a146379753031ee18e080cd662a255f83069dbff29ed2",
+     "size": 31659192
+    },
+    "route": {
+     "name": "central-african-republic.route",
+     "sha256": "d8dd1406379ec889e0c3e819e570e754ad32634e21205cf4df66119c7fa3aba8",
+     "size": 2973896
+    },
+    "search": {
+     "name": "central-african-republic.search",
+     "sha256": "ae77599574a8833ef4c7c27e49ba0f241d654ec21cf830eb690fa6622066e457",
+     "size": 493925
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "51550bcd417e950fede1bc7b5046c2d0bb4f82d16c0b477fad0ea42ef9604f20",
+      "from": "20261221T0800Z",
+      "name": "central-african-republic.20261221T1900Z.areas.from-51550bcd417e.patch",
+      "sha256": "2236383d3743bca50ad0d88980806e89a75f1eb969ad65ed322adbd5f9500d52",
+      "size": 122
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "10e940f9d6c5073f39dc57cfe0c3214ff41af9c0f4e56cdbccfe395682cb4f09",
+      "from": "20261221T0800Z",
+      "name": "central-african-republic.20261221T1900Z.1m.from-10e940f9d6c5.patch",
+      "sha256": "50188a57d6b69cd111bcc21a58199b34b96ce027464d078e2ee3963e62ae4513",
+      "size": 71783
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "147b2303fa99a91130296c93fbf171e83d7acf9c9f33622eada1454bd7633af9",
+      "from": "20261221T0800Z",
+      "name": "central-african-republic.20261221T1900Z.route.from-147b2303fa99.patch",
+      "sha256": "d63c743ddb467895846a03532e8efe768dbc2f6672f8edbd9fb07973b04daa52",
+      "size": 2358
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "dc72c30fa367a41d851500d06bd2f5f85ed02f188667a8443b5e38df0d57f502",
+      "from": "20261221T0800Z",
+      "name": "central-african-republic.20261221T1900Z.search.from-dc72c30fa367.patch",
+      "sha256": "89d4de3322c22b980d33191d9671b31afebd2b0629b630cd9a2c6f2a7c2027fd",
+      "size": 590
+     }
+    ]
+   },
+   "region": "central-african-republic",
+   "release": "patches-2026-12-21",
+   "sequenceNumber": 125124,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T19:00:00Z"
   }
  ],
  "day": "20261221",
