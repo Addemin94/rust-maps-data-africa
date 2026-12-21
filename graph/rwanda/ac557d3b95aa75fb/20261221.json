@@ -67,6 +67,80 @@
    "sequenceNumber": 125113,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-21T08:00:00Z"
+  },
+  {
+   "build": "20261221T1900Z",
+   "built": "2026-12-21T19:20:04Z",
+   "epoch": "ac557d3b95aa75fb",
+   "epoch_started": "2026-12-21T08:34:07Z",
+   "files": {
+    "areas": {
+     "name": "rwanda.areas",
+     "sha256": "6d48ab772b2e10ddf016bc602fda0e2a87584399f4cab071a5d52c534a75771d",
+     "size": 36176
+    },
+    "hxb": {
+     "logical_sha256": "5f5a0385d47bbbfd1667e2bb462729faab11b4e5964d071615109e6db8b1e294",
+     "name": "rwanda.1m.hxb",
+     "sha256": "7c2f3430228bad626c433e24aead96c79d4abbe14a20ef9f5c3d7108044cc097",
+     "size": 17436910
+    },
+    "route": {
+     "name": "rwanda.route",
+     "sha256": "37623de899afe806b70f5ca7ede9086b927b626856e3bfe0d0aed4fefadab165",
+     "size": 5365912
+    },
+    "search": {
+     "name": "rwanda.search",
+     "sha256": "516e08defee82ed2fcb822e83093363b303d7ea558afa6ee5bcf2076adf682ca",
+     "size": 811960
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "93ca78efd63e27c817b258768185a71fdbc587f48ca6789aa883a5f47f6ade87",
+      "from": "20261221T0800Z",
+      "name": "rwanda.20261221T1900Z.areas.from-93ca78efd63e.patch",
+      "sha256": "896914280a1faddb4c8cfc904182a7efb5c5c751c033c918c36f2977fa07db01",
+      "size": 189
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "a0bc9cc6d7bba089545a3f3d0d48bbd6967444955c6be36e0e25ecc1e6414ee5",
+      "from": "20261221T0800Z",
+      "name": "rwanda.20261221T1900Z.1m.from-a0bc9cc6d7bb.patch",
+      "sha256": "ace1ba64976c5c6b4dc1ee58f7d40d2ca54daf282b78cc8b85feb8e6b595c9c7",
+      "size": 406985
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "5eeaeadef579d726c417d20d3fbcf523f4b0ff886f7d0b0f603f74c8784d4436",
+      "from": "20261221T0800Z",
+      "name": "rwanda.20261221T1900Z.route.from-5eeaeadef579.patch",
+      "sha256": "63e369a0990600baca87e63ea344409456aae425c15dcd4c988912e86f60b938",
+      "size": 19882
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "64af18257028198ba34290b106ad5be5c3ad87ea05d9e41a0057d67e9ea09d3c",
+      "from": "20261221T0800Z",
+      "name": "rwanda.20261221T1900Z.search.from-64af18257028.patch",
+      "sha256": "68b38f96501c4d0ab119a442d94575df3d2ae3e34b92100115dd2c418806bc77",
+      "size": 1442
+     }
+    ]
+   },
+   "region": "rwanda",
+   "release": "patches-2026-12-21",
+   "sequenceNumber": 125124,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T19:00:00Z"
   }
  ],
  "day": "20261221",
