@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:29:26Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "central-african-republic.1m.hxb",
+      "sha256": "10e940f9d6c5073f39dc57cfe0c3214ff41af9c0f4e56cdbccfe395682cb4f09",
+      "size": 31658848
+     },
+     {
+      "name": "central-african-republic.route",
+      "sha256": "147b2303fa99a91130296c93fbf171e83d7acf9c9f33622eada1454bd7633af9",
+      "size": 2973896
+     },
+     {
+      "name": "central-african-republic.areas",
+      "sha256": "51550bcd417e950fede1bc7b5046c2d0bb4f82d16c0b477fad0ea42ef9604f20",
+      "size": 5480
+     },
+     {
+      "name": "central-african-republic.search",
+      "sha256": "dc72c30fa367a41d851500d06bd2f5f85ed02f188667a8443b5e38df0d57f502",
+      "size": 493925
+     },
+     {
+      "name": "central-african-republic.coverage.geojson",
+      "sha256": "ea2fe6fa3b3cf88f7be7b3a179fad7d80e3b394685e188b5d9a305ff4ce4e653",
+      "size": 9958
+     }
+    ],
+    "name": "central-african-republic.tar.zst",
+    "sha256": "02754b8a8923d0d1c9d2f070c8249dc78f76f075753ea99b0173db5e3c972f49",
+    "size": 33922898
+   },
+   "epoch": "406077de4c17605d",
+   "epoch_started": "2026-12-21T08:29:26Z",
+   "files": {
+    "areas": {
+     "name": "central-african-republic.areas",
+     "sha256": "51550bcd417e950fede1bc7b5046c2d0bb4f82d16c0b477fad0ea42ef9604f20",
+     "size": 5480
+    },
+    "hxb": {
+     "name": "central-african-republic.1m.hxb",
+     "sha256": "10e940f9d6c5073f39dc57cfe0c3214ff41af9c0f4e56cdbccfe395682cb4f09",
+     "size": 31658848
+    },
+    "route": {
+     "name": "central-african-republic.route",
+     "sha256": "147b2303fa99a91130296c93fbf171e83d7acf9c9f33622eada1454bd7633af9",
+     "size": 2973896
+    },
+    "search": {
+     "name": "central-african-republic.search",
+     "sha256": "dc72c30fa367a41d851500d06bd2f5f85ed02f188667a8443b5e38df0d57f502",
+     "size": 493925
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "central-african-republic",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "406077de4c17605d",
+ "region": "central-african-republic",
+ "schema": 1
+}
