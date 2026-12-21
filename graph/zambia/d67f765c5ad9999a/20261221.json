@@ -67,6 +67,80 @@
    "sequenceNumber": 125113,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-21T08:00:00Z"
+  },
+  {
+   "build": "20261221T1900Z",
+   "built": "2026-12-21T19:15:10Z",
+   "epoch": "d67f765c5ad9999a",
+   "epoch_started": "2026-12-21T08:21:17Z",
+   "files": {
+    "areas": {
+     "name": "zambia.areas",
+     "sha256": "3f4d5a7b7ff5511138c010bea7bbdcf1207bc0d827a07166840768da00dc0082",
+     "size": 19275
+    },
+    "hxb": {
+     "logical_sha256": "f580240322efb144b9b7225c3f3cba5b9e940431920a8b3a7c2400948005888e",
+     "name": "zambia.1m.hxb",
+     "sha256": "40bc1fa3da9e35137786cec3a6ec779b0cbcb71eb9dbcb70eeadab02a44bc834",
+     "size": 59943491
+    },
+    "route": {
+     "name": "zambia.route",
+     "sha256": "b3156470d6354c47c4ec160dd99ee19d05deffb6170d3a6d496f690a9a8d9c23",
+     "size": 13846992
+    },
+    "search": {
+     "name": "zambia.search",
+     "sha256": "5f98b62d2b538c2efab480f0ccae9ccea92a4e666602c643e55269a7fe61bbb3",
+     "size": 1647257
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "de78759f5df13d78dc2c3c56738e6923f6bcf30e741bcdd64e68e6e8df8990a8",
+      "from": "20261221T0800Z",
+      "name": "zambia.20261221T1900Z.areas.from-de78759f5df1.patch",
+      "sha256": "7ba59777b1ec1a5e0d748be2367c03b4c1c5ac71556cc1c027ab1d0a515ee016",
+      "size": 125
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "2b62e2a31ea8ecf5b8d7f6a7c4dea1c075b6d6faca44f373922ddd07d8e41170",
+      "from": "20261221T0800Z",
+      "name": "zambia.20261221T1900Z.1m.from-2b62e2a31ea8.patch",
+      "sha256": "47cd9bca97fd5b4fa67923d28191dc10cbf14c97abdb0fef72bc8376dadd81d9",
+      "size": 26281
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "92527557a7d4f6255fd564960b9998e4a4fe28fa5f72532df05cec187e3e7e66",
+      "from": "20261221T0800Z",
+      "name": "zambia.20261221T1900Z.route.from-92527557a7d4.patch",
+      "sha256": "1f4c36ca1465e54fa67e363fdffde8db9407594414c4cd1b62f7fb0786508c1c",
+      "size": 7339
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "29d9edd12e902160e440f9b5f2fac9a0969e8a130b7b4a6f72b21011985b8119",
+      "from": "20261221T0800Z",
+      "name": "zambia.20261221T1900Z.search.from-29d9edd12e90.patch",
+      "sha256": "76796aa882f50d61a56b2cebe1754ef8bef1ecb97617f980ecf8592bf839015f",
+      "size": 627
+     }
+    ]
+   },
+   "region": "zambia",
+   "release": "patches-2026-12-21",
+   "sequenceNumber": 125124,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T19:00:00Z"
   }
  ],
  "day": "20261221",
