@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:34:50Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "benin.1m.hxb",
+      "sha256": "e307434521c9a486cc3cfaf1c54b5e91eb9fef8f5793dfdeedecaf46c7df898c",
+      "size": 12259732
+     },
+     {
+      "name": "benin.route",
+      "sha256": "7d010840fe91a51596474536f937508449f6af26ab7a79b1f6e38ba11f192085",
+      "size": 4079688
+     },
+     {
+      "name": "benin.areas",
+      "sha256": "f624510f1b53b6052fb16a71ac0dd686dd223f5f7b38df66d570f9aa2049cd7e",
+      "size": 9607
+     },
+     {
+      "name": "benin.search",
+      "sha256": "8da669d1e0837438db5060330a2ebfb191603aadbc9cc65ba3f9649219de24ff",
+      "size": 1996086
+     },
+     {
+      "name": "benin.coverage.geojson",
+      "sha256": "b1bca9ee9c222a985f3ff5b68ce0028fbfd9a096e63b1290042359c67d1970d6",
+      "size": 8008
+     }
+    ],
+    "name": "benin.tar.zst",
+    "sha256": "238e6c9c565d28aa357f6ed69f690e8b10eeaa4be22d00b324ff9dc169a72922",
+    "size": 16117187
+   },
+   "epoch": "9c3d22be917409f4",
+   "epoch_started": "2026-12-21T08:34:50Z",
+   "files": {
+    "areas": {
+     "name": "benin.areas",
+     "sha256": "f624510f1b53b6052fb16a71ac0dd686dd223f5f7b38df66d570f9aa2049cd7e",
+     "size": 9607
+    },
+    "hxb": {
+     "name": "benin.1m.hxb",
+     "sha256": "e307434521c9a486cc3cfaf1c54b5e91eb9fef8f5793dfdeedecaf46c7df898c",
+     "size": 12259732
+    },
+    "route": {
+     "name": "benin.route",
+     "sha256": "7d010840fe91a51596474536f937508449f6af26ab7a79b1f6e38ba11f192085",
+     "size": 4079688
+    },
+    "search": {
+     "name": "benin.search",
+     "sha256": "8da669d1e0837438db5060330a2ebfb191603aadbc9cc65ba3f9649219de24ff",
+     "size": 1996086
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "benin",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "9c3d22be917409f4",
+ "region": "benin",
+ "schema": 1
+}
