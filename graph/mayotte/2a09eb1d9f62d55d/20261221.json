@@ -67,6 +67,80 @@
    "sequenceNumber": 125113,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-21T08:00:00Z"
+  },
+  {
+   "build": "20261221T1900Z",
+   "built": "2026-12-21T19:22:05Z",
+   "epoch": "2a09eb1d9f62d55d",
+   "epoch_started": "2026-12-21T08:40:01Z",
+   "files": {
+    "areas": {
+     "name": "mayotte.areas",
+     "sha256": "c6ce966453d472b8bf631bab93339a7d275250a4a216455c71171ad6c48d5794",
+     "size": 2741
+    },
+    "hxb": {
+     "logical_sha256": "fa98a3ecc33351ca8c8e8f23816ca82b5b9e43abcd0cf7b6f4ae1d7eddb2e08c",
+     "name": "mayotte.1m.hxb",
+     "sha256": "6ad4f055e5ca2a2e31229d10436a54c337bf6d6acb704297d5281e1ddd5414f7",
+     "size": 3209861
+    },
+    "route": {
+     "name": "mayotte.route",
+     "sha256": "9b979c9d443f7ce16b086b8324678abff9a514081ddd51b66d5d0709692e7a85",
+     "size": 344256
+    },
+    "search": {
+     "name": "mayotte.search",
+     "sha256": "1ab9a4f66a2954d23118abf8d9823e134d4e39af359866a93193d09e905ab89f",
+     "size": 939177
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "7a36b32f052782da8a9d39652d3811640e4d066def6fa0c2a003b7f663a10f8c",
+      "from": "20261221T0800Z",
+      "name": "mayotte.20261221T1900Z.areas.from-7a36b32f0527.patch",
+      "sha256": "93b7f22868d1309693edeb2462e1325c2dfcaefbf6b804a81905cffc03b309f6",
+      "size": 124
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "45690bf5a0e09f6bd62469d3fb251c385f42e6bf84a8e7111aae5e647836d503",
+      "from": "20261221T0800Z",
+      "name": "mayotte.20261221T1900Z.1m.from-45690bf5a0e0.patch",
+      "sha256": "bf1e1f991eb01837178d0ecc3cfa3cb9bd0a794cdf287e580f5cd66ca8a5b936",
+      "size": 117392
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "7f036ef526a69e047222348f6ad49b68cfccc849da022b820a914daf321465ca",
+      "from": "20261221T0800Z",
+      "name": "mayotte.20261221T1900Z.route.from-7f036ef526a6.patch",
+      "sha256": "e928d3794536bda31fd28ba1ee22c881c7dc4a8dd4eea8b9336331b223c9999b",
+      "size": 2269
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "9fc9c9d08cfd4b7f79c0478b60210c9481e1bdd2c8174aa772425dff2fc97108",
+      "from": "20261221T0800Z",
+      "name": "mayotte.20261221T1900Z.search.from-9fc9c9d08cfd.patch",
+      "sha256": "298261073041c71c2ba52c307e0f7a6ccc38ed5d113272d135df6bff733e8378",
+      "size": 625
+     }
+    ]
+   },
+   "region": "mayotte",
+   "release": "patches-2026-12-21",
+   "sequenceNumber": 125124,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T19:00:00Z"
   }
  ],
  "day": "20261221",
