@@ -67,6 +67,80 @@
    "sequenceNumber": 125113,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-21T08:00:00Z"
+  },
+  {
+   "build": "20261221T1900Z",
+   "built": "2026-12-21T19:22:21Z",
+   "epoch": "43bed5251f7d393a",
+   "epoch_started": "2026-12-21T08:41:58Z",
+   "files": {
+    "areas": {
+     "name": "djibouti.areas",
+     "sha256": "69ad984890bf7d1be93007cb2a1ff870a709b44a8af1e0faec8f00ce469a3469",
+     "size": 1569
+    },
+    "hxb": {
+     "logical_sha256": "c1618862e74665265024bd8f8996e84620739f9baa6598cf7940eabfb5854af5",
+     "name": "djibouti.1m.hxb",
+     "sha256": "203485f1de07404f3dc390afbe4e37891214f9e59500558233a222dc9cb2d228",
+     "size": 1938137
+    },
+    "route": {
+     "name": "djibouti.route",
+     "sha256": "632666bc21c8989ca5e2736be5fb5115b4740f12b58f4ad92d10fc270c871843",
+     "size": 307488
+    },
+    "search": {
+     "name": "djibouti.search",
+     "sha256": "181b18437daae6d6a86f8cfb96cdc90962d544b6a1e018ea3e043933d762eb9c",
+     "size": 320175
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "b5bedd157e0b6cdabcbfd34e323fd641cb79d245581d44db69bc4629234666bb",
+      "from": "20261221T0800Z",
+      "name": "djibouti.20261221T1900Z.areas.from-b5bedd157e0b.patch",
+      "sha256": "374144bd818adf7da73f3654d26ba0024d936203405d77911046c09f7d9f8164",
+      "size": 120
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "ff279aba9ebe80e601fcc66669bda4d4608336611ff3f8a5eb2b2bce1381e368",
+      "from": "20261221T0800Z",
+      "name": "djibouti.20261221T1900Z.1m.from-ff279aba9ebe.patch",
+      "sha256": "37a3526fc6a465a3569552c9a959650d8a1ae8348b67397b1494e1b83ea96e14",
+      "size": 4635
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "30878f839550c6073213feedabd700150bb63881b1afa206ec316d4b8b4a4bdc",
+      "from": "20261221T0800Z",
+      "name": "djibouti.20261221T1900Z.route.from-30878f839550.patch",
+      "sha256": "ccccebdc41bbbfcf3f29fc3d1c2fda2fd6d6a127484a4fd5a412023b4f89aa8a",
+      "size": 1681
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "d39fc6ff3e6a00e21426df71efb48cd6afdbeac4f061c9fbe6a63d310db99f3b",
+      "from": "20261221T0800Z",
+      "name": "djibouti.20261221T1900Z.search.from-d39fc6ff3e6a.patch",
+      "sha256": "781cced131c4dd45a55db01ee19ed18ff7759782b6818b4bc1d370625732227e",
+      "size": 591
+     }
+    ]
+   },
+   "region": "djibouti",
+   "release": "patches-2026-12-21",
+   "sequenceNumber": 125124,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T19:00:00Z"
   }
  ],
  "day": "20261221",
