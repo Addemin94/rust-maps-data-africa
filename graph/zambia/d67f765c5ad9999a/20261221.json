@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:21:17Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "zambia.1m.hxb",
+      "sha256": "2b62e2a31ea8ecf5b8d7f6a7c4dea1c075b6d6faca44f373922ddd07d8e41170",
+      "size": 59943292
+     },
+     {
+      "name": "zambia.route",
+      "sha256": "92527557a7d4f6255fd564960b9998e4a4fe28fa5f72532df05cec187e3e7e66",
+      "size": 13846672
+     },
+     {
+      "name": "zambia.areas",
+      "sha256": "de78759f5df13d78dc2c3c56738e6923f6bcf30e741bcdd64e68e6e8df8990a8",
+      "size": 19275
+     },
+     {
+      "name": "zambia.search",
+      "sha256": "29d9edd12e902160e440f9b5f2fac9a0969e8a130b7b4a6f72b21011985b8119",
+      "size": 1647265
+     },
+     {
+      "name": "zambia.coverage.geojson",
+      "sha256": "a548e95f1425cc967a1c64118b020096b8cf79f2510637d1a6a01a16dd8e7ff3",
+      "size": 11763
+     }
+    ],
+    "name": "zambia.tar.zst",
+    "sha256": "dd9cd4666fff18fb0114f886a5e7dfc1ce5a5c4ea6eac95366ffb207e3cf6223",
+    "size": 69145290
+   },
+   "epoch": "d67f765c5ad9999a",
+   "epoch_started": "2026-12-21T08:21:17Z",
+   "files": {
+    "areas": {
+     "name": "zambia.areas",
+     "sha256": "de78759f5df13d78dc2c3c56738e6923f6bcf30e741bcdd64e68e6e8df8990a8",
+     "size": 19275
+    },
+    "hxb": {
+     "name": "zambia.1m.hxb",
+     "sha256": "2b62e2a31ea8ecf5b8d7f6a7c4dea1c075b6d6faca44f373922ddd07d8e41170",
+     "size": 59943292
+    },
+    "route": {
+     "name": "zambia.route",
+     "sha256": "92527557a7d4f6255fd564960b9998e4a4fe28fa5f72532df05cec187e3e7e66",
+     "size": 13846672
+    },
+    "search": {
+     "name": "zambia.search",
+     "sha256": "29d9edd12e902160e440f9b5f2fac9a0969e8a130b7b4a6f72b21011985b8119",
+     "size": 1647265
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "zambia",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "d67f765c5ad9999a",
+ "region": "zambia",
+ "schema": 1
+}
