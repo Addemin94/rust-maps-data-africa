@@ -2545,78 +2545,75 @@
         "source": "openstreetmap.fr-parent"
       },
       "head": {
-        "build": "20261221T0800Z",
-        "release": "data-2026-12-21-r50757315896",
-        "full": true,
-        "level": 1,
-        "timestamp": "2026-12-21T08:00:00Z",
-        "sequenceNumber": 125113,
-        "built": "2026-12-21T08:23:07Z",
+        "build": "20261221T1900Z",
+        "release": "patches-2026-12-21",
+        "full": false,
+        "level": 0,
+        "timestamp": "2026-12-21T19:00:00Z",
+        "sequenceNumber": 125124,
+        "built": "2026-12-21T19:16:21Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "33be4f06ee1fbd12",
         "epoch_started": "2026-12-21T08:23:07Z",
         "files": {
           "hxb": {
             "name": "egypt.1m.hxb",
-            "size": 46961012,
-            "sha256": "59207d1c01c30cb3925567695601d4276f9ee954797e23d81f7df44d8d93b030",
-            "patches": []
+            "size": 46988253,
+            "sha256": "d7ad083c197d0aa8fd99b43ca74e4749ee0f92dc7fa1b0217c0a8dc1f0ecd71e",
+            "logical_sha256": "fcbab79e0a5787798801493196a81eb371ea9f4b796752809b8f55852566ff6b",
+            "patches": [
+              {
+                "name": "egypt.20261221T1900Z.1m.from-59207d1c01c3.patch",
+                "size": 2748293,
+                "sha256": "14273c83590cd16713966ae02602ba19bf5c3ce9502b161272685a4d57160a9d",
+                "base_sha256": "59207d1c01c30cb3925567695601d4276f9ee954797e23d81f7df44d8d93b030"
+              }
+            ]
           },
           "route": {
             "name": "egypt.route",
-            "size": 58723072,
-            "sha256": "5a1e7544f2332d40723e40028e23ea951e00192baf08862cb418a067c63b2058",
-            "patches": []
+            "size": 58505920,
+            "sha256": "a8ed0805579827d56af01df1aa45fa497100bb3b8cf28e533cad031d2031de08",
+            "patches": [
+              {
+                "name": "egypt.20261221T1900Z.route.from-5a1e7544f233.patch",
+                "size": 142028,
+                "sha256": "3e4e3c0305f5870d9f06edd69e82972b10b0f8fe711db8cd0b2587d089328ee3",
+                "base_sha256": "5a1e7544f2332d40723e40028e23ea951e00192baf08862cb418a067c63b2058"
+              }
+            ]
           },
           "areas": {
             "name": "egypt.areas",
             "size": 4134,
-            "sha256": "dba83f75e0eeda3d833cd6d600cea43873c87c7ed93f06c41cf7fec1651dc791",
-            "patches": []
+            "sha256": "77f3eb7b06e184434d8245d8d8309fb8143ea755ed771465b454b14b4f347d62",
+            "patches": [
+              {
+                "name": "egypt.20261221T1900Z.areas.from-dba83f75e0ee.patch",
+                "size": 127,
+                "sha256": "186fd2b32d3a9d8bce80a40c4b618813b36efc919a1aba8b7ba4f118f39d58c5",
+                "base_sha256": "dba83f75e0eeda3d833cd6d600cea43873c87c7ed93f06c41cf7fec1651dc791"
+              }
+            ]
           },
           "search": {
             "name": "egypt.search",
-            "size": 47495433,
-            "sha256": "f6e4c562e496c2a537c5d115aff7ef5d1392dca437168f1980f23ebe7d42db62",
-            "patches": []
+            "size": 47498919,
+            "sha256": "ac6b525ee75d877c8133e543b0cc0ad43b620097bb7a7ff289d9bdded46bb300",
+            "patches": [
+              {
+                "name": "egypt.20261221T1900Z.search.from-f6e4c562e496.patch",
+                "size": 11829,
+                "sha256": "843100b7c8284884c29af25dbc3d82266d6f9554ce62bb05c8818eb79f2f9db0",
+                "base_sha256": "f6e4c562e496c2a537c5d115aff7ef5d1392dca437168f1980f23ebe7d42db62"
+              }
+            ]
           }
         },
         "graph": {
           "path": "graph/egypt/33be4f06ee1fbd12",
           "days": [
             "20261221"
-          ]
-        },
-        "bundle": {
-          "name": "egypt.tar.zst",
-          "size": 105761397,
-          "sha256": "c7361f40dddef3fddee61647dcb2b4bcbb8e88f3820da8cf01a11021a437bcbd",
-          "members": [
-            {
-              "name": "egypt.1m.hxb",
-              "size": 46961012,
-              "sha256": "59207d1c01c30cb3925567695601d4276f9ee954797e23d81f7df44d8d93b030"
-            },
-            {
-              "name": "egypt.route",
-              "size": 58723072,
-              "sha256": "5a1e7544f2332d40723e40028e23ea951e00192baf08862cb418a067c63b2058"
-            },
-            {
-              "name": "egypt.areas",
-              "size": 4134,
-              "sha256": "dba83f75e0eeda3d833cd6d600cea43873c87c7ed93f06c41cf7fec1651dc791"
-            },
-            {
-              "name": "egypt.search",
-              "size": 47495433,
-              "sha256": "f6e4c562e496c2a537c5d115aff7ef5d1392dca437168f1980f23ebe7d42db62"
-            },
-            {
-              "name": "egypt.coverage.geojson",
-              "size": 1066,
-              "sha256": "5e5e185835f0974903b4e24ef68c04b0c93182c34b68dc2888d9ca0c088c7f5f"
-            }
           ]
         }
       }
@@ -10114,5 +10111,5 @@
       }
     }
   },
-  "updated": "2026-12-21T19:16:19Z"
+  "updated": "2026-12-21T19:16:32Z"
 }
