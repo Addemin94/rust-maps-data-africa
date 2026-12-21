@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:26:02Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "ethiopia.1m.hxb",
+      "sha256": "3f3edd6ca751b309fb3a5d963b500faeabea96f4732c408f0edc3f5c9d1b3639",
+      "size": 39920677
+     },
+     {
+      "name": "ethiopia.route",
+      "sha256": "ae5df48aec8f8f0163fa1a694f921d894a15f2d388846c5e48151170cf61da9b",
+      "size": 14337752
+     },
+     {
+      "name": "ethiopia.areas",
+      "sha256": "47eaca735b3215338be0b728b8bdd141e1173f5b4b9b5fde217b45b80ad00cbc",
+      "size": 21822
+     },
+     {
+      "name": "ethiopia.search",
+      "sha256": "677a842b2c3e1f60e1b73524fcfb46786c97f846acd1c4968b03a2b95d08b282",
+      "size": 2965126
+     },
+     {
+      "name": "ethiopia.coverage.geojson",
+      "sha256": "618f315cfe6b9b1d15e6c94b9f417b75cd35d0c3add9a38476cc4f86a578530a",
+      "size": 5913
+     }
+    ],
+    "name": "ethiopia.tar.zst",
+    "sha256": "d4f8aad42ae343f2adfd19ffcf12e4d58d4c60f9870d93d497c6edc831b09ad2",
+    "size": 49241580
+   },
+   "epoch": "8aa28fa1a63f9d1e",
+   "epoch_started": "2026-12-21T08:26:02Z",
+   "files": {
+    "areas": {
+     "name": "ethiopia.areas",
+     "sha256": "47eaca735b3215338be0b728b8bdd141e1173f5b4b9b5fde217b45b80ad00cbc",
+     "size": 21822
+    },
+    "hxb": {
+     "name": "ethiopia.1m.hxb",
+     "sha256": "3f3edd6ca751b309fb3a5d963b500faeabea96f4732c408f0edc3f5c9d1b3639",
+     "size": 39920677
+    },
+    "route": {
+     "name": "ethiopia.route",
+     "sha256": "ae5df48aec8f8f0163fa1a694f921d894a15f2d388846c5e48151170cf61da9b",
+     "size": 14337752
+    },
+    "search": {
+     "name": "ethiopia.search",
+     "sha256": "677a842b2c3e1f60e1b73524fcfb46786c97f846acd1c4968b03a2b95d08b282",
+     "size": 2965126
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "ethiopia",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "8aa28fa1a63f9d1e",
+ "region": "ethiopia",
+ "schema": 1
+}
