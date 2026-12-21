@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:36:55Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "mauritania.1m.hxb",
+      "sha256": "02c648f5bdbddf49dbf837ca406175229eff62958eaef8c2109148eda1a65708",
+      "size": 9713837
+     },
+     {
+      "name": "mauritania.route",
+      "sha256": "0f5d388d55aaf5d13f6373f152060eda96b5a44a265a122d3f07406d4062e0b4",
+      "size": 3088696
+     },
+     {
+      "name": "mauritania.areas",
+      "sha256": "70196e9126f19e7fb86d6c645d8402ff1098497a41ae17379eb99f2c9a938f94",
+      "size": 4520
+     },
+     {
+      "name": "mauritania.search",
+      "sha256": "cf45e62b55914d3bd8580b15a538e34b45d6dc7109bc71bf318c3ff5ae018203",
+      "size": 1179697
+     },
+     {
+      "name": "mauritania.coverage.geojson",
+      "sha256": "8167f01c055a76578a6f81edc0ccf211a11b2fcb46dca65a39d3105ab05ae711",
+      "size": 5161
+     }
+    ],
+    "name": "mauritania.tar.zst",
+    "sha256": "9647ebad8672acf81e8d78b5e12c4bce666ef01e0fcc94ad954d3c932430f868",
+    "size": 12376908
+   },
+   "epoch": "211aafe6d1e419ac",
+   "epoch_started": "2026-12-21T08:36:55Z",
+   "files": {
+    "areas": {
+     "name": "mauritania.areas",
+     "sha256": "70196e9126f19e7fb86d6c645d8402ff1098497a41ae17379eb99f2c9a938f94",
+     "size": 4520
+    },
+    "hxb": {
+     "name": "mauritania.1m.hxb",
+     "sha256": "02c648f5bdbddf49dbf837ca406175229eff62958eaef8c2109148eda1a65708",
+     "size": 9713837
+    },
+    "route": {
+     "name": "mauritania.route",
+     "sha256": "0f5d388d55aaf5d13f6373f152060eda96b5a44a265a122d3f07406d4062e0b4",
+     "size": 3088696
+    },
+    "search": {
+     "name": "mauritania.search",
+     "sha256": "cf45e62b55914d3bd8580b15a538e34b45d6dc7109bc71bf318c3ff5ae018203",
+     "size": 1179697
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "mauritania",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "211aafe6d1e419ac",
+ "region": "mauritania",
+ "schema": 1
+}
