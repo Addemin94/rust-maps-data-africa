@@ -67,6 +67,80 @@
    "sequenceNumber": 125113,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-21T08:00:00Z"
+  },
+  {
+   "build": "20261221T1900Z",
+   "built": "2026-12-21T19:17:40Z",
+   "epoch": "46a2cb9863edb7ed",
+   "epoch_started": "2026-12-21T08:28:18Z",
+   "files": {
+    "areas": {
+     "name": "lesotho.areas",
+     "sha256": "fc35bb77953caa2a357da2953cb2ac51bdd222d281ddbddb0fc2aeea0e8b3dfc",
+     "size": 2505
+    },
+    "hxb": {
+     "logical_sha256": "92188c411959d8cb7c6c38acfc577df7ac53ac2358ddff3696792f3da9e84f0e",
+     "name": "lesotho.1m.hxb",
+     "sha256": "507fe0351d897d33473ceeac4a2cd32bb5ca54fb9d3d49033eb5ab1aa50689b6",
+     "size": 28725573
+    },
+    "route": {
+     "name": "lesotho.route",
+     "sha256": "79419f05c0f29dabd8f2213e3034a89ccb98d24ff2d7c127ba2cabdfd716f3a7",
+     "size": 3511384
+    },
+    "search": {
+     "name": "lesotho.search",
+     "sha256": "be326e9b3dfd6f19261cdf9518b21155ac392f085597c040f0251d6f91a213f7",
+     "size": 930394
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "ec4fa3c4a806083f061736c2ae495650926188d6d171292b3806f25646a4fdbb",
+      "from": "20261221T0800Z",
+      "name": "lesotho.20261221T1900Z.areas.from-ec4fa3c4a806.patch",
+      "sha256": "55f0dafcbffbec4f8224736e945b2aa049b32ba0f82e5478d34641b49791544d",
+      "size": 128
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "f24af3882085d34bcf6ac71cc9127ca7d1e9d3a66683ded306cadc6362276335",
+      "from": "20261221T0800Z",
+      "name": "lesotho.20261221T1900Z.1m.from-f24af3882085.patch",
+      "sha256": "41978818a1e4702fef14bae6ce4c58522cd8d01823a8ed5b72a8dd5d80cfda3b",
+      "size": 388769
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "dc1f03c7eddcdde145ce2354d7e03c1e453907da1b65be7310439833b2f3cbde",
+      "from": "20261221T0800Z",
+      "name": "lesotho.20261221T1900Z.route.from-dc1f03c7eddc.patch",
+      "sha256": "2a68e35447dada7dfec064645ecc54285c429349a99480e22306cb3f94a1fe2b",
+      "size": 12613
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "f509bc03c7f59b759fdf42b27a4596db0c230ee26b9fa4a5f264d337bad0bd83",
+      "from": "20261221T0800Z",
+      "name": "lesotho.20261221T1900Z.search.from-f509bc03c7f5.patch",
+      "sha256": "ea99b756f604d40191325762cfb88e9ce5a000791d504ff58f84bc089bb0adc4",
+      "size": 1231
+     }
+    ]
+   },
+   "region": "lesotho",
+   "release": "patches-2026-12-21",
+   "sequenceNumber": 125124,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T19:00:00Z"
   }
  ],
  "day": "20261221",
