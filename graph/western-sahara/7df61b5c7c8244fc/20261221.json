@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:41:39Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "western-sahara.1m.hxb",
+      "sha256": "d673e6b325c8306aa1e19af8b4e26d8243424b35de75cdb8129efa1729c7e2c0",
+      "size": 2004182
+     },
+     {
+      "name": "western-sahara.route",
+      "sha256": "4c605d2b2e6e79ccd651c63db917acf6179200ed63ac4128438023181736083a",
+      "size": 593080
+     },
+     {
+      "name": "western-sahara.areas",
+      "sha256": "2a24584871a0493a4d4340aaf33ecd65f562b9f48b24fe84ec7e30531cc00bb1",
+      "size": 5573
+     },
+     {
+      "name": "western-sahara.search",
+      "sha256": "4e0bc2944bc05de2f44c41db31774fb3464390f059f584ea7cc1d4d108bb0ace",
+      "size": 241169
+     },
+     {
+      "name": "western-sahara.coverage.geojson",
+      "sha256": "f36ae6b46ddb64057ea8b5f4c6044187ad2ec063f15ecbeb92acf1a71589656d",
+      "size": 2228
+     }
+    ],
+    "name": "western-sahara.tar.zst",
+    "sha256": "bf5a49b807d92c5315c92708d3b2805185c85d03d02aa4ae59ccca6f88d0c260",
+    "size": 2533668
+   },
+   "epoch": "7df61b5c7c8244fc",
+   "epoch_started": "2026-12-21T08:41:39Z",
+   "files": {
+    "areas": {
+     "name": "western-sahara.areas",
+     "sha256": "2a24584871a0493a4d4340aaf33ecd65f562b9f48b24fe84ec7e30531cc00bb1",
+     "size": 5573
+    },
+    "hxb": {
+     "name": "western-sahara.1m.hxb",
+     "sha256": "d673e6b325c8306aa1e19af8b4e26d8243424b35de75cdb8129efa1729c7e2c0",
+     "size": 2004182
+    },
+    "route": {
+     "name": "western-sahara.route",
+     "sha256": "4c605d2b2e6e79ccd651c63db917acf6179200ed63ac4128438023181736083a",
+     "size": 593080
+    },
+    "search": {
+     "name": "western-sahara.search",
+     "sha256": "4e0bc2944bc05de2f44c41db31774fb3464390f059f584ea7cc1d4d108bb0ace",
+     "size": 241169
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "western-sahara",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "7df61b5c7c8244fc",
+ "region": "western-sahara",
+ "schema": 1
+}
