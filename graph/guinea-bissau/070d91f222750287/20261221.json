@@ -67,6 +67,80 @@
    "sequenceNumber": 125113,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-21T08:00:00Z"
+  },
+  {
+   "build": "20261221T1900Z",
+   "built": "2026-12-21T19:22:20Z",
+   "epoch": "070d91f222750287",
+   "epoch_started": "2026-12-21T08:40:58Z",
+   "files": {
+    "areas": {
+     "name": "guinea-bissau.areas",
+     "sha256": "0ace6a653917b5619d06913f9a9e6d5929c51c71f3ad0757b7e8dc7e136e425e",
+     "size": 4165
+    },
+    "hxb": {
+     "logical_sha256": "3f7bc6887812cffba06c643e73c5775374e2d7e03a8c12a5c1db22cbd380bc62",
+     "name": "guinea-bissau.1m.hxb",
+     "sha256": "331011730c2757f0c235caa1d97927c54d52aacdb88e817e06b2c8ca432b7558",
+     "size": 2781178
+    },
+    "route": {
+     "name": "guinea-bissau.route",
+     "sha256": "cd5b53a2cfb3e88c68e3e0af3aab772a1ea829418f4aa6bf978fcafba924345b",
+     "size": 602792
+    },
+    "search": {
+     "name": "guinea-bissau.search",
+     "sha256": "aa632649056dedd21cb1a5d16b90f8e74ef81ca816bb18bbb79d412bb8748c64",
+     "size": 297281
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "a7ef394dbbf588b0764c09691be4036c2d016541a604d1a1292458fb66d0ed1a",
+      "from": "20261221T0800Z",
+      "name": "guinea-bissau.20261221T1900Z.areas.from-a7ef394dbbf5.patch",
+      "sha256": "7a8bc6821c93f580e3588db9a01253465fd295194db65a69cb685e52d818ee4a",
+      "size": 121
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "26b6d2a2467b83771f610750e05425ea779af99db2fc48301536c9cfc257c341",
+      "from": "20261221T0800Z",
+      "name": "guinea-bissau.20261221T1900Z.1m.from-26b6d2a2467b.patch",
+      "sha256": "cc5b33fe88c05be6a36a30bb8db63d6626b566e441e61998e7829a1504d06a58",
+      "size": 4652
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "c20ad8daa687d54b42b80b35386b695b032588aa25392e1c08f573f55e119f89",
+      "from": "20261221T0800Z",
+      "name": "guinea-bissau.20261221T1900Z.route.from-c20ad8daa687.patch",
+      "sha256": "ef131d1c3f5a9cfe12811ed72e1d65712127a47fb41a07461249979d39e04b11",
+      "size": 1711
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "7acfc24032416bbfc97f47e249158a614ff0780d43654fb3d0630266d834ff1a",
+      "from": "20261221T0800Z",
+      "name": "guinea-bissau.20261221T1900Z.search.from-7acfc2403241.patch",
+      "sha256": "cffb81b35ee1e52b5fefcccc76e4c4f7b503a2039a23d530263b6c8133c60904",
+      "size": 590
+     }
+    ]
+   },
+   "region": "guinea-bissau",
+   "release": "patches-2026-12-21",
+   "sequenceNumber": 125124,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T19:00:00Z"
   }
  ],
  "day": "20261221",
