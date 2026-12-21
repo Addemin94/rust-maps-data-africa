@@ -8495,78 +8495,75 @@
         "source": "openstreetmap.fr-parent"
       },
       "head": {
-        "build": "20261221T0800Z",
-        "release": "data-2026-12-21-r50757315896",
-        "full": true,
-        "level": 1,
-        "timestamp": "2026-12-21T08:00:00Z",
-        "sequenceNumber": 125113,
-        "built": "2026-12-21T08:15:09Z",
+        "build": "20261221T1900Z",
+        "release": "patches-2026-12-21",
+        "full": false,
+        "level": 0,
+        "timestamp": "2026-12-21T19:00:00Z",
+        "sequenceNumber": 125124,
+        "built": "2026-12-21T19:13:31Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "2781ec958884fcb9",
         "epoch_started": "2026-12-21T08:15:09Z",
         "files": {
           "hxb": {
             "name": "south-africa.1m.hxb",
-            "size": 132651333,
-            "sha256": "908e8997e2fbcb5d791c68724872a3d3c3f96d1f78f9645ba4c8f07e8bc9b65f",
-            "patches": []
+            "size": 132671410,
+            "sha256": "8ea96300843039faeb31c3a96337cc25aa5fe7c1975eb248ab46ae3bd3d8b668",
+            "logical_sha256": "7bd6a319194dc197b6879c3ae68d278dd4744443b94421672d20926eab660a8b",
+            "patches": [
+              {
+                "name": "south-africa.20261221T1900Z.1m.from-908e8997e2fb.patch",
+                "size": 1834959,
+                "sha256": "d41d6adb810aea35b44c9a2db8919cf74d54bab4111c0ebb9688e7650379a323",
+                "base_sha256": "908e8997e2fbcb5d791c68724872a3d3c3f96d1f78f9645ba4c8f07e8bc9b65f"
+              }
+            ]
           },
           "route": {
             "name": "south-africa.route",
-            "size": 69069576,
-            "sha256": "9113a530b0ddfcaab9752f4b9c8efd92c48a55955b8f5e52ee27f0e0cf6cda0b",
-            "patches": []
+            "size": 69078152,
+            "sha256": "b4f716fb44ea39d4acf655ca1d2039fbf2aca8ea916f92e1eeecb3cb02bf6d8d",
+            "patches": [
+              {
+                "name": "south-africa.20261221T1900Z.route.from-9113a530b0dd.patch",
+                "size": 96936,
+                "sha256": "e63a0aa98c8450d9296ee006ec5a615968f283b94150a9b7d840d4cf6fadd156",
+                "base_sha256": "9113a530b0ddfcaab9752f4b9c8efd92c48a55955b8f5e52ee27f0e0cf6cda0b"
+              }
+            ]
           },
           "areas": {
             "name": "south-africa.areas",
             "size": 294352,
-            "sha256": "b0ed9f4e2a123d30a958866ca2962808edd64f42eba95f948fd0dd34f3ebf40d",
-            "patches": []
+            "sha256": "a8b81f622d4d852ab35c15e6c01f30d6deafd41a1542794276146cd7e5a168b4",
+            "patches": [
+              {
+                "name": "south-africa.20261221T1900Z.areas.from-b0ed9f4e2a12.patch",
+                "size": 349,
+                "sha256": "efaf6b7c86393484cba6a28cd8b90f5dfcae0614dd5cb342f0d48c8da297ea34",
+                "base_sha256": "b0ed9f4e2a123d30a958866ca2962808edd64f42eba95f948fd0dd34f3ebf40d"
+              }
+            ]
           },
           "search": {
             "name": "south-africa.search",
-            "size": 24011916,
-            "sha256": "f804413761bbf3b5359493724eddef45bac65fc5285ad8d841949e9834a5faba",
-            "patches": []
+            "size": 24013653,
+            "sha256": "6e4b3e24d026bae6292152c6e367985d619a8be67a9e4a1cca1e6395dcaba820",
+            "patches": [
+              {
+                "name": "south-africa.20261221T1900Z.search.from-f804413761bb.patch",
+                "size": 2203,
+                "sha256": "82e5d881c840abdfccc4562c9901ef39331831dfdb51d5d84cec6b39cd6fc2aa",
+                "base_sha256": "f804413761bbf3b5359493724eddef45bac65fc5285ad8d841949e9834a5faba"
+              }
+            ]
           }
         },
         "graph": {
           "path": "graph/south-africa/2781ec958884fcb9",
           "days": [
             "20261221"
-          ]
-        },
-        "bundle": {
-          "name": "south-africa.tar.zst",
-          "size": 185997375,
-          "sha256": "1fb6a40a2e1c59a44322430171ca2e06e777d546ba2fadad154a7b4c90fc1691",
-          "members": [
-            {
-              "name": "south-africa.1m.hxb",
-              "size": 132651333,
-              "sha256": "908e8997e2fbcb5d791c68724872a3d3c3f96d1f78f9645ba4c8f07e8bc9b65f"
-            },
-            {
-              "name": "south-africa.route",
-              "size": 69069576,
-              "sha256": "9113a530b0ddfcaab9752f4b9c8efd92c48a55955b8f5e52ee27f0e0cf6cda0b"
-            },
-            {
-              "name": "south-africa.areas",
-              "size": 294352,
-              "sha256": "b0ed9f4e2a123d30a958866ca2962808edd64f42eba95f948fd0dd34f3ebf40d"
-            },
-            {
-              "name": "south-africa.search",
-              "size": 24011916,
-              "sha256": "f804413761bbf3b5359493724eddef45bac65fc5285ad8d841949e9834a5faba"
-            },
-            {
-              "name": "south-africa.coverage.geojson",
-              "size": 9095,
-              "sha256": "06cd46c794a6ec92168c5bbf6cb082a51ea3f7975193a5b9a94a2e6613aca46b"
-            }
           ]
         }
       }
@@ -10144,5 +10141,5 @@
       }
     }
   },
-  "updated": "2026-12-21T19:13:25Z"
+  "updated": "2026-12-21T19:13:42Z"
 }
