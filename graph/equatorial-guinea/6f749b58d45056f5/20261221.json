@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:42:53Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "equatorial-guinea.1m.hxb",
+      "sha256": "e46ec3d49e1e3fa9d1e0ce21c43831e3452f187c70833324df012f7f99eeed76",
+      "size": 1791679
+     },
+     {
+      "name": "equatorial-guinea.route",
+      "sha256": "32c393c4499fddb22ba6995ed5b7efb8afc203c85b0e3eb016ee6a68eebe5f1c",
+      "size": 313024
+     },
+     {
+      "name": "equatorial-guinea.areas",
+      "sha256": "60517b1097c44702bb39653e012faa060601017b5c0b564616b3fe2d1180131a",
+      "size": 4888
+     },
+     {
+      "name": "equatorial-guinea.search",
+      "sha256": "d3a138ec9d030fe78c9d03ecf40b6c7ad4a91de87edac00ca628c4b1be6edd53",
+      "size": 119864
+     },
+     {
+      "name": "equatorial-guinea.coverage.geojson",
+      "sha256": "b681d31341c54f63f9eacbc27031d3e5ec1a74b634d8f654703a2044c44c9b57",
+      "size": 2837
+     }
+    ],
+    "name": "equatorial-guinea.tar.zst",
+    "sha256": "d69f2bc8c1a93726546a3d34132ec17fc806a041dbcd790ba3d96e61e17b2b55",
+    "size": 2074408
+   },
+   "epoch": "6f749b58d45056f5",
+   "epoch_started": "2026-12-21T08:42:53Z",
+   "files": {
+    "areas": {
+     "name": "equatorial-guinea.areas",
+     "sha256": "60517b1097c44702bb39653e012faa060601017b5c0b564616b3fe2d1180131a",
+     "size": 4888
+    },
+    "hxb": {
+     "name": "equatorial-guinea.1m.hxb",
+     "sha256": "e46ec3d49e1e3fa9d1e0ce21c43831e3452f187c70833324df012f7f99eeed76",
+     "size": 1791679
+    },
+    "route": {
+     "name": "equatorial-guinea.route",
+     "sha256": "32c393c4499fddb22ba6995ed5b7efb8afc203c85b0e3eb016ee6a68eebe5f1c",
+     "size": 313024
+    },
+    "search": {
+     "name": "equatorial-guinea.search",
+     "sha256": "d3a138ec9d030fe78c9d03ecf40b6c7ad4a91de87edac00ca628c4b1be6edd53",
+     "size": 119864
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "equatorial-guinea",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "6f749b58d45056f5",
+ "region": "equatorial-guinea",
+ "schema": 1
+}
