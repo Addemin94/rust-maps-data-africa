@@ -67,6 +67,80 @@
    "sequenceNumber": 125113,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-21T08:00:00Z"
+  },
+  {
+   "build": "20261221T1900Z",
+   "built": "2026-12-21T19:20:30Z",
+   "epoch": "409e0ddcca4f29fe",
+   "epoch_started": "2026-12-21T08:34:24Z",
+   "files": {
+    "areas": {
+     "name": "namibia.areas",
+     "sha256": "4ff74db38958b2fc1aaa66592dff49ee968aa55e2300ab7150892b0367723ac4",
+     "size": 3366
+    },
+    "hxb": {
+     "logical_sha256": "d3cc798c4199b39c0b334f42933787efd9b1910f1deb801598b84652b5121ecc",
+     "name": "namibia.1m.hxb",
+     "sha256": "3b6d107b380c5aa1e4db100ff48f8706cd34d7136160736601d5ef903e18c5ad",
+     "size": 14516057
+    },
+    "route": {
+     "name": "namibia.route",
+     "sha256": "152354fd4c34e2764a42e72b3d2fb40324550cb0919f30e183bbf69f0eb5f7e0",
+     "size": 2895560
+    },
+    "search": {
+     "name": "namibia.search",
+     "sha256": "77f015ce918c10c882ea26ebf05b7ed854f5fcfcdd6be353d77003b6bde7d331",
+     "size": 1643357
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "c89ec1fc4cecc903ffd770d6b0c63cfb6c775a5d18a327ab606f73b1c176a228",
+      "from": "20261221T0800Z",
+      "name": "namibia.20261221T1900Z.areas.from-c89ec1fc4cec.patch",
+      "sha256": "2ff48935ce2067b315f61f06f51c4d14a2e27552e3f66a56fe8c8bedfccf9574",
+      "size": 124
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "8b62420f07929d3fb4a7714ae90bdda7f2c22aeb2be018714ceff6600cc93154",
+      "from": "20261221T0800Z",
+      "name": "namibia.20261221T1900Z.1m.from-8b62420f0792.patch",
+      "sha256": "3429a81af23921207af8ea650ec22b98c2073d32c15287941cd423c8a7d8022f",
+      "size": 239082
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "53194aab33d323c6be545127558973f2031cd9b1b87c940248e1585451615f92",
+      "from": "20261221T0800Z",
+      "name": "namibia.20261221T1900Z.route.from-53194aab33d3.patch",
+      "sha256": "45fb823d1ac4ec8d296f0dbb1876ec3973b2be07d9c774b2c6fefc81bd6f8f75",
+      "size": 6130
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "425a9de5177a62ae574b5c50a4b53cc4cbd05da5646dbc591b58351fd480874c",
+      "from": "20261221T0800Z",
+      "name": "namibia.20261221T1900Z.search.from-425a9de5177a.patch",
+      "sha256": "a20f296b19d7b4bea9ed4a377467586c8861cc42b8d00736e1a5a86fc0eff85c",
+      "size": 770
+     }
+    ]
+   },
+   "region": "namibia",
+   "release": "patches-2026-12-21",
+   "sequenceNumber": 125124,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T19:00:00Z"
   }
  ],
  "day": "20261221",
