@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:37:12Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "reunion.1m.hxb",
+      "sha256": "98590f5eb7ba91e07961e22c8d6f4923ee4a620276f1a834defafac2640fd42a",
+      "size": 7135228
+     },
+     {
+      "name": "reunion.route",
+      "sha256": "8ce3008fd9c25673eaad48d9fa222db6349533ed05cbab426ea82781cd859737",
+      "size": 1680608
+     },
+     {
+      "name": "reunion.areas",
+      "sha256": "3d6716bbf0ef7adab72d1ee88348d68c4501e176d613ecc021dc8c856cc04858",
+      "size": 9861
+     },
+     {
+      "name": "reunion.search",
+      "sha256": "4b3fb4c2a36442228e935b0d22ca40a7ea03988b2737704616ccf5ff642880d1",
+      "size": 2227524
+     },
+     {
+      "name": "reunion.coverage.geojson",
+      "sha256": "8c25e1c2ccae8ac50f5568eefdf2542768671ea5ce948d0913daac252040df7c",
+      "size": 1092
+     }
+    ],
+    "name": "reunion.tar.zst",
+    "sha256": "3d2a868909e6b91d29b5127fe5834ec9a14702f11248f972e02eaefdd7dd327a",
+    "size": 9387194
+   },
+   "epoch": "4aac58e4a0a46db2",
+   "epoch_started": "2026-12-21T08:37:12Z",
+   "files": {
+    "areas": {
+     "name": "reunion.areas",
+     "sha256": "3d6716bbf0ef7adab72d1ee88348d68c4501e176d613ecc021dc8c856cc04858",
+     "size": 9861
+    },
+    "hxb": {
+     "name": "reunion.1m.hxb",
+     "sha256": "98590f5eb7ba91e07961e22c8d6f4923ee4a620276f1a834defafac2640fd42a",
+     "size": 7135228
+    },
+    "route": {
+     "name": "reunion.route",
+     "sha256": "8ce3008fd9c25673eaad48d9fa222db6349533ed05cbab426ea82781cd859737",
+     "size": 1680608
+    },
+    "search": {
+     "name": "reunion.search",
+     "sha256": "4b3fb4c2a36442228e935b0d22ca40a7ea03988b2737704616ccf5ff642880d1",
+     "size": 2227524
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "reunion",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "4aac58e4a0a46db2",
+ "region": "reunion",
+ "schema": 1
+}
