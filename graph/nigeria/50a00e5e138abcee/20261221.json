@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:15:21Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "nigeria.1m.hxb",
+      "sha256": "8cb9cee0278a65124177b36208777108b7c9a773b6fd6d78f77e04cfce622fa6",
+      "size": 171115809
+     },
+     {
+      "name": "nigeria.route",
+      "sha256": "58c133c004e9807c3dfc7cc765896b5adb75c7980cc4e6e05e32107842b29949",
+      "size": 58324632
+     },
+     {
+      "name": "nigeria.areas",
+      "sha256": "2b8fc3ea2c87e6ab939fe38f22260cf28f5543a6c4d30154ae04b95823b14e08",
+      "size": 237079
+     },
+     {
+      "name": "nigeria.search",
+      "sha256": "54f31ec502b9905d63e62c03251f3abe6569c99c413483e446c9a6d2f96308a7",
+      "size": 5369839
+     },
+     {
+      "name": "nigeria.coverage.geojson",
+      "sha256": "b656ac469c46a146fca66ef7cc2c95c12eaa3bc97a192276957d738e5bd12ea5",
+      "size": 12106
+     }
+    ],
+    "name": "nigeria.tar.zst",
+    "sha256": "3fd3dc17012b6b90eef36b88224ba945013180893c5e65db54b1d78fe5fd07d0",
+    "size": 211526313
+   },
+   "epoch": "50a00e5e138abcee",
+   "epoch_started": "2026-12-21T08:15:21Z",
+   "files": {
+    "areas": {
+     "name": "nigeria.areas",
+     "sha256": "2b8fc3ea2c87e6ab939fe38f22260cf28f5543a6c4d30154ae04b95823b14e08",
+     "size": 237079
+    },
+    "hxb": {
+     "name": "nigeria.1m.hxb",
+     "sha256": "8cb9cee0278a65124177b36208777108b7c9a773b6fd6d78f77e04cfce622fa6",
+     "size": 171115809
+    },
+    "route": {
+     "name": "nigeria.route",
+     "sha256": "58c133c004e9807c3dfc7cc765896b5adb75c7980cc4e6e05e32107842b29949",
+     "size": 58324632
+    },
+    "search": {
+     "name": "nigeria.search",
+     "sha256": "54f31ec502b9905d63e62c03251f3abe6569c99c413483e446c9a6d2f96308a7",
+     "size": 5369839
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "nigeria",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "50a00e5e138abcee",
+ "region": "nigeria",
+ "schema": 1
+}
