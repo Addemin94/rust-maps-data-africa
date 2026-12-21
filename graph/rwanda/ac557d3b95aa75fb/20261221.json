@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:34:07Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "rwanda.1m.hxb",
+      "sha256": "a0bc9cc6d7bba089545a3f3d0d48bbd6967444955c6be36e0e25ecc1e6414ee5",
+      "size": 17429945
+     },
+     {
+      "name": "rwanda.route",
+      "sha256": "5eeaeadef579d726c417d20d3fbcf523f4b0ff886f7d0b0f603f74c8784d4436",
+      "size": 5363160
+     },
+     {
+      "name": "rwanda.areas",
+      "sha256": "93ca78efd63e27c817b258768185a71fdbc587f48ca6789aa883a5f47f6ade87",
+      "size": 36176
+     },
+     {
+      "name": "rwanda.search",
+      "sha256": "64af18257028198ba34290b106ad5be5c3ad87ea05d9e41a0057d67e9ea09d3c",
+      "size": 812184
+     },
+     {
+      "name": "rwanda.coverage.geojson",
+      "sha256": "0a561a21bc3c6e1a8636aac31d2ea5562ed42c6e1fa27e7fcb62e05b7558cbdc",
+      "size": 3897
+     }
+    ],
+    "name": "rwanda.tar.zst",
+    "sha256": "274cf54392cb811c793ac18f56b4d30eb1c7af1766e8a6034a594bc9854182d3",
+    "size": 21544036
+   },
+   "epoch": "ac557d3b95aa75fb",
+   "epoch_started": "2026-12-21T08:34:07Z",
+   "files": {
+    "areas": {
+     "name": "rwanda.areas",
+     "sha256": "93ca78efd63e27c817b258768185a71fdbc587f48ca6789aa883a5f47f6ade87",
+     "size": 36176
+    },
+    "hxb": {
+     "name": "rwanda.1m.hxb",
+     "sha256": "a0bc9cc6d7bba089545a3f3d0d48bbd6967444955c6be36e0e25ecc1e6414ee5",
+     "size": 17429945
+    },
+    "route": {
+     "name": "rwanda.route",
+     "sha256": "5eeaeadef579d726c417d20d3fbcf523f4b0ff886f7d0b0f603f74c8784d4436",
+     "size": 5363160
+    },
+    "search": {
+     "name": "rwanda.search",
+     "sha256": "64af18257028198ba34290b106ad5be5c3ad87ea05d9e41a0057d67e9ea09d3c",
+     "size": 812184
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "rwanda",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "ac557d3b95aa75fb",
+ "region": "rwanda",
+ "schema": 1
+}
