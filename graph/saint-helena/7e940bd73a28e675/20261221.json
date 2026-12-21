@@ -67,6 +67,80 @@
    "sequenceNumber": 125113,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-21T08:00:00Z"
+  },
+  {
+   "build": "20261221T1900Z",
+   "built": "2026-12-21T19:23:03Z",
+   "epoch": "7e940bd73a28e675",
+   "epoch_started": "2026-12-21T08:44:02Z",
+   "files": {
+    "areas": {
+     "name": "saint-helena.areas",
+     "sha256": "890e98e21e0c4d705e2f4a33bb89f6fe5f41eb66c285cf48bd311b59574d7636",
+     "size": 700
+    },
+    "hxb": {
+     "logical_sha256": "93013bc45a09ba22c19741dc1ffffd00d86c2214c88deffe7b8e055966e21dc6",
+     "name": "saint-helena.1m.hxb",
+     "sha256": "9c9161384d6e4346c611c4137366614f79f61ad76725880368544940fa7c76cf",
+     "size": 292290
+    },
+    "route": {
+     "name": "saint-helena.route",
+     "sha256": "58c6649aa3caf6a525bc989944b031f7b7517b86f68f97eb57cfdbd879436a44",
+     "size": 31368
+    },
+    "search": {
+     "name": "saint-helena.search",
+     "sha256": "03c0be7f70666f30c07ce3043a4c1eed1df85fda5f538d31ec6e3f91d711b6e9",
+     "size": 56800
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "197ce35ccd84ec273a40cab59e5c2a07e2681d521d08ba6c1ea2f23db9a110e7",
+      "from": "20261221T0800Z",
+      "name": "saint-helena.20261221T1900Z.areas.from-197ce35ccd84.patch",
+      "sha256": "6d70e1476cdea51063e24a4649b532d6ce74f0186c7ccd740ce5ed0474409b0d",
+      "size": 120
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "9c7026f5e4ac3bb1b9e6158eb41f02e47fea106725904428d54c90208e8a2793",
+      "from": "20261221T0800Z",
+      "name": "saint-helena.20261221T1900Z.1m.from-9c7026f5e4ac.patch",
+      "sha256": "759f8217bc5f24fff819b7fbac325bde703dc498a39b8a2852e4c6af845a9388",
+      "size": 4540
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "ecd74d36e030ff7cdb0d0bbb41ef750a683df51d4206ddf947e553598c53fbc6",
+      "from": "20261221T0800Z",
+      "name": "saint-helena.20261221T1900Z.route.from-ecd74d36e030.patch",
+      "sha256": "e44e99b43a39a13518089e78376b1646bf18eea97604d306f794acc4e8e5f926",
+      "size": 1464
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "2ee9a0badb5965da6b63e880a4ff172ea2ed3519a3697fdc3945580ef61684ad",
+      "from": "20261221T0800Z",
+      "name": "saint-helena.20261221T1900Z.search.from-2ee9a0badb59.patch",
+      "sha256": "0536075ece1c8ec8f8193df709f4404415000505469cdef99bbf3ae304b9912c",
+      "size": 589
+     }
+    ]
+   },
+   "region": "saint-helena",
+   "release": "patches-2026-12-21",
+   "sequenceNumber": 125124,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T19:00:00Z"
   }
  ],
  "day": "20261221",
