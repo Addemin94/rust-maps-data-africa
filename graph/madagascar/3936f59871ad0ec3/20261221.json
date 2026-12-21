@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:14:16Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "madagascar.1m.hxb",
+      "sha256": "4f44fe30f8eaa062276ea1187feac357ca7a3d35f2de9db41ed4687fbd7eae62",
+      "size": 99206602
+     },
+     {
+      "name": "madagascar.route",
+      "sha256": "6620d8dddde247ca23dc3d5d3eda8eacfa70bc3ca47559b3493955929900dee4",
+      "size": 45619656
+     },
+     {
+      "name": "madagascar.areas",
+      "sha256": "19c6bfc289a287a2a8269ad7f0af001cb9212b4a700f97e2b00e4f462c6d4798",
+      "size": 85577
+     },
+     {
+      "name": "madagascar.search",
+      "sha256": "745bc6167c1dcb265058df6cf6aee30f1ffe4dd87561d434e26fa78a069d38af",
+      "size": 2864620
+     },
+     {
+      "name": "madagascar.coverage.geojson",
+      "sha256": "73a8a79b8c9089c797dd236f409a9e438f163a112eb3bbc4a11fe676c5344991",
+      "size": 589
+     }
+    ],
+    "name": "madagascar.tar.zst",
+    "sha256": "1e9b143f3d8aa750a3b7d800e39166f503f60a25c5667a930d560952da11186d",
+    "size": 133699843
+   },
+   "epoch": "3936f59871ad0ec3",
+   "epoch_started": "2026-12-21T08:14:16Z",
+   "files": {
+    "areas": {
+     "name": "madagascar.areas",
+     "sha256": "19c6bfc289a287a2a8269ad7f0af001cb9212b4a700f97e2b00e4f462c6d4798",
+     "size": 85577
+    },
+    "hxb": {
+     "name": "madagascar.1m.hxb",
+     "sha256": "4f44fe30f8eaa062276ea1187feac357ca7a3d35f2de9db41ed4687fbd7eae62",
+     "size": 99206602
+    },
+    "route": {
+     "name": "madagascar.route",
+     "sha256": "6620d8dddde247ca23dc3d5d3eda8eacfa70bc3ca47559b3493955929900dee4",
+     "size": 45619656
+    },
+    "search": {
+     "name": "madagascar.search",
+     "sha256": "745bc6167c1dcb265058df6cf6aee30f1ffe4dd87561d434e26fa78a069d38af",
+     "size": 2864620
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "madagascar",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "3936f59871ad0ec3",
+ "region": "madagascar",
+ "schema": 1
+}
