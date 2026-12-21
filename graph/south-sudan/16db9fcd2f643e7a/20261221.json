@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:26:55Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "south-sudan.1m.hxb",
+      "sha256": "1b738c6e823781cd322c69e9d32c3fd1c140126141245c9daeb3e63f12adfba4",
+      "size": 29525987
+     },
+     {
+      "name": "south-sudan.route",
+      "sha256": "cea5a8b80551004d5872a102390edd1a40aaaec5a7f5123dd8b27ddbd78e6d3e",
+      "size": 6248656
+     },
+     {
+      "name": "south-sudan.areas",
+      "sha256": "a377fd3e3140d9b11d72decdd659ed7cb2cf1fb065ba493f7677313884abde68",
+      "size": 12756
+     },
+     {
+      "name": "south-sudan.search",
+      "sha256": "f407727df6a417aa91a18ebec179c9b84a9aec708defa7909017627dd260dd19",
+      "size": 491198
+     },
+     {
+      "name": "south-sudan.coverage.geojson",
+      "sha256": "adb7235ccd811bcab13272db2a531c056bfb110d1350a00a3275cae1c4537bda",
+      "size": 7747
+     }
+    ],
+    "name": "south-sudan.tar.zst",
+    "sha256": "268174bfb38e4a96e45144d68f68c1a58b873d568612b413ad7b28fdfc065268",
+    "size": 34184472
+   },
+   "epoch": "16db9fcd2f643e7a",
+   "epoch_started": "2026-12-21T08:26:55Z",
+   "files": {
+    "areas": {
+     "name": "south-sudan.areas",
+     "sha256": "a377fd3e3140d9b11d72decdd659ed7cb2cf1fb065ba493f7677313884abde68",
+     "size": 12756
+    },
+    "hxb": {
+     "name": "south-sudan.1m.hxb",
+     "sha256": "1b738c6e823781cd322c69e9d32c3fd1c140126141245c9daeb3e63f12adfba4",
+     "size": 29525987
+    },
+    "route": {
+     "name": "south-sudan.route",
+     "sha256": "cea5a8b80551004d5872a102390edd1a40aaaec5a7f5123dd8b27ddbd78e6d3e",
+     "size": 6248656
+    },
+    "search": {
+     "name": "south-sudan.search",
+     "sha256": "f407727df6a417aa91a18ebec179c9b84a9aec708defa7909017627dd260dd19",
+     "size": 491198
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "south-sudan",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "16db9fcd2f643e7a",
+ "region": "south-sudan",
+ "schema": 1
+}
