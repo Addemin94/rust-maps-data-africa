@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:42:12Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "seychelles.1m.hxb",
+      "sha256": "d422d2cffa4b848d9986492573c032c71ba56740f466df8fab2989b7111647ad",
+      "size": 731953
+     },
+     {
+      "name": "seychelles.route",
+      "sha256": "23a5b9b8f1f15f3ed33dabd881a80953f4a421be6597dfa4a0ced711677728ac",
+      "size": 79136
+     },
+     {
+      "name": "seychelles.areas",
+      "sha256": "c047c8e878420fa8db37e86e9c4aa1f8d5a26bd3f44b6a9a517e4f5da2bfcb17",
+      "size": 2464
+     },
+     {
+      "name": "seychelles.search",
+      "sha256": "a4d92b1b639f4013b3c4ecead46b9fbb08ba342afdc31f6d88f1648e73e6984c",
+      "size": 186905
+     },
+     {
+      "name": "seychelles.coverage.geojson",
+      "sha256": "cc2e8488de6b710fa6311a9a90b8fc64da364fe36832c234255254c3051d499d",
+      "size": 3519
+     }
+    ],
+    "name": "seychelles.tar.zst",
+    "sha256": "dac5d7ff91e06a6fe24fc8eff2fdc1cdd9e20061317148dba96831e3a3184878",
+    "size": 890603
+   },
+   "epoch": "58aae2181a1d9ee0",
+   "epoch_started": "2026-12-21T08:42:12Z",
+   "files": {
+    "areas": {
+     "name": "seychelles.areas",
+     "sha256": "c047c8e878420fa8db37e86e9c4aa1f8d5a26bd3f44b6a9a517e4f5da2bfcb17",
+     "size": 2464
+    },
+    "hxb": {
+     "name": "seychelles.1m.hxb",
+     "sha256": "d422d2cffa4b848d9986492573c032c71ba56740f466df8fab2989b7111647ad",
+     "size": 731953
+    },
+    "route": {
+     "name": "seychelles.route",
+     "sha256": "23a5b9b8f1f15f3ed33dabd881a80953f4a421be6597dfa4a0ced711677728ac",
+     "size": 79136
+    },
+    "search": {
+     "name": "seychelles.search",
+     "sha256": "a4d92b1b639f4013b3c4ecead46b9fbb08ba342afdc31f6d88f1648e73e6984c",
+     "size": 186905
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "seychelles",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "58aae2181a1d9ee0",
+ "region": "seychelles",
+ "schema": 1
+}
