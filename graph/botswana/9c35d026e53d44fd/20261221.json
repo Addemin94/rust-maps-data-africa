@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:32:28Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "botswana.1m.hxb",
+      "sha256": "382d8b86ced110258cfb23b87bcf90565bfaf1a96cca62eff96182936acd3e60",
+      "size": 19167411
+     },
+     {
+      "name": "botswana.route",
+      "sha256": "12a56194c1471f07b5d10501ff9e60f03724279927f4b1767de6b437561a3420",
+      "size": 6272080
+     },
+     {
+      "name": "botswana.areas",
+      "sha256": "ea56525ee8dba43c0559df7e5bb1449e9515c92b4fdf9dd4167dbd7edbc6fd9d",
+      "size": 1819
+     },
+     {
+      "name": "botswana.search",
+      "sha256": "50ceedb195792a1603630c80130e8fc8dd55f1ba7c0a69fe7fed9ba371fd9c60",
+      "size": 634112
+     },
+     {
+      "name": "botswana.coverage.geojson",
+      "sha256": "79b5dce2b46a87691bc931815c795d52a43690b21c72bb84d88cdc7eed9836a0",
+      "size": 48072
+     }
+    ],
+    "name": "botswana.tar.zst",
+    "sha256": "3df274cea0edeb7319dc140df4202b1cf315f8d88cbded5b5011656e8a0a208b",
+    "size": 23811106
+   },
+   "epoch": "9c35d026e53d44fd",
+   "epoch_started": "2026-12-21T08:32:28Z",
+   "files": {
+    "areas": {
+     "name": "botswana.areas",
+     "sha256": "ea56525ee8dba43c0559df7e5bb1449e9515c92b4fdf9dd4167dbd7edbc6fd9d",
+     "size": 1819
+    },
+    "hxb": {
+     "name": "botswana.1m.hxb",
+     "sha256": "382d8b86ced110258cfb23b87bcf90565bfaf1a96cca62eff96182936acd3e60",
+     "size": 19167411
+    },
+    "route": {
+     "name": "botswana.route",
+     "sha256": "12a56194c1471f07b5d10501ff9e60f03724279927f4b1767de6b437561a3420",
+     "size": 6272080
+    },
+    "search": {
+     "name": "botswana.search",
+     "sha256": "50ceedb195792a1603630c80130e8fc8dd55f1ba7c0a69fe7fed9ba371fd9c60",
+     "size": 634112
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "botswana",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "9c35d026e53d44fd",
+ "region": "botswana",
+ "schema": 1
+}
