@@ -67,6 +67,80 @@
    "sequenceNumber": 125113,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-21T08:00:00Z"
+  },
+  {
+   "build": "20261221T1900Z",
+   "built": "2026-12-21T19:22:17Z",
+   "epoch": "f4239f8db3192507",
+   "epoch_started": "2026-12-21T08:39:53Z",
+   "files": {
+    "areas": {
+     "name": "mauritius.areas",
+     "sha256": "b1c0d04eaeb281f3052c05eae17c8c0f4aac25031625769979cc7fd96b5f0dab",
+     "size": 17849
+    },
+    "hxb": {
+     "logical_sha256": "c78721fdad58923ef60bee477e281d932db1ce354f42b40c1f3cc32437fd1d28",
+     "name": "mauritius.1m.hxb",
+     "sha256": "6fdbdf9ec74216060a92f492aaacf32d7ef2f465dc87dda57686a58c98003cc4",
+     "size": 2710083
+    },
+    "route": {
+     "name": "mauritius.route",
+     "sha256": "5437beea8694b1d17e0580f8f7f6d718d6e105f4c0a6e47d437883b574f6ed48",
+     "size": 1162656
+    },
+    "search": {
+     "name": "mauritius.search",
+     "sha256": "d23072352a7b8735859c6acf02405ec10ee9c3dbec41b9565d3c2f142541d242",
+     "size": 1131819
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "8285ac0d2ea59c638531eb5aaa0ac43ac85002c54945e9303d72fe458cbbf6f8",
+      "from": "20261221T0800Z",
+      "name": "mauritius.20261221T1900Z.areas.from-8285ac0d2ea5.patch",
+      "sha256": "233c0d2bd5ab0206e5b133d770aa162e224197381fb1bea18cb8387320cb1db9",
+      "size": 147
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "49b22d6a2b3679f02e66c99900e3caf2df9057f6ec52af581b416daf095d13f8",
+      "from": "20261221T0800Z",
+      "name": "mauritius.20261221T1900Z.1m.from-49b22d6a2b36.patch",
+      "sha256": "12b7d388dfcd23f0fa79ba67695bb6f1bb670c7e64223f78201fa355679646b0",
+      "size": 109660
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "f1bcb96458e0a1006b72ab5a90a570f52834ec7623277bac3f3c24cf4394709f",
+      "from": "20261221T0800Z",
+      "name": "mauritius.20261221T1900Z.route.from-f1bcb96458e0.patch",
+      "sha256": "b603be17f75d2a806af9702ce0346c7d08092b530dbc418724b2a217675e8d7e",
+      "size": 9025
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "777ab6d099a628d493ef75d6bc363a3130650364ec84d9904023be9444327b6b",
+      "from": "20261221T0800Z",
+      "name": "mauritius.20261221T1900Z.search.from-777ab6d099a6.patch",
+      "sha256": "f8c77ecf45ba50e24ff84677c098be0436629152fb2e260b00006bf573d149ae",
+      "size": 1031
+     }
+    ]
+   },
+   "region": "mauritius",
+   "release": "patches-2026-12-21",
+   "sequenceNumber": 125124,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T19:00:00Z"
   }
  ],
  "day": "20261221",
