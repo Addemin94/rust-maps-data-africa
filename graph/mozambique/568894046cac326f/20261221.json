@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:19:21Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "mozambique.1m.hxb",
+      "sha256": "17a732f2fb99bc4948f8672b1952887ce42b921cbe63e589df40a918f2930099",
+      "size": 61573573
+     },
+     {
+      "name": "mozambique.route",
+      "sha256": "e7e223aa000186c2a44632ca231c2e9ad279897f3a7129871b15782cca865c8a",
+      "size": 20185624
+     },
+     {
+      "name": "mozambique.areas",
+      "sha256": "0b0475bfe6c96d37686ecbdba508758e3f4cc297f5d0eacc11f562e5b742347d",
+      "size": 37697
+     },
+     {
+      "name": "mozambique.search",
+      "sha256": "8c7be94b82fe7f69a310975ca8ede1f3fd0c3310a007f081c20bcc00a9b0470f",
+      "size": 1280859
+     },
+     {
+      "name": "mozambique.coverage.geojson",
+      "sha256": "c0d75555105dd44a4e39300f9b82ff2f1017f96dea1bcd996d295ebeacf7b40d",
+      "size": 8101
+     }
+    ],
+    "name": "mozambique.tar.zst",
+    "sha256": "9a94a43f655663dbddd62ed5f36163c9abc65ad27512a0c6a0a508156a0111cc",
+    "size": 74271071
+   },
+   "epoch": "568894046cac326f",
+   "epoch_started": "2026-12-21T08:19:21Z",
+   "files": {
+    "areas": {
+     "name": "mozambique.areas",
+     "sha256": "0b0475bfe6c96d37686ecbdba508758e3f4cc297f5d0eacc11f562e5b742347d",
+     "size": 37697
+    },
+    "hxb": {
+     "name": "mozambique.1m.hxb",
+     "sha256": "17a732f2fb99bc4948f8672b1952887ce42b921cbe63e589df40a918f2930099",
+     "size": 61573573
+    },
+    "route": {
+     "name": "mozambique.route",
+     "sha256": "e7e223aa000186c2a44632ca231c2e9ad279897f3a7129871b15782cca865c8a",
+     "size": 20185624
+    },
+    "search": {
+     "name": "mozambique.search",
+     "sha256": "8c7be94b82fe7f69a310975ca8ede1f3fd0c3310a007f081c20bcc00a9b0470f",
+     "size": 1280859
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "mozambique",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "568894046cac326f",
+ "region": "mozambique",
+ "schema": 1
+}
