@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:20:45Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "cameroon.1m.hxb",
+      "sha256": "1852c7e2ef9d03ec1500679e8804e9f38b72ea6c97cb61c3e63ed383c7a7ca31",
+      "size": 67277653
+     },
+     {
+      "name": "cameroon.route",
+      "sha256": "b6948aace407d32e1f932090b28db1ac6da4761a6a8a705d14a3a50b26330212",
+      "size": 8874136
+     },
+     {
+      "name": "cameroon.areas",
+      "sha256": "dc842d7b056761e9a93540cacc99a1c6b151e6db2f1b5630dbe2bf64f9ecc8da",
+      "size": 47686
+     },
+     {
+      "name": "cameroon.search",
+      "sha256": "83c7a4e81354c8d855a428fec8f0a25f2c75cde2c8e0e15b610f152d76ea6521",
+      "size": 3700214
+     },
+     {
+      "name": "cameroon.coverage.geojson",
+      "sha256": "f164d6aeef05cba98e7736e3d1a375714feada27bc26c075486cfbacae6f5bdf",
+      "size": 8439
+     }
+    ],
+    "name": "cameroon.tar.zst",
+    "sha256": "812f22ccc6b73d2bd833e3eea60d609e99cdf1243284edc9595a3f6aaa72afb7",
+    "size": 74756871
+   },
+   "epoch": "52331c776ba21a5d",
+   "epoch_started": "2026-12-21T08:20:45Z",
+   "files": {
+    "areas": {
+     "name": "cameroon.areas",
+     "sha256": "dc842d7b056761e9a93540cacc99a1c6b151e6db2f1b5630dbe2bf64f9ecc8da",
+     "size": 47686
+    },
+    "hxb": {
+     "name": "cameroon.1m.hxb",
+     "sha256": "1852c7e2ef9d03ec1500679e8804e9f38b72ea6c97cb61c3e63ed383c7a7ca31",
+     "size": 67277653
+    },
+    "route": {
+     "name": "cameroon.route",
+     "sha256": "b6948aace407d32e1f932090b28db1ac6da4761a6a8a705d14a3a50b26330212",
+     "size": 8874136
+    },
+    "search": {
+     "name": "cameroon.search",
+     "sha256": "83c7a4e81354c8d855a428fec8f0a25f2c75cde2c8e0e15b610f152d76ea6521",
+     "size": 3700214
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "cameroon",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "52331c776ba21a5d",
+ "region": "cameroon",
+ "schema": 1
+}
