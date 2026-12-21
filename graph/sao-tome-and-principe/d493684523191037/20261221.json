@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:43:55Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "sao-tome-and-principe.1m.hxb",
+      "sha256": "011493a7d1341bb64705854bcf8f23b773c6ea15ec6250d2520e3aa73aef9ad2",
+      "size": 429777
+     },
+     {
+      "name": "sao-tome-and-principe.route",
+      "sha256": "5f0abd8b6ee1439dce3dc04e01561c3dafdd650fcfc7bfcc270f9b5e11e9e0ed",
+      "size": 58368
+     },
+     {
+      "name": "sao-tome-and-principe.areas",
+      "sha256": "6c63d56ce4ef07bed809ec2cb0fd7ce007ebaa61226321a3ed8e620709613961",
+      "size": 2262
+     },
+     {
+      "name": "sao-tome-and-principe.search",
+      "sha256": "e96c009983c204ec4e9ec76cdbdfa40ef40a2654979b0fc092f4ab9b98246178",
+      "size": 93318
+     },
+     {
+      "name": "sao-tome-and-principe.coverage.geojson",
+      "sha256": "39e8779b8cbb3c262fe3c1517edea80b533f09eac5ca09938e1bdf57303e2b69",
+      "size": 799
+     }
+    ],
+    "name": "sao-tome-and-principe.tar.zst",
+    "sha256": "ca87fa34a823425a3451137426e10409dc4338224bc4bf71330d7915b76b7e7f",
+    "size": 522280
+   },
+   "epoch": "d493684523191037",
+   "epoch_started": "2026-12-21T08:43:55Z",
+   "files": {
+    "areas": {
+     "name": "sao-tome-and-principe.areas",
+     "sha256": "6c63d56ce4ef07bed809ec2cb0fd7ce007ebaa61226321a3ed8e620709613961",
+     "size": 2262
+    },
+    "hxb": {
+     "name": "sao-tome-and-principe.1m.hxb",
+     "sha256": "011493a7d1341bb64705854bcf8f23b773c6ea15ec6250d2520e3aa73aef9ad2",
+     "size": 429777
+    },
+    "route": {
+     "name": "sao-tome-and-principe.route",
+     "sha256": "5f0abd8b6ee1439dce3dc04e01561c3dafdd650fcfc7bfcc270f9b5e11e9e0ed",
+     "size": 58368
+    },
+    "search": {
+     "name": "sao-tome-and-principe.search",
+     "sha256": "e96c009983c204ec4e9ec76cdbdfa40ef40a2654979b0fc092f4ab9b98246178",
+     "size": 93318
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "sao-tome-and-principe",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "d493684523191037",
+ "region": "sao-tome-and-principe",
+ "schema": 1
+}
