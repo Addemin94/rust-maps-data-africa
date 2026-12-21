@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:39:53Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "mauritius.1m.hxb",
+      "sha256": "49b22d6a2b3679f02e66c99900e3caf2df9057f6ec52af581b416daf095d13f8",
+      "size": 2708509
+     },
+     {
+      "name": "mauritius.route",
+      "sha256": "f1bcb96458e0a1006b72ab5a90a570f52834ec7623277bac3f3c24cf4394709f",
+      "size": 1162488
+     },
+     {
+      "name": "mauritius.areas",
+      "sha256": "8285ac0d2ea59c638531eb5aaa0ac43ac85002c54945e9303d72fe458cbbf6f8",
+      "size": 17849
+     },
+     {
+      "name": "mauritius.search",
+      "sha256": "777ab6d099a628d493ef75d6bc363a3130650364ec84d9904023be9444327b6b",
+      "size": 1131491
+     },
+     {
+      "name": "mauritius.coverage.geojson",
+      "sha256": "74846b84db3e2111f7b361a1eb4476356be9b5d13f97dc41e6ae8322c37e11db",
+      "size": 3036
+     }
+    ],
+    "name": "mauritius.tar.zst",
+    "sha256": "b22b00fb8eddb8cb4cef3da5649121c1b47994bca149741cdd741e52c2127f25",
+    "size": 4126464
+   },
+   "epoch": "f4239f8db3192507",
+   "epoch_started": "2026-12-21T08:39:53Z",
+   "files": {
+    "areas": {
+     "name": "mauritius.areas",
+     "sha256": "8285ac0d2ea59c638531eb5aaa0ac43ac85002c54945e9303d72fe458cbbf6f8",
+     "size": 17849
+    },
+    "hxb": {
+     "name": "mauritius.1m.hxb",
+     "sha256": "49b22d6a2b3679f02e66c99900e3caf2df9057f6ec52af581b416daf095d13f8",
+     "size": 2708509
+    },
+    "route": {
+     "name": "mauritius.route",
+     "sha256": "f1bcb96458e0a1006b72ab5a90a570f52834ec7623277bac3f3c24cf4394709f",
+     "size": 1162488
+    },
+    "search": {
+     "name": "mauritius.search",
+     "sha256": "777ab6d099a628d493ef75d6bc363a3130650364ec84d9904023be9444327b6b",
+     "size": 1131491
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "mauritius",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "f4239f8db3192507",
+ "region": "mauritius",
+ "schema": 1
+}
