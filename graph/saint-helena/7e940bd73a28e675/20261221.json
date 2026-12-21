@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:44:02Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "saint-helena.1m.hxb",
+      "sha256": "9c7026f5e4ac3bb1b9e6158eb41f02e47fea106725904428d54c90208e8a2793",
+      "size": 292292
+     },
+     {
+      "name": "saint-helena.route",
+      "sha256": "ecd74d36e030ff7cdb0d0bbb41ef750a683df51d4206ddf947e553598c53fbc6",
+      "size": 31368
+     },
+     {
+      "name": "saint-helena.areas",
+      "sha256": "197ce35ccd84ec273a40cab59e5c2a07e2681d521d08ba6c1ea2f23db9a110e7",
+      "size": 700
+     },
+     {
+      "name": "saint-helena.search",
+      "sha256": "2ee9a0badb5965da6b63e880a4ff172ea2ed3519a3697fdc3945580ef61684ad",
+      "size": 56800
+     },
+     {
+      "name": "saint-helena.coverage.geojson",
+      "sha256": "8dc102abded8f23c20ab152a5fb54ba9b53bc69ec005c575b13d6c1b59cf6a02",
+      "size": 31850
+     }
+    ],
+    "name": "saint-helena.tar.zst",
+    "sha256": "10a479fb5a9039ab2936d33d8fb06c0da03f189f532539ffb5f42f484b618084",
+    "size": 354635
+   },
+   "epoch": "7e940bd73a28e675",
+   "epoch_started": "2026-12-21T08:44:02Z",
+   "files": {
+    "areas": {
+     "name": "saint-helena.areas",
+     "sha256": "197ce35ccd84ec273a40cab59e5c2a07e2681d521d08ba6c1ea2f23db9a110e7",
+     "size": 700
+    },
+    "hxb": {
+     "name": "saint-helena.1m.hxb",
+     "sha256": "9c7026f5e4ac3bb1b9e6158eb41f02e47fea106725904428d54c90208e8a2793",
+     "size": 292292
+    },
+    "route": {
+     "name": "saint-helena.route",
+     "sha256": "ecd74d36e030ff7cdb0d0bbb41ef750a683df51d4206ddf947e553598c53fbc6",
+     "size": 31368
+    },
+    "search": {
+     "name": "saint-helena.search",
+     "sha256": "2ee9a0badb5965da6b63e880a4ff172ea2ed3519a3697fdc3945580ef61684ad",
+     "size": 56800
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "saint-helena",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "7e940bd73a28e675",
+ "region": "saint-helena",
+ "schema": 1
+}
