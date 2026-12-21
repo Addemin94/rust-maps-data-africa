@@ -3761,78 +3761,75 @@
         "source": "openstreetmap.fr-parent"
       },
       "head": {
-        "build": "20261221T0800Z",
-        "release": "data-2026-12-21-r50757315896",
-        "full": true,
-        "level": 1,
-        "timestamp": "2026-12-21T08:00:00Z",
-        "sequenceNumber": 125113,
-        "built": "2026-12-21T08:27:55Z",
+        "build": "20261221T1900Z",
+        "release": "patches-2026-12-21",
+        "full": false,
+        "level": 0,
+        "timestamp": "2026-12-21T19:00:00Z",
+        "sequenceNumber": 125124,
+        "built": "2026-12-21T19:17:59Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "211ad180d598ba8f",
         "epoch_started": "2026-12-21T08:27:55Z",
         "files": {
           "hxb": {
             "name": "ghana.1m.hxb",
-            "size": 29901163,
-            "sha256": "7c255c59af67f9a824eb0c18091cd3180fa19d94b753f2e04934ad3a36c94f14",
-            "patches": []
+            "size": 29908319,
+            "sha256": "767b04d4e3c414b9a7bcbc2f37dd566b0ec530a4a875884b89ffa31821a1ad65",
+            "logical_sha256": "a5b843bd11442edf4a1289edcd79b2c05894798ab9200c99bb6cb36dc093f075",
+            "patches": [
+              {
+                "name": "ghana.20261221T1900Z.1m.from-7c255c59af67.patch",
+                "size": 589944,
+                "sha256": "cfdab5f3c816c232711a99040b77235337292cb70562ae322903ec778bb19b11",
+                "base_sha256": "7c255c59af67f9a824eb0c18091cd3180fa19d94b753f2e04934ad3a36c94f14"
+              }
+            ]
           },
           "route": {
             "name": "ghana.route",
-            "size": 11260840,
-            "sha256": "d9bedd4267eb89d00c4aaec1ba64cb55e6fd7c160754519396fcf51425bde76d",
-            "patches": []
+            "size": 11358120,
+            "sha256": "0780cb786985cba79815cf49820674d2cd7c8e21592bf36b6f0f2394af3085e2",
+            "patches": [
+              {
+                "name": "ghana.20261221T1900Z.route.from-d9bedd4267eb.patch",
+                "size": 117854,
+                "sha256": "6bc5b1bf7dbe532b6db12906c4b49b17a5b271efef2833cc8470b8264e391cea",
+                "base_sha256": "d9bedd4267eb89d00c4aaec1ba64cb55e6fd7c160754519396fcf51425bde76d"
+              }
+            ]
           },
           "areas": {
             "name": "ghana.areas",
             "size": 31677,
-            "sha256": "f03170d488bedd62ab61b1ae2c690f49a34f9f5101c2598f8a5ad0f06447e71f",
-            "patches": []
+            "sha256": "910700434a528e71f6142c97a0d53c30e3ea7da7e88acd4047d5d464c01c7236",
+            "patches": [
+              {
+                "name": "ghana.20261221T1900Z.areas.from-f03170d488be.patch",
+                "size": 158,
+                "sha256": "1f5e4887b99d88cab7b7afb52e7a0d185620518bcaeff14c65ea726a363b3516",
+                "base_sha256": "f03170d488bedd62ab61b1ae2c690f49a34f9f5101c2598f8a5ad0f06447e71f"
+              }
+            ]
           },
           "search": {
             "name": "ghana.search",
-            "size": 3954734,
-            "sha256": "ee1eb2a910b1cd8cb63b4defee6c17f457a89638da6d3ceb3073a681609581b0",
-            "patches": []
+            "size": 3954774,
+            "sha256": "6d32be46340a238cc36469a6f6e2b0cbeb975401289ba3c1c55c55fe1a23c08a",
+            "patches": [
+              {
+                "name": "ghana.20261221T1900Z.search.from-ee1eb2a910b1.patch",
+                "size": 753,
+                "sha256": "219361e08d2d01d3ecf8cb706381b7a97887e2531a3eeda73adff8764fe4539d",
+                "base_sha256": "ee1eb2a910b1cd8cb63b4defee6c17f457a89638da6d3ceb3073a681609581b0"
+              }
+            ]
           }
         },
         "graph": {
           "path": "graph/ghana/211ad180d598ba8f",
           "days": [
             "20261221"
-          ]
-        },
-        "bundle": {
-          "name": "ghana.tar.zst",
-          "size": 39426885,
-          "sha256": "8c038b93058a72217d61bc62cbbae152139f5f50c86d763ab7c466eda00e8a85",
-          "members": [
-            {
-              "name": "ghana.1m.hxb",
-              "size": 29901163,
-              "sha256": "7c255c59af67f9a824eb0c18091cd3180fa19d94b753f2e04934ad3a36c94f14"
-            },
-            {
-              "name": "ghana.route",
-              "size": 11260840,
-              "sha256": "d9bedd4267eb89d00c4aaec1ba64cb55e6fd7c160754519396fcf51425bde76d"
-            },
-            {
-              "name": "ghana.areas",
-              "size": 31677,
-              "sha256": "f03170d488bedd62ab61b1ae2c690f49a34f9f5101c2598f8a5ad0f06447e71f"
-            },
-            {
-              "name": "ghana.search",
-              "size": 3954734,
-              "sha256": "ee1eb2a910b1cd8cb63b4defee6c17f457a89638da6d3ceb3073a681609581b0"
-            },
-            {
-              "name": "ghana.coverage.geojson",
-              "size": 8318,
-              "sha256": "d7922fc1dc56f4376c73dbfdb21bce3acefb66ce71462297be1a76c9b082d948"
-            }
           ]
         }
       }
@@ -10090,5 +10087,5 @@
       }
     }
   },
-  "updated": "2026-12-21T19:18:00Z"
+  "updated": "2026-12-21T19:18:10Z"
 }
