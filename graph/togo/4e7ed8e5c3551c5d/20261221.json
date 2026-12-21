@@ -67,6 +67,80 @@
    "sequenceNumber": 125113,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-21T08:00:00Z"
+  },
+  {
+   "build": "20261221T1900Z",
+   "built": "2026-12-21T19:20:08Z",
+   "epoch": "4e7ed8e5c3551c5d",
+   "epoch_started": "2026-12-21T08:34:15Z",
+   "files": {
+    "areas": {
+     "name": "togo.areas",
+     "sha256": "1e018a068db26a8afec5ea1fee72480501eb46dd95600f5d279492b8ababddd7",
+     "size": 7883
+    },
+    "hxb": {
+     "logical_sha256": "ba2d310d175993854abb3fe81663d95d2e657b03b6b655d6a601973e68363229",
+     "name": "togo.1m.hxb",
+     "sha256": "acc38c8daa855ce697c5d26b8b5d95d91e75e9cd5368b650fe8788f23bf206e4",
+     "size": 15070706
+    },
+    "route": {
+     "name": "togo.route",
+     "sha256": "ff59b78911a484391dc716f87f9b7c662e0add2e9d5de740354823ecccb13145",
+     "size": 4504840
+    },
+    "search": {
+     "name": "togo.search",
+     "sha256": "60106234558f9d17f69eb58e83a5dfe4d93ec9678202e3fd0d80b736706fe5b6",
+     "size": 1616689
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "91e59f3a7216ccda2f611be16218b5778ad6ca5ee29cf35b945741c44535561c",
+      "from": "20261221T0800Z",
+      "name": "togo.20261221T1900Z.areas.from-91e59f3a7216.patch",
+      "sha256": "2b34f6ce526f92c1f0ac42052870b316ba2bf5c41764eab89ae10bd002f70e9a",
+      "size": 139
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "daf1eaae5a177f953e38405e59fed1da9ab66d5a29a79e950021f3dca6bf0b29",
+      "from": "20261221T0800Z",
+      "name": "togo.20261221T1900Z.1m.from-daf1eaae5a17.patch",
+      "sha256": "fe53ce2ccbb82c94d4513a123738431084293e299927a2f6fa44de9d52120f72",
+      "size": 58485
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "eb21c462c78d3cf14db2edb9b4898c0d8d5a79b14dcdb9b3f569289b8f80d961",
+      "from": "20261221T0800Z",
+      "name": "togo.20261221T1900Z.route.from-eb21c462c78d.patch",
+      "sha256": "84d764e9aabffec34e583ac7edf5009f2c41b2b89f644383d56c3bf21f843a5e",
+      "size": 2863
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "e1b7c96ffb400ff89921110bf970dbf991ecdec77481f36a76e3fd0926aba869",
+      "from": "20261221T0800Z",
+      "name": "togo.20261221T1900Z.search.from-e1b7c96ffb40.patch",
+      "sha256": "fc4680fbbae079716091dd11729586b8804beea63802f2f5bbb7b2896b6b96d8",
+      "size": 597
+     }
+    ]
+   },
+   "region": "togo",
+   "release": "patches-2026-12-21",
+   "sequenceNumber": 125124,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T19:00:00Z"
   }
  ],
  "day": "20261221",
