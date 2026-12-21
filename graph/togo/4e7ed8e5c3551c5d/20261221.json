@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:34:15Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "togo.1m.hxb",
+      "sha256": "daf1eaae5a177f953e38405e59fed1da9ab66d5a29a79e950021f3dca6bf0b29",
+      "size": 15070605
+     },
+     {
+      "name": "togo.route",
+      "sha256": "eb21c462c78d3cf14db2edb9b4898c0d8d5a79b14dcdb9b3f569289b8f80d961",
+      "size": 4504840
+     },
+     {
+      "name": "togo.areas",
+      "sha256": "91e59f3a7216ccda2f611be16218b5778ad6ca5ee29cf35b945741c44535561c",
+      "size": 7883
+     },
+     {
+      "name": "togo.search",
+      "sha256": "e1b7c96ffb400ff89921110bf970dbf991ecdec77481f36a76e3fd0926aba869",
+      "size": 1616689
+     },
+     {
+      "name": "togo.coverage.geojson",
+      "sha256": "41ceccb6fbd1dc9e182334c3f7b8a3213a2ba52a3a20f1c4460764c3fcafa4ca",
+      "size": 4803
+     }
+    ],
+    "name": "togo.tar.zst",
+    "sha256": "a1fb4dac92f0d47435293fddc402ae890a534655e197edba88fe96b4f0874f1a",
+    "size": 19025650
+   },
+   "epoch": "4e7ed8e5c3551c5d",
+   "epoch_started": "2026-12-21T08:34:15Z",
+   "files": {
+    "areas": {
+     "name": "togo.areas",
+     "sha256": "91e59f3a7216ccda2f611be16218b5778ad6ca5ee29cf35b945741c44535561c",
+     "size": 7883
+    },
+    "hxb": {
+     "name": "togo.1m.hxb",
+     "sha256": "daf1eaae5a177f953e38405e59fed1da9ab66d5a29a79e950021f3dca6bf0b29",
+     "size": 15070605
+    },
+    "route": {
+     "name": "togo.route",
+     "sha256": "eb21c462c78d3cf14db2edb9b4898c0d8d5a79b14dcdb9b3f569289b8f80d961",
+     "size": 4504840
+    },
+    "search": {
+     "name": "togo.search",
+     "sha256": "e1b7c96ffb400ff89921110bf970dbf991ecdec77481f36a76e3fd0926aba869",
+     "size": 1616689
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "togo",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "4e7ed8e5c3551c5d",
+ "region": "togo",
+ "schema": 1
+}
