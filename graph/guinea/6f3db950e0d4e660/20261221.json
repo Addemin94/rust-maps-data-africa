@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:27:57Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "guinea.1m.hxb",
+      "sha256": "0058eba3c6ca5c1812b85346e3797a71a609aaec71b611649f3593ccd24042b8",
+      "size": 28016653
+     },
+     {
+      "name": "guinea.route",
+      "sha256": "925419f449db19c0bfc2090006867c18e3e416974693f23b503b8b5841c3e0de",
+      "size": 8003584
+     },
+     {
+      "name": "guinea.areas",
+      "sha256": "917484d09fa19c9bf4b81cd6b336a78fe6c7ea54cfa50149c18c3c241c076b62",
+      "size": 31696
+     },
+     {
+      "name": "guinea.search",
+      "sha256": "168ee414373f35d526874775fe0add94ba9a08d6b33cb399ab96c142ddca6f5b",
+      "size": 1641052
+     },
+     {
+      "name": "guinea.coverage.geojson",
+      "sha256": "cf9a8395f6f199ab884dcd0bcf4315233937bb3d7514a69d9eb2d6dc30966f54",
+      "size": 17718
+     }
+    ],
+    "name": "guinea.tar.zst",
+    "sha256": "b6b7443576820f854a76435858a8bd921dd2beb490ed9e51dc6a4070ac787e6e",
+    "size": 34096460
+   },
+   "epoch": "6f3db950e0d4e660",
+   "epoch_started": "2026-12-21T08:27:57Z",
+   "files": {
+    "areas": {
+     "name": "guinea.areas",
+     "sha256": "917484d09fa19c9bf4b81cd6b336a78fe6c7ea54cfa50149c18c3c241c076b62",
+     "size": 31696
+    },
+    "hxb": {
+     "name": "guinea.1m.hxb",
+     "sha256": "0058eba3c6ca5c1812b85346e3797a71a609aaec71b611649f3593ccd24042b8",
+     "size": 28016653
+    },
+    "route": {
+     "name": "guinea.route",
+     "sha256": "925419f449db19c0bfc2090006867c18e3e416974693f23b503b8b5841c3e0de",
+     "size": 8003584
+    },
+    "search": {
+     "name": "guinea.search",
+     "sha256": "168ee414373f35d526874775fe0add94ba9a08d6b33cb399ab96c142ddca6f5b",
+     "size": 1641052
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "guinea",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "6f3db950e0d4e660",
+ "region": "guinea",
+ "schema": 1
+}
