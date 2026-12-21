@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:28:18Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "lesotho.1m.hxb",
+      "sha256": "f24af3882085d34bcf6ac71cc9127ca7d1e9d3a66683ded306cadc6362276335",
+      "size": 28722222
+     },
+     {
+      "name": "lesotho.route",
+      "sha256": "dc1f03c7eddcdde145ce2354d7e03c1e453907da1b65be7310439833b2f3cbde",
+      "size": 3510744
+     },
+     {
+      "name": "lesotho.areas",
+      "sha256": "ec4fa3c4a806083f061736c2ae495650926188d6d171292b3806f25646a4fdbb",
+      "size": 2505
+     },
+     {
+      "name": "lesotho.search",
+      "sha256": "f509bc03c7f59b759fdf42b27a4596db0c230ee26b9fa4a5f264d337bad0bd83",
+      "size": 929331
+     },
+     {
+      "name": "lesotho.coverage.geojson",
+      "sha256": "16dc210849ca6315881f7a6ed2ab9bf43f01c1a529791b4c4447ce2915bf36b3",
+      "size": 4552
+     }
+    ],
+    "name": "lesotho.tar.zst",
+    "sha256": "2982a18c94b30ab8e55c25deb7d3cfceb43fc8b0991bc03f24c0c9205e4c4e00",
+    "size": 31589540
+   },
+   "epoch": "46a2cb9863edb7ed",
+   "epoch_started": "2026-12-21T08:28:18Z",
+   "files": {
+    "areas": {
+     "name": "lesotho.areas",
+     "sha256": "ec4fa3c4a806083f061736c2ae495650926188d6d171292b3806f25646a4fdbb",
+     "size": 2505
+    },
+    "hxb": {
+     "name": "lesotho.1m.hxb",
+     "sha256": "f24af3882085d34bcf6ac71cc9127ca7d1e9d3a66683ded306cadc6362276335",
+     "size": 28722222
+    },
+    "route": {
+     "name": "lesotho.route",
+     "sha256": "dc1f03c7eddcdde145ce2354d7e03c1e453907da1b65be7310439833b2f3cbde",
+     "size": 3510744
+    },
+    "search": {
+     "name": "lesotho.search",
+     "sha256": "f509bc03c7f59b759fdf42b27a4596db0c230ee26b9fa4a5f264d337bad0bd83",
+     "size": 929331
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "lesotho",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "46a2cb9863edb7ed",
+ "region": "lesotho",
+ "schema": 1
+}
