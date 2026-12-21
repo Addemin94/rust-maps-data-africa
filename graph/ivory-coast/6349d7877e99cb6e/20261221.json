@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:30:47Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "ivory-coast.1m.hxb",
+      "sha256": "35de5852d841484ac7a724e6b17f1217d36c0d32c9ffe787ca5dd750af2e9ea0",
+      "size": 24314482
+     },
+     {
+      "name": "ivory-coast.route",
+      "sha256": "c9caed0cb325190075b1a671be0b79582a44442e5576864fe7d5fb7ebc5eac60",
+      "size": 6536912
+     },
+     {
+      "name": "ivory-coast.areas",
+      "sha256": "9e889a630a55dfdd776ba9d31d4fee747ad8504a84920f79c8ed667bfd116d4f",
+      "size": 16005
+     },
+     {
+      "name": "ivory-coast.search",
+      "sha256": "f5d208d2b326ba4676097531cd88cc348abf284906afe53b9736e1cf797035f2",
+      "size": 5126126
+     },
+     {
+      "name": "ivory-coast.coverage.geojson",
+      "sha256": "a287529f28a3dc7434df12f3a52804878087bc214bdbbb7233820579790e9a90",
+      "size": 13663
+     }
+    ],
+    "name": "ivory-coast.tar.zst",
+    "sha256": "13f42fb36bd87f3fb0794793ec4c83388e8a882e67a3ee2a37731f420fc3b442",
+    "size": 31221704
+   },
+   "epoch": "6349d7877e99cb6e",
+   "epoch_started": "2026-12-21T08:30:47Z",
+   "files": {
+    "areas": {
+     "name": "ivory-coast.areas",
+     "sha256": "9e889a630a55dfdd776ba9d31d4fee747ad8504a84920f79c8ed667bfd116d4f",
+     "size": 16005
+    },
+    "hxb": {
+     "name": "ivory-coast.1m.hxb",
+     "sha256": "35de5852d841484ac7a724e6b17f1217d36c0d32c9ffe787ca5dd750af2e9ea0",
+     "size": 24314482
+    },
+    "route": {
+     "name": "ivory-coast.route",
+     "sha256": "c9caed0cb325190075b1a671be0b79582a44442e5576864fe7d5fb7ebc5eac60",
+     "size": 6536912
+    },
+    "search": {
+     "name": "ivory-coast.search",
+     "sha256": "f5d208d2b326ba4676097531cd88cc348abf284906afe53b9736e1cf797035f2",
+     "size": 5126126
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "ivory-coast",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "6349d7877e99cb6e",
+ "region": "ivory-coast",
+ "schema": 1
+}
