@@ -67,6 +67,80 @@
    "sequenceNumber": 125113,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-21T08:00:00Z"
+  },
+  {
+   "build": "20261221T1900Z",
+   "built": "2026-12-21T19:22:53Z",
+   "epoch": "6f749b58d45056f5",
+   "epoch_started": "2026-12-21T08:42:53Z",
+   "files": {
+    "areas": {
+     "name": "equatorial-guinea.areas",
+     "sha256": "e758b576ed5baaeb6a7141fb38f00bd4f2e9c984d9b47543af3e7dee72a03914",
+     "size": 4888
+    },
+    "hxb": {
+     "logical_sha256": "9b12de59a4ed1f44d15f43ab23c27771d72a7706e79e3ab87f2230b3f0579ad2",
+     "name": "equatorial-guinea.1m.hxb",
+     "sha256": "116092207f6248352b7c11fdf261941622f846ec84e4469f08f6cbe8a3f7eb8c",
+     "size": 1791676
+    },
+    "route": {
+     "name": "equatorial-guinea.route",
+     "sha256": "070b9d6e83a7d1529cc5f810544488493a6d1ed8bdbed39d67d2e4e345950a77",
+     "size": 313024
+    },
+    "search": {
+     "name": "equatorial-guinea.search",
+     "sha256": "7fa631e7b8078c42c5944dab682a0fbb03a7980eb59566b4009a186bce5ad52b",
+     "size": 119872
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "60517b1097c44702bb39653e012faa060601017b5c0b564616b3fe2d1180131a",
+      "from": "20261221T0800Z",
+      "name": "equatorial-guinea.20261221T1900Z.areas.from-60517b1097c4.patch",
+      "sha256": "d77c4a7f6ab578a650e8084e4f5b50587cb393af9c2d4b2b5d057a489851a6fc",
+      "size": 121
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "e46ec3d49e1e3fa9d1e0ce21c43831e3452f187c70833324df012f7f99eeed76",
+      "from": "20261221T0800Z",
+      "name": "equatorial-guinea.20261221T1900Z.1m.from-e46ec3d49e1e.patch",
+      "sha256": "2985fd31db8758536cb374d7402e57378281aa546a4713405aa3405498866a29",
+      "size": 4638
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "32c393c4499fddb22ba6995ed5b7efb8afc203c85b0e3eb016ee6a68eebe5f1c",
+      "from": "20261221T0800Z",
+      "name": "equatorial-guinea.20261221T1900Z.route.from-32c393c4499f.patch",
+      "sha256": "8228daa35dccaa45e0472a49a6f939b58a4db5bce8704e059e4b86be75418224",
+      "size": 1693
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "d3a138ec9d030fe78c9d03ecf40b6c7ad4a91de87edac00ca628c4b1be6edd53",
+      "from": "20261221T0800Z",
+      "name": "equatorial-guinea.20261221T1900Z.search.from-d3a138ec9d03.patch",
+      "sha256": "f6cb754017f679d519ad78c4742fd683a90591b9ffbe6e4a0aa36f9ebf9cf279",
+      "size": 610
+     }
+    ]
+   },
+   "region": "equatorial-guinea",
+   "release": "patches-2026-12-21",
+   "sequenceNumber": 125124,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T19:00:00Z"
   }
  ],
  "day": "20261221",
