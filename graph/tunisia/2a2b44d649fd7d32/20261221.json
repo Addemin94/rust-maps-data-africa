@@ -67,6 +67,80 @@
    "sequenceNumber": 125113,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-21T08:00:00Z"
+  },
+  {
+   "build": "20261221T1900Z",
+   "built": "2026-12-21T19:18:50Z",
+   "epoch": "2a2b44d649fd7d32",
+   "epoch_started": "2026-12-21T08:30:28Z",
+   "files": {
+    "areas": {
+     "name": "tunisia.areas",
+     "sha256": "8933dc48359ac18867226b7df3da4b7c5b4d0874e923d1b232e047d1f38a29f4",
+     "size": 140299
+    },
+    "hxb": {
+     "logical_sha256": "29447a5274a2a73e41ce47108013dd0a9889e246508edfc8addb7c256a8b08df",
+     "name": "tunisia.1m.hxb",
+     "sha256": "84557d65e221bf9dc1148036b56b389b65f43494ab5428111b57f140f8500bbc",
+     "size": 17743425
+    },
+    "route": {
+     "name": "tunisia.route",
+     "sha256": "14d590cf6ae2c17c028781efd7dd0e8895c6afc8684e451edf19ef34c6f680e6",
+     "size": 13183168
+    },
+    "search": {
+     "name": "tunisia.search",
+     "sha256": "e00c282985678031bbf0dbc9dc6df25bbaa5d6c870b223214ea5cdc7fe14fc7d",
+     "size": 4253996
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "7aa1c90832d28f651dc6be995610711447420a63df3c13fde8419545bef204ac",
+      "from": "20261221T0800Z",
+      "name": "tunisia.20261221T1900Z.areas.from-7aa1c90832d2.patch",
+      "sha256": "bbdf23bd266d979b22496312b480b9ef0ddf99f913bc8d0b176288d14cfef9c5",
+      "size": 328
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "aaa52cf801b3b4539c2d8d220508a5f4657d5cff70461d3e8429647a5a78bb65",
+      "from": "20261221T0800Z",
+      "name": "tunisia.20261221T1900Z.1m.from-aaa52cf801b3.patch",
+      "sha256": "7cf44d14d7788697f80c596ac4ced23e8dc9faf69663030554009801077d185d",
+      "size": 352535
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "731f6d45875f367b2445d2726f3df864246885aed39ef07c8dbd4b4e66c34694",
+      "from": "20261221T0800Z",
+      "name": "tunisia.20261221T1900Z.route.from-731f6d45875f.patch",
+      "sha256": "9b59b0b0960e83b31f21fa33319d171a7f26a4cd9414be076c874752f949a79c",
+      "size": 16476
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "12558cef93cce52bc14d8e292f0ce605d5a7e6e883e37e2ca32beb11eab37b8e",
+      "from": "20261221T0800Z",
+      "name": "tunisia.20261221T1900Z.search.from-12558cef93cc.patch",
+      "sha256": "0f5451c088cfceb402fdd2d1d2cd41f4dcb968110571fdbf455053572f6dd493",
+      "size": 743
+     }
+    ]
+   },
+   "region": "tunisia",
+   "release": "patches-2026-12-21",
+   "sequenceNumber": 125124,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T19:00:00Z"
   }
  ],
  "day": "20261221",
