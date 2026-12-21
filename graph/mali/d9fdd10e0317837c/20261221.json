@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:24:48Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "mali.1m.hxb",
+      "sha256": "8fa5c80065a2ff6ea5ffcea7786373a4906bc8ae358fa5eb548ec752a69c3ee2",
+      "size": 47231454
+     },
+     {
+      "name": "mali.route",
+      "sha256": "df1e59fdb5a6e7044853b51b34a4bfcb1cde4358abefaa6d210adeefdb5d6325",
+      "size": 14181144
+     },
+     {
+      "name": "mali.areas",
+      "sha256": "f7b745c6457b5a1405bf754c12aa8184f387bbb690e09dade815c24d3c68bbb3",
+      "size": 8190
+     },
+     {
+      "name": "mali.search",
+      "sha256": "ceb3e38657b599a9e2bf15961ec8809eae2756a0c689569e4d4b3f8d240420f3",
+      "size": 3193316
+     },
+     {
+      "name": "mali.coverage.geojson",
+      "sha256": "36408a28c99ba1345090416a716d305bd1d5dc85ef908a35c9400c067fdcbbec",
+      "size": 7980
+     }
+    ],
+    "name": "mali.tar.zst",
+    "sha256": "e35e8b5ab3bade1b5b9847e76e808d058713f2633b4dabcb9fe9004ae2fffcfc",
+    "size": 57531232
+   },
+   "epoch": "d9fdd10e0317837c",
+   "epoch_started": "2026-12-21T08:24:48Z",
+   "files": {
+    "areas": {
+     "name": "mali.areas",
+     "sha256": "f7b745c6457b5a1405bf754c12aa8184f387bbb690e09dade815c24d3c68bbb3",
+     "size": 8190
+    },
+    "hxb": {
+     "name": "mali.1m.hxb",
+     "sha256": "8fa5c80065a2ff6ea5ffcea7786373a4906bc8ae358fa5eb548ec752a69c3ee2",
+     "size": 47231454
+    },
+    "route": {
+     "name": "mali.route",
+     "sha256": "df1e59fdb5a6e7044853b51b34a4bfcb1cde4358abefaa6d210adeefdb5d6325",
+     "size": 14181144
+    },
+    "search": {
+     "name": "mali.search",
+     "sha256": "ceb3e38657b599a9e2bf15961ec8809eae2756a0c689569e4d4b3f8d240420f3",
+     "size": 3193316
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "mali",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "d9fdd10e0317837c",
+ "region": "mali",
+ "schema": 1
+}
