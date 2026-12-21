@@ -67,6 +67,80 @@
    "sequenceNumber": 125113,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-21T08:00:00Z"
+  },
+  {
+   "build": "20261221T1900Z",
+   "built": "2026-12-21T19:22:25Z",
+   "epoch": "7df61b5c7c8244fc",
+   "epoch_started": "2026-12-21T08:41:39Z",
+   "files": {
+    "areas": {
+     "name": "western-sahara.areas",
+     "sha256": "977ce3f5a12f8109f973f342768806e763d88a6b0839cf633e0986f345e451c1",
+     "size": 5573
+    },
+    "hxb": {
+     "logical_sha256": "15f510c686b37ece56419f17c2ddb0606823f5e30b3519bbca58304597b27c0e",
+     "name": "western-sahara.1m.hxb",
+     "sha256": "7c8f62353dd39d221fe02f062215e5cda964243fc4e5c8de0bec756ac59d8189",
+     "size": 2004181
+    },
+    "route": {
+     "name": "western-sahara.route",
+     "sha256": "7752490280a468697680cc77a97b7c4e97daa8f35ffbab7a71ef1c5f69549039",
+     "size": 593080
+    },
+    "search": {
+     "name": "western-sahara.search",
+     "sha256": "1062d967e100ded0a29abbc3939af83272c22746dff82a17bf86cb7480748598",
+     "size": 241169
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "2a24584871a0493a4d4340aaf33ecd65f562b9f48b24fe84ec7e30531cc00bb1",
+      "from": "20261221T0800Z",
+      "name": "western-sahara.20261221T1900Z.areas.from-2a24584871a0.patch",
+      "sha256": "ca5bb64a0df0d7a63aa5b79613548c4d9f76d2095f803946387350371c72cf6e",
+      "size": 121
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "d673e6b325c8306aa1e19af8b4e26d8243424b35de75cdb8129efa1729c7e2c0",
+      "from": "20261221T0800Z",
+      "name": "western-sahara.20261221T1900Z.1m.from-d673e6b325c8.patch",
+      "sha256": "c371b82c137511780e09913b5367aac06a2cd141fe752816ecc673ee727c831c",
+      "size": 32265
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "4c605d2b2e6e79ccd651c63db917acf6179200ed63ac4128438023181736083a",
+      "from": "20261221T0800Z",
+      "name": "western-sahara.20261221T1900Z.route.from-4c605d2b2e6e.patch",
+      "sha256": "e601a32a24322c5a4f66f16e610a8bb0c7b3168e7689efb01adf8cbb95bd746e",
+      "size": 1716
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "4e0bc2944bc05de2f44c41db31774fb3464390f059f584ea7cc1d4d108bb0ace",
+      "from": "20261221T0800Z",
+      "name": "western-sahara.20261221T1900Z.search.from-4e0bc2944bc0.patch",
+      "sha256": "ec5a27df721481997ca5b3264827738419d0f370dad805b48950e8f9a97b0cf1",
+      "size": 591
+     }
+    ]
+   },
+   "region": "western-sahara",
+   "release": "patches-2026-12-21",
+   "sequenceNumber": 125124,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T19:00:00Z"
   }
  ],
  "day": "20261221",
