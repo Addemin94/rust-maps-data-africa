@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:15:15Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "uganda.1m.hxb",
+      "sha256": "7060af96b937ea680939b3cae2bded9b3cecc1b270820cca8c9a7ddd90c93238",
+      "size": 86168733
+     },
+     {
+      "name": "uganda.route",
+      "sha256": "eae989eabcfc1173834c2e4dcd8264825d588de02183f2c30de6f86d67361d7d",
+      "size": 20543168
+     },
+     {
+      "name": "uganda.areas",
+      "sha256": "b68a9ebc42cc76ef307c2d66cc1d2b478235f164eaefaa7e630b25a20c704b81",
+      "size": 45143
+     },
+     {
+      "name": "uganda.search",
+      "sha256": "37d05d06fbba8c2de43468a5b9cfcf4ddc691ddb60b01723d6e8583a14efa854",
+      "size": 9473328
+     },
+     {
+      "name": "uganda.coverage.geojson",
+      "sha256": "71a84b57b92129861c4933b0c69b84fd9a811e92f367080dea017c09080b66b3",
+      "size": 8547
+     }
+    ],
+    "name": "uganda.tar.zst",
+    "sha256": "7e7a688396ffc4657d2656797a5101c793c387836584561b5407d4901263845e",
+    "size": 104371815
+   },
+   "epoch": "074cdd2fca276d77",
+   "epoch_started": "2026-12-21T08:15:15Z",
+   "files": {
+    "areas": {
+     "name": "uganda.areas",
+     "sha256": "b68a9ebc42cc76ef307c2d66cc1d2b478235f164eaefaa7e630b25a20c704b81",
+     "size": 45143
+    },
+    "hxb": {
+     "name": "uganda.1m.hxb",
+     "sha256": "7060af96b937ea680939b3cae2bded9b3cecc1b270820cca8c9a7ddd90c93238",
+     "size": 86168733
+    },
+    "route": {
+     "name": "uganda.route",
+     "sha256": "eae989eabcfc1173834c2e4dcd8264825d588de02183f2c30de6f86d67361d7d",
+     "size": 20543168
+    },
+    "search": {
+     "name": "uganda.search",
+     "sha256": "37d05d06fbba8c2de43468a5b9cfcf4ddc691ddb60b01723d6e8583a14efa854",
+     "size": 9473328
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "uganda",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "074cdd2fca276d77",
+ "region": "uganda",
+ "schema": 1
+}
