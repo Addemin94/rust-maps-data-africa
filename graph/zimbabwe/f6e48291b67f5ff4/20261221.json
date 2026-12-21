@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:22:38Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "zimbabwe.1m.hxb",
+      "sha256": "9c8494f017766394190565a80a0bb73b350078214f0b44453e5f9285e1914440",
+      "size": 37507324
+     },
+     {
+      "name": "zimbabwe.route",
+      "sha256": "131fd28478a9e577a2cae85d6ba06f03673cd7b37973778812c3be6f020613cd",
+      "size": 7148864
+     },
+     {
+      "name": "zimbabwe.areas",
+      "sha256": "0c790d777c05f3fd1185dbf4618cb839a8056d8beb8fa463c9322d08f19e8157",
+      "size": 12843
+     },
+     {
+      "name": "zimbabwe.search",
+      "sha256": "c882ec4b8e3c0f2ed3f7e8084eeae2d9fe1bdc10b99f42a36ce5b6d4ebc6ba46",
+      "size": 1738899
+     },
+     {
+      "name": "zimbabwe.coverage.geojson",
+      "sha256": "4daecb9ebdeca38b0d7d0c88176b1036fbc0a9b8de7f2a6727c37e72c9255ba9",
+      "size": 12928
+     }
+    ],
+    "name": "zimbabwe.tar.zst",
+    "sha256": "a3ba85df3e7e518a553e3687ec396e31bfd6332428586bf41e80d20570c7145f",
+    "size": 43456727
+   },
+   "epoch": "f6e48291b67f5ff4",
+   "epoch_started": "2026-12-21T08:22:38Z",
+   "files": {
+    "areas": {
+     "name": "zimbabwe.areas",
+     "sha256": "0c790d777c05f3fd1185dbf4618cb839a8056d8beb8fa463c9322d08f19e8157",
+     "size": 12843
+    },
+    "hxb": {
+     "name": "zimbabwe.1m.hxb",
+     "sha256": "9c8494f017766394190565a80a0bb73b350078214f0b44453e5f9285e1914440",
+     "size": 37507324
+    },
+    "route": {
+     "name": "zimbabwe.route",
+     "sha256": "131fd28478a9e577a2cae85d6ba06f03673cd7b37973778812c3be6f020613cd",
+     "size": 7148864
+    },
+    "search": {
+     "name": "zimbabwe.search",
+     "sha256": "c882ec4b8e3c0f2ed3f7e8084eeae2d9fe1bdc10b99f42a36ce5b6d4ebc6ba46",
+     "size": 1738899
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "zimbabwe",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "f6e48291b67f5ff4",
+ "region": "zimbabwe",
+ "schema": 1
+}
