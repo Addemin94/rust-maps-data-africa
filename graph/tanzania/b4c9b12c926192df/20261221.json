@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:16:17Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "tanzania.1m.hxb",
+      "sha256": "4d2a1d1f70d16d03385ae984290a1f7cc4c676912cd21f584f6d755711b4f3b1",
+      "size": 153300416
+     },
+     {
+      "name": "tanzania.route",
+      "sha256": "616c165d2fcc901ca38b34d50553609136d60d04fff34b7a1474141e2a71ae78",
+      "size": 75288448
+     },
+     {
+      "name": "tanzania.areas",
+      "sha256": "e96d4bdbc979ce3b6d71e45638cd42d2730570636e4cf8c5fb6b7edd74ceba65",
+      "size": 49779
+     },
+     {
+      "name": "tanzania.search",
+      "sha256": "07dc2a8de5a66f4d6b05b2aabe05cdd0eedcd5ec40c7eb8489016cb98514f151",
+      "size": 10451881
+     },
+     {
+      "name": "tanzania.coverage.geojson",
+      "sha256": "592719a279a048866de9d35e8b8ee74904dfca7dcbdb9bc9e34a9d8d5befb49f",
+      "size": 5544
+     }
+    ],
+    "name": "tanzania.tar.zst",
+    "sha256": "986f80cb293b80ac3b203536ba0b08c8d6b6f6fe7041d445ddb3e2f73af3d9c4",
+    "size": 205656091
+   },
+   "epoch": "b4c9b12c926192df",
+   "epoch_started": "2026-12-21T08:16:17Z",
+   "files": {
+    "areas": {
+     "name": "tanzania.areas",
+     "sha256": "e96d4bdbc979ce3b6d71e45638cd42d2730570636e4cf8c5fb6b7edd74ceba65",
+     "size": 49779
+    },
+    "hxb": {
+     "name": "tanzania.1m.hxb",
+     "sha256": "4d2a1d1f70d16d03385ae984290a1f7cc4c676912cd21f584f6d755711b4f3b1",
+     "size": 153300416
+    },
+    "route": {
+     "name": "tanzania.route",
+     "sha256": "616c165d2fcc901ca38b34d50553609136d60d04fff34b7a1474141e2a71ae78",
+     "size": 75288448
+    },
+    "search": {
+     "name": "tanzania.search",
+     "sha256": "07dc2a8de5a66f4d6b05b2aabe05cdd0eedcd5ec40c7eb8489016cb98514f151",
+     "size": 10451881
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "tanzania",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "b4c9b12c926192df",
+ "region": "tanzania",
+ "schema": 1
+}
