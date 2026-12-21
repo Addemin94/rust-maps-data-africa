@@ -67,6 +67,80 @@
    "sequenceNumber": 125113,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-21T08:00:00Z"
+  },
+  {
+   "build": "20261221T1900Z",
+   "built": "2026-12-21T19:21:40Z",
+   "epoch": "c82c85cb72689d09",
+   "epoch_started": "2026-12-21T08:38:40Z",
+   "files": {
+    "areas": {
+     "name": "eswatini.areas",
+     "sha256": "2158c44a9b867321a6e64dfa73a99e65d6a8c492511dbccc51e5a81c867412ac",
+     "size": 5083
+    },
+    "hxb": {
+     "logical_sha256": "8dd41f420fdad0efd6893f907f1f5b16be1b19975970cf2a60a8618ab335309b",
+     "name": "eswatini.1m.hxb",
+     "sha256": "09e1dc4158b8e12876d8ae676a13e5f20dd166b56f05fd40457a71f9104e31ea",
+     "size": 6836766
+    },
+    "route": {
+     "name": "eswatini.route",
+     "sha256": "3e309401c49d465d6c412cba848254fe4aa1360259f1f254af01dd420982f1af",
+     "size": 1423544
+    },
+    "search": {
+     "name": "eswatini.search",
+     "sha256": "c99ade5145112617f7b51c0772b97a8ad496c1dd6bbf414ea208cd6f1d951395",
+     "size": 194834
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "5556c04941287ab7fb1859e2f182e39de8fd8a2cd1bd187790d2d2381d4b4909",
+      "from": "20261221T0800Z",
+      "name": "eswatini.20261221T1900Z.areas.from-5556c0494128.patch",
+      "sha256": "5ee7703c2e769c543638627b563881e73e427fd9c401e89e71dd72ebe7c2061e",
+      "size": 121
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "57335df631987eddc24994c065b21f4b12cd7ea59c6eeee7ae66c672f566d16b",
+      "from": "20261221T0800Z",
+      "name": "eswatini.20261221T1900Z.1m.from-57335df63198.patch",
+      "sha256": "7ac56ce6f18d4bd562b48136ba8c6e9572b30f6f3d26a6e06217e07d9ff5aee2",
+      "size": 4672
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "e85d333c2f7cc923a84274976addb47b7ff2c60d5a47034f0522ff168a5cb770",
+      "from": "20261221T0800Z",
+      "name": "eswatini.20261221T1900Z.route.from-e85d333c2f7c.patch",
+      "sha256": "81110f4f724381a1e5588553959e62bf4d761f21685968505af31f23574a78e2",
+      "size": 1732
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "d231a97f41fb94f85d618cf53b5462df0bae6d4e75e42551fd266a9e0c965b74",
+      "from": "20261221T0800Z",
+      "name": "eswatini.20261221T1900Z.search.from-d231a97f41fb.patch",
+      "sha256": "3135a6c3c80a20e9ab12b184d8feb4a5915ccc77cfad50f2bd9b7a8b935072d8",
+      "size": 596
+     }
+    ]
+   },
+   "region": "eswatini",
+   "release": "patches-2026-12-21",
+   "sequenceNumber": 125124,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T19:00:00Z"
   }
  ],
  "day": "20261221",
