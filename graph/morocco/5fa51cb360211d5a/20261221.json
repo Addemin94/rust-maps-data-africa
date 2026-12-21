@@ -67,6 +67,80 @@
    "sequenceNumber": 125113,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-21T08:00:00Z"
+  },
+  {
+   "build": "20261221T1900Z",
+   "built": "2026-12-21T19:15:32Z",
+   "epoch": "5fa51cb360211d5a",
+   "epoch_started": "2026-12-21T08:21:29Z",
+   "files": {
+    "areas": {
+     "name": "morocco.areas",
+     "sha256": "880dda3b07719b63712cbae70f6df17722dc893b1165f54ac43e294613257c91",
+     "size": 193852
+    },
+    "hxb": {
+     "logical_sha256": "e0e79113845439cc20c514bd66a47474818eefe110f2bca5e5f9f49c44ca49f6",
+     "name": "morocco.1m.hxb",
+     "sha256": "72209ec3a78bded6166974e10e30c7395f104bf26328055c8b71680a7b9ba8ba",
+     "size": 51848699
+    },
+    "route": {
+     "name": "morocco.route",
+     "sha256": "430d293b3b05f2f95744817ac03e10244e8371b1881d9362baf718e3522281af",
+     "size": 30204728
+    },
+    "search": {
+     "name": "morocco.search",
+     "sha256": "5379d1c3abf40f8052eb3acf3d6b39307ff49e1d836018774b92151b2facf4e2",
+     "size": 9923536
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "cbbc6f7adad3f722b99b85ec7e2ac1af8dc2da30ce477b1e6efcdc563122ce63",
+      "from": "20261221T0800Z",
+      "name": "morocco.20261221T1900Z.areas.from-cbbc6f7adad3.patch",
+      "sha256": "c2e9a0132c0420bbfbbb1edc0aaa4e10fb14b81c8cfb3f4751e168d08f82c8ee",
+      "size": 161
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "c4be5ae6f0c1a6fe834e09dc6b304a5d56a21e957c8d3573f7ac080e185894de",
+      "from": "20261221T0800Z",
+      "name": "morocco.20261221T1900Z.1m.from-c4be5ae6f0c1.patch",
+      "sha256": "9b5cc91a8988c76a9d32b964cdfca31b600796988a53071c7329f97de6e0ba78",
+      "size": 683991
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "d27fceeb5896931000790ec33ff7b43c8cadbbc5eae1f908c6b02beebc64e30c",
+      "from": "20261221T0800Z",
+      "name": "morocco.20261221T1900Z.route.from-d27fceeb5896.patch",
+      "sha256": "fc15c4d68a45ac078abe39b1372338ae1397d73f19b3cc94f48aaf7dda983e45",
+      "size": 38307
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "e26b1ee25f06749f0110a0f2695e868182dcbece6aaa27d6bab92c195d775dff",
+      "from": "20261221T0800Z",
+      "name": "morocco.20261221T1900Z.search.from-e26b1ee25f06.patch",
+      "sha256": "4a8e17bc7536b62dedac3ae4b53923278c357051d7ee93c0f44529c34b6deceb",
+      "size": 1723
+     }
+    ]
+   },
+   "region": "morocco",
+   "release": "patches-2026-12-21",
+   "sequenceNumber": 125124,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T19:00:00Z"
   }
  ],
  "day": "20261221",
