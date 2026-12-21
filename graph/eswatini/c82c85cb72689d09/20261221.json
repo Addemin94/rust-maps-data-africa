@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:38:40Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "eswatini.1m.hxb",
+      "sha256": "57335df631987eddc24994c065b21f4b12cd7ea59c6eeee7ae66c672f566d16b",
+      "size": 6836769
+     },
+     {
+      "name": "eswatini.route",
+      "sha256": "e85d333c2f7cc923a84274976addb47b7ff2c60d5a47034f0522ff168a5cb770",
+      "size": 1423544
+     },
+     {
+      "name": "eswatini.areas",
+      "sha256": "5556c04941287ab7fb1859e2f182e39de8fd8a2cd1bd187790d2d2381d4b4909",
+      "size": 5083
+     },
+     {
+      "name": "eswatini.search",
+      "sha256": "d231a97f41fb94f85d618cf53b5462df0bae6d4e75e42551fd266a9e0c965b74",
+      "size": 194834
+     },
+     {
+      "name": "eswatini.coverage.geojson",
+      "sha256": "301f9e0f09d09c5f9cb06090f0bfbcce4276510e11701836a97a6f7669c047f7",
+      "size": 1252
+     }
+    ],
+    "name": "eswatini.tar.zst",
+    "sha256": "558dbd9ba3094932d9428129329f5df426f366656b478243b59593148b49cbd3",
+    "size": 7886208
+   },
+   "epoch": "c82c85cb72689d09",
+   "epoch_started": "2026-12-21T08:38:40Z",
+   "files": {
+    "areas": {
+     "name": "eswatini.areas",
+     "sha256": "5556c04941287ab7fb1859e2f182e39de8fd8a2cd1bd187790d2d2381d4b4909",
+     "size": 5083
+    },
+    "hxb": {
+     "name": "eswatini.1m.hxb",
+     "sha256": "57335df631987eddc24994c065b21f4b12cd7ea59c6eeee7ae66c672f566d16b",
+     "size": 6836769
+    },
+    "route": {
+     "name": "eswatini.route",
+     "sha256": "e85d333c2f7cc923a84274976addb47b7ff2c60d5a47034f0522ff168a5cb770",
+     "size": 1423544
+    },
+    "search": {
+     "name": "eswatini.search",
+     "sha256": "d231a97f41fb94f85d618cf53b5462df0bae6d4e75e42551fd266a9e0c965b74",
+     "size": 194834
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "eswatini",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "c82c85cb72689d09",
+ "region": "eswatini",
+ "schema": 1
+}
