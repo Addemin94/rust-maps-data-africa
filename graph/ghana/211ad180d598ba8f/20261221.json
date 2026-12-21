@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:27:55Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "ghana.1m.hxb",
+      "sha256": "7c255c59af67f9a824eb0c18091cd3180fa19d94b753f2e04934ad3a36c94f14",
+      "size": 29901163
+     },
+     {
+      "name": "ghana.route",
+      "sha256": "d9bedd4267eb89d00c4aaec1ba64cb55e6fd7c160754519396fcf51425bde76d",
+      "size": 11260840
+     },
+     {
+      "name": "ghana.areas",
+      "sha256": "f03170d488bedd62ab61b1ae2c690f49a34f9f5101c2598f8a5ad0f06447e71f",
+      "size": 31677
+     },
+     {
+      "name": "ghana.search",
+      "sha256": "ee1eb2a910b1cd8cb63b4defee6c17f457a89638da6d3ceb3073a681609581b0",
+      "size": 3954734
+     },
+     {
+      "name": "ghana.coverage.geojson",
+      "sha256": "d7922fc1dc56f4376c73dbfdb21bce3acefb66ce71462297be1a76c9b082d948",
+      "size": 8318
+     }
+    ],
+    "name": "ghana.tar.zst",
+    "sha256": "8c038b93058a72217d61bc62cbbae152139f5f50c86d763ab7c466eda00e8a85",
+    "size": 39426885
+   },
+   "epoch": "211ad180d598ba8f",
+   "epoch_started": "2026-12-21T08:27:55Z",
+   "files": {
+    "areas": {
+     "name": "ghana.areas",
+     "sha256": "f03170d488bedd62ab61b1ae2c690f49a34f9f5101c2598f8a5ad0f06447e71f",
+     "size": 31677
+    },
+    "hxb": {
+     "name": "ghana.1m.hxb",
+     "sha256": "7c255c59af67f9a824eb0c18091cd3180fa19d94b753f2e04934ad3a36c94f14",
+     "size": 29901163
+    },
+    "route": {
+     "name": "ghana.route",
+     "sha256": "d9bedd4267eb89d00c4aaec1ba64cb55e6fd7c160754519396fcf51425bde76d",
+     "size": 11260840
+    },
+    "search": {
+     "name": "ghana.search",
+     "sha256": "ee1eb2a910b1cd8cb63b4defee6c17f457a89638da6d3ceb3073a681609581b0",
+     "size": 3954734
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "ghana",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "211ad180d598ba8f",
+ "region": "ghana",
+ "schema": 1
+}
