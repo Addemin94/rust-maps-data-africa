@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:39:15Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "cape-verde.1m.hxb",
+      "sha256": "dd06c6e9cc4f621995e83da428c4925aff228efb6f3251ea0c74f23d7a81cb34",
+      "size": 3281809
+     },
+     {
+      "name": "cape-verde.route",
+      "sha256": "9178959ece5c12e0c9c3b406874cf382b03fc6b837468c306f4c244fa368e444",
+      "size": 676440
+     },
+     {
+      "name": "cape-verde.areas",
+      "sha256": "d8504d184de6541bd7c9ff0080accd4632f861e4365dc3d4978c9de08cef65ab",
+      "size": 4435
+     },
+     {
+      "name": "cape-verde.search",
+      "sha256": "398be19284215ec0b680ede382f06af05cabf120176e98c621bbb611a61e7847",
+      "size": 410810
+     },
+     {
+      "name": "cape-verde.coverage.geojson",
+      "sha256": "38818aab2147c1fdf16e1e837e9db96bda68783a676f592ef19cb5517a44845a",
+      "size": 1114
+     }
+    ],
+    "name": "cape-verde.tar.zst",
+    "sha256": "5ff345fe1b573be8bea8557f0237c351643b461ea6240e3d69585795e49a07e2",
+    "size": 3965120
+   },
+   "epoch": "16e1aa0bb8f5b7bc",
+   "epoch_started": "2026-12-21T08:39:15Z",
+   "files": {
+    "areas": {
+     "name": "cape-verde.areas",
+     "sha256": "d8504d184de6541bd7c9ff0080accd4632f861e4365dc3d4978c9de08cef65ab",
+     "size": 4435
+    },
+    "hxb": {
+     "name": "cape-verde.1m.hxb",
+     "sha256": "dd06c6e9cc4f621995e83da428c4925aff228efb6f3251ea0c74f23d7a81cb34",
+     "size": 3281809
+    },
+    "route": {
+     "name": "cape-verde.route",
+     "sha256": "9178959ece5c12e0c9c3b406874cf382b03fc6b837468c306f4c244fa368e444",
+     "size": 676440
+    },
+    "search": {
+     "name": "cape-verde.search",
+     "sha256": "398be19284215ec0b680ede382f06af05cabf120176e98c621bbb611a61e7847",
+     "size": 410810
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "cape-verde",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "16e1aa0bb8f5b7bc",
+ "region": "cape-verde",
+ "schema": 1
+}
