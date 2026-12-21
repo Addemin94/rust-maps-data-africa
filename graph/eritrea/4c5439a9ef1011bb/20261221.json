@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:37:18Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "eritrea.1m.hxb",
+      "sha256": "db23523d0c3a63819590044ffc5e4f0e9ea361f54a64fbb744478581e3e0c35e",
+      "size": 6766509
+     },
+     {
+      "name": "eritrea.route",
+      "sha256": "50dcffe6c5d91d72e3dc34f846b8724bc139aef4c5ad928836a64f0d515c396f",
+      "size": 1255288
+     },
+     {
+      "name": "eritrea.areas",
+      "sha256": "12bec11812a6417454be8630cfc2fd4e3e2c052cd9bcbd2759a765636f5b0dbe",
+      "size": 1157
+     },
+     {
+      "name": "eritrea.search",
+      "sha256": "e3ada280a1babd4d528d5150f21618a9e9cc3b3cdf2fc8107cde7626cc5cfe0e",
+      "size": 325473
+     },
+     {
+      "name": "eritrea.coverage.geojson",
+      "sha256": "c578e3d2dd0477ae995e7e4bbad1de009823ba804c1d0ff32c1b8d6e01c995b0",
+      "size": 7217
+     }
+    ],
+    "name": "eritrea.tar.zst",
+    "sha256": "5f3d01eed3b24464b4af7bbb51c41cadcd8ed1c9603ac5f94b43769f9df07b87",
+    "size": 7797835
+   },
+   "epoch": "4c5439a9ef1011bb",
+   "epoch_started": "2026-12-21T08:37:18Z",
+   "files": {
+    "areas": {
+     "name": "eritrea.areas",
+     "sha256": "12bec11812a6417454be8630cfc2fd4e3e2c052cd9bcbd2759a765636f5b0dbe",
+     "size": 1157
+    },
+    "hxb": {
+     "name": "eritrea.1m.hxb",
+     "sha256": "db23523d0c3a63819590044ffc5e4f0e9ea361f54a64fbb744478581e3e0c35e",
+     "size": 6766509
+    },
+    "route": {
+     "name": "eritrea.route",
+     "sha256": "50dcffe6c5d91d72e3dc34f846b8724bc139aef4c5ad928836a64f0d515c396f",
+     "size": 1255288
+    },
+    "search": {
+     "name": "eritrea.search",
+     "sha256": "e3ada280a1babd4d528d5150f21618a9e9cc3b3cdf2fc8107cde7626cc5cfe0e",
+     "size": 325473
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "eritrea",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "4c5439a9ef1011bb",
+ "region": "eritrea",
+ "schema": 1
+}
