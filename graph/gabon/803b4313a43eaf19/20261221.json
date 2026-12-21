@@ -67,6 +67,80 @@
    "sequenceNumber": 125113,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-21T08:00:00Z"
+  },
+  {
+   "build": "20261221T1900Z",
+   "built": "2026-12-21T19:21:34Z",
+   "epoch": "803b4313a43eaf19",
+   "epoch_started": "2026-12-21T08:40:03Z",
+   "files": {
+    "areas": {
+     "name": "gabon.areas",
+     "sha256": "1c2aa2c02a69c44bdd235f287ad229486c58792587682d507ce2ae4bfb5329f0",
+     "size": 6119
+    },
+    "hxb": {
+     "logical_sha256": "a06509d9bd258a75c27c5ff2033d1e7757fd2ab9f72836bb6b9beb99ad5b27d8",
+     "name": "gabon.1m.hxb",
+     "sha256": "79ba248d445d31a6a65c070b6c4184f263bbddcd452d05f3966dcf8d1b04df4e",
+     "size": 7266149
+    },
+    "route": {
+     "name": "gabon.route",
+     "sha256": "65f37eaf36a81274188a01cfe990e88f436aa771293f507fdf924bb5ef1f0eae",
+     "size": 727080
+    },
+    "search": {
+     "name": "gabon.search",
+     "sha256": "79276a4ea266ab98dfffa616700997aa463ccc2d8d5bd053061c056f07faffd8",
+     "size": 603100
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "cba7912a5b2fcf49fbe75b168fbceb9ed7fcc9f72a8c20e6b2624ee1a57f23d1",
+      "from": "20261221T0800Z",
+      "name": "gabon.20261221T1900Z.areas.from-cba7912a5b2f.patch",
+      "sha256": "8d1674e7e72d152a94e87ecabe8b36910c392727d002e607f1787faf8210a010",
+      "size": 124
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "bcccb4a6333994f7efed77b7fa7905177c584944989d8fadbb2929838c686e7c",
+      "from": "20261221T0800Z",
+      "name": "gabon.20261221T1900Z.1m.from-bcccb4a63339.patch",
+      "sha256": "ae00308876391c1235bd331dd4d72da0458474b6e00248ad5329cdf27e7b795d",
+      "size": 207214
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "ddf35dffac63556a274a910a2de067220967e9917a79ed050d11f8a1f10dc162",
+      "from": "20261221T0800Z",
+      "name": "gabon.20261221T1900Z.route.from-ddf35dffac63.patch",
+      "sha256": "3b0a9337bd1f6d9f68f61d4f3138781a28e0fdd63e1160699a95346cb063c8e2",
+      "size": 7701
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "6d4b394dcf6875a43656d8021bbe0395ee0d242b34be9a87e3abbdadc612f41e",
+      "from": "20261221T0800Z",
+      "name": "gabon.20261221T1900Z.search.from-6d4b394dcf68.patch",
+      "sha256": "2530cc5ead2efc678b861d8108a1cbf5ce8461013051dbf292572c92186f488a",
+      "size": 1251
+     }
+    ]
+   },
+   "region": "gabon",
+   "release": "patches-2026-12-21",
+   "sequenceNumber": 125124,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T19:00:00Z"
   }
  ],
  "day": "20261221",
