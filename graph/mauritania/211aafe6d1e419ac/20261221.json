@@ -67,6 +67,80 @@
    "sequenceNumber": 125113,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-21T08:00:00Z"
+  },
+  {
+   "build": "20261221T1900Z",
+   "built": "2026-12-21T19:20:52Z",
+   "epoch": "211aafe6d1e419ac",
+   "epoch_started": "2026-12-21T08:36:55Z",
+   "files": {
+    "areas": {
+     "name": "mauritania.areas",
+     "sha256": "bea5db5d9a405dd2497304f527d07dbdee99fe8df1f5c526d62fac389ed808bc",
+     "size": 4520
+    },
+    "hxb": {
+     "logical_sha256": "88ea3f34c8489b58a830ebd11b38c1df0985608793448777e709021f34597d91",
+     "name": "mauritania.1m.hxb",
+     "sha256": "073b4fd539e9e1a3915da21f87a454c98523d9966eff66cb93fb6d04d8f2cf80",
+     "size": 9713975
+    },
+    "route": {
+     "name": "mauritania.route",
+     "sha256": "7ab432606fa558fffaad1f71965055b02ff5161ee2864805cf3e48d3efd6ccfd",
+     "size": 3088824
+    },
+    "search": {
+     "name": "mauritania.search",
+     "sha256": "c62293ed2033869ae83ea2c0866ffcba80cb8817b4aaad40b312de41939bf252",
+     "size": 1179697
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "70196e9126f19e7fb86d6c645d8402ff1098497a41ae17379eb99f2c9a938f94",
+      "from": "20261221T0800Z",
+      "name": "mauritania.20261221T1900Z.areas.from-70196e9126f1.patch",
+      "sha256": "563e59631d3008c8140b289422deadadb9afb8a08a080d7e1dedef1f733f90fe",
+      "size": 124
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "02c648f5bdbddf49dbf837ca406175229eff62958eaef8c2109148eda1a65708",
+      "from": "20261221T0800Z",
+      "name": "mauritania.20261221T1900Z.1m.from-02c648f5bdbd.patch",
+      "sha256": "c8cef3a5561a2690c2fa95b5b6df7c23af79732405b3b850c9c0d589786a1b5e",
+      "size": 80193
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "0f5d388d55aaf5d13f6373f152060eda96b5a44a265a122d3f07406d4062e0b4",
+      "from": "20261221T0800Z",
+      "name": "mauritania.20261221T1900Z.route.from-0f5d388d55aa.patch",
+      "sha256": "cc1cb03973f1e3740a83ae4db67209c3169e267c457db784ff60401e6a1c3ad4",
+      "size": 2940
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "cf45e62b55914d3bd8580b15a538e34b45d6dc7109bc71bf318c3ff5ae018203",
+      "from": "20261221T0800Z",
+      "name": "mauritania.20261221T1900Z.search.from-cf45e62b5591.patch",
+      "sha256": "5021a234d51a845d6ca7b2ae49f04fed9115ea3e539ba3271103ae83c8eaeec2",
+      "size": 594
+     }
+    ]
+   },
+   "region": "mauritania",
+   "release": "patches-2026-12-21",
+   "sequenceNumber": 125124,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T19:00:00Z"
   }
  ],
  "day": "20261221",
