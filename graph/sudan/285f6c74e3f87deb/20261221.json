@@ -67,6 +67,80 @@
    "sequenceNumber": 125113,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-21T08:00:00Z"
+  },
+  {
+   "build": "20261221T1900Z",
+   "built": "2026-12-21T19:15:53Z",
+   "epoch": "285f6c74e3f87deb",
+   "epoch_started": "2026-12-21T08:22:17Z",
+   "files": {
+    "areas": {
+     "name": "sudan.areas",
+     "sha256": "139f7533cefe6aeaa7dba59d5409395e6a05046dc1c5cb6fbe0d3219c57dfc91",
+     "size": 17265
+    },
+    "hxb": {
+     "logical_sha256": "3d80c8b287302674891ecb5fdbdc7bce6ba85ce9b0872deb83559366eac023c0",
+     "name": "sudan.1m.hxb",
+     "sha256": "56c9c9d67990003c19797360d8f46fb5fc88615ade93e7f2c005d3960e09f830",
+     "size": 55516723
+    },
+    "route": {
+     "name": "sudan.route",
+     "sha256": "0c3b3e55c5fe9fcbfa2171b18a87ecee3491baa7b34b1146b915a293b6cfd60e",
+     "size": 22783224
+    },
+    "search": {
+     "name": "sudan.search",
+     "sha256": "3eab98daa0fe4d9fb44f1b961ed7bb3ab54a4fa8262463fcbca6e9a6606fde52",
+     "size": 3415752
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "75fe4fab6c7e8db08073ad5a0d29b0b41648a179f4b54654f748cd646e3d7666",
+      "from": "20261221T0800Z",
+      "name": "sudan.20261221T1900Z.areas.from-75fe4fab6c7e.patch",
+      "sha256": "af6346438a0a6d098325ad2104e3bb71b493ade231682019296084b2401396b3",
+      "size": 166
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "078819748af3d22bf3b38a930c516a794aaa8d71651f2b267865ba13d0abc7a7",
+      "from": "20261221T0800Z",
+      "name": "sudan.20261221T1900Z.1m.from-078819748af3.patch",
+      "sha256": "9ce0f9677c05a79e6604199db620f560c8b25dba190003ffd13723b69a63721b",
+      "size": 838223
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "fd6f52df8180784370e033b0d45ed55c8c49f59389ca62f758769ed3c91f72c4",
+      "from": "20261221T0800Z",
+      "name": "sudan.20261221T1900Z.route.from-fd6f52df8180.patch",
+      "sha256": "eaca9b0dc9f2605f695d73864b8e9a682209761aae65d2f84f4bf6c09427398e",
+      "size": 31569
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "2d99816836dd62f3969401aa95594cb9ce7d15d291fbd069195861258e8fccbd",
+      "from": "20261221T0800Z",
+      "name": "sudan.20261221T1900Z.search.from-2d99816836dd.patch",
+      "sha256": "6c8770698d157266df934d502e0e2c86f036140d3c42c11aa1b9d968f437ab76",
+      "size": 808
+     }
+    ]
+   },
+   "region": "sudan",
+   "release": "patches-2026-12-21",
+   "sequenceNumber": 125124,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T19:00:00Z"
   }
  ],
  "day": "20261221",
