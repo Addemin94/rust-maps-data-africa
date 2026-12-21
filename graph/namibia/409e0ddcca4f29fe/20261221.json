@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:34:24Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "namibia.1m.hxb",
+      "sha256": "8b62420f07929d3fb4a7714ae90bdda7f2c22aeb2be018714ceff6600cc93154",
+      "size": 14512738
+     },
+     {
+      "name": "namibia.route",
+      "sha256": "53194aab33d323c6be545127558973f2031cd9b1b87c940248e1585451615f92",
+      "size": 2895240
+     },
+     {
+      "name": "namibia.areas",
+      "sha256": "c89ec1fc4cecc903ffd770d6b0c63cfb6c775a5d18a327ab606f73b1c176a228",
+      "size": 3366
+     },
+     {
+      "name": "namibia.search",
+      "sha256": "425a9de5177a62ae574b5c50a4b53cc4cbd05da5646dbc591b58351fd480874c",
+      "size": 1643349
+     },
+     {
+      "name": "namibia.coverage.geojson",
+      "sha256": "96dcb1c56a33da0fac3ffd641013ea41ce492a14a0a58ba66fef51c781b1394a",
+      "size": 6056
+     }
+    ],
+    "name": "namibia.tar.zst",
+    "sha256": "08ad3373eb299820f3d01e0ea9729b9eb6ea36901ef6b3569e28dc605b650e20",
+    "size": 17374296
+   },
+   "epoch": "409e0ddcca4f29fe",
+   "epoch_started": "2026-12-21T08:34:24Z",
+   "files": {
+    "areas": {
+     "name": "namibia.areas",
+     "sha256": "c89ec1fc4cecc903ffd770d6b0c63cfb6c775a5d18a327ab606f73b1c176a228",
+     "size": 3366
+    },
+    "hxb": {
+     "name": "namibia.1m.hxb",
+     "sha256": "8b62420f07929d3fb4a7714ae90bdda7f2c22aeb2be018714ceff6600cc93154",
+     "size": 14512738
+    },
+    "route": {
+     "name": "namibia.route",
+     "sha256": "53194aab33d323c6be545127558973f2031cd9b1b87c940248e1585451615f92",
+     "size": 2895240
+    },
+    "search": {
+     "name": "namibia.search",
+     "sha256": "425a9de5177a62ae574b5c50a4b53cc4cbd05da5646dbc591b58351fd480874c",
+     "size": 1643349
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "namibia",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "409e0ddcca4f29fe",
+ "region": "namibia",
+ "schema": 1
+}
