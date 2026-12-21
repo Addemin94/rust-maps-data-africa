@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:19:02Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "kenya.1m.hxb",
+      "sha256": "99124020992b269bdcfefca402f7aefa3d0b0a41cd18496cfe08871c25a384a9",
+      "size": 80838539
+     },
+     {
+      "name": "kenya.route",
+      "sha256": "47e89f232602c08b22b7e7fe63dd98003e133a9ced827caf57ae9c76639a8882",
+      "size": 22980520
+     },
+     {
+      "name": "kenya.areas",
+      "sha256": "3d8f17d7d372265f6fdf8c4a849336a04f04d52cf6a59f84f9712df2fbf48286",
+      "size": 128525
+     },
+     {
+      "name": "kenya.search",
+      "sha256": "a4c526912d9d3ddfbf75e3f2908b49f241c6d2593b510730c368c3d48858644b",
+      "size": 5326152
+     },
+     {
+      "name": "kenya.coverage.geojson",
+      "sha256": "3eff658bea0b9383a48f92bdcc57f4b46539a352c920b9920885c597b6fc6782",
+      "size": 3169
+     }
+    ],
+    "name": "kenya.tar.zst",
+    "sha256": "3866b56dbe73da56d75e32e04fd26de3d7fb008a9d5a038de8bdda576a8359fe",
+    "size": 98869599
+   },
+   "epoch": "24e52896975703da",
+   "epoch_started": "2026-12-21T08:19:02Z",
+   "files": {
+    "areas": {
+     "name": "kenya.areas",
+     "sha256": "3d8f17d7d372265f6fdf8c4a849336a04f04d52cf6a59f84f9712df2fbf48286",
+     "size": 128525
+    },
+    "hxb": {
+     "name": "kenya.1m.hxb",
+     "sha256": "99124020992b269bdcfefca402f7aefa3d0b0a41cd18496cfe08871c25a384a9",
+     "size": 80838539
+    },
+    "route": {
+     "name": "kenya.route",
+     "sha256": "47e89f232602c08b22b7e7fe63dd98003e133a9ced827caf57ae9c76639a8882",
+     "size": 22980520
+    },
+    "search": {
+     "name": "kenya.search",
+     "sha256": "a4c526912d9d3ddfbf75e3f2908b49f241c6d2593b510730c368c3d48858644b",
+     "size": 5326152
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "kenya",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "24e52896975703da",
+ "region": "kenya",
+ "schema": 1
+}
