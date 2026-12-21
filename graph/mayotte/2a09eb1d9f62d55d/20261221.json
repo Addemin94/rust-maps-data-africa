@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:40:01Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "mayotte.1m.hxb",
+      "sha256": "45690bf5a0e09f6bd62469d3fb251c385f42e6bf84a8e7111aae5e647836d503",
+      "size": 3205850
+     },
+     {
+      "name": "mayotte.route",
+      "sha256": "7f036ef526a69e047222348f6ad49b68cfccc849da022b820a914daf321465ca",
+      "size": 344192
+     },
+     {
+      "name": "mayotte.areas",
+      "sha256": "7a36b32f052782da8a9d39652d3811640e4d066def6fa0c2a003b7f663a10f8c",
+      "size": 2741
+     },
+     {
+      "name": "mayotte.search",
+      "sha256": "9fc9c9d08cfd4b7f79c0478b60210c9481e1bdd2c8174aa772425dff2fc97108",
+      "size": 939169
+     },
+     {
+      "name": "mayotte.coverage.geojson",
+      "sha256": "217f921f94db18f6b0b926b4c6de91c7237b0fc85897dbed0802f6047eb6e6b4",
+      "size": 1723
+     }
+    ],
+    "name": "mayotte.tar.zst",
+    "sha256": "fc237c477dbc9a678ca48375f918bc0d562f74f55497d9bdbfbe6fad557ff8fe",
+    "size": 3860935
+   },
+   "epoch": "2a09eb1d9f62d55d",
+   "epoch_started": "2026-12-21T08:40:01Z",
+   "files": {
+    "areas": {
+     "name": "mayotte.areas",
+     "sha256": "7a36b32f052782da8a9d39652d3811640e4d066def6fa0c2a003b7f663a10f8c",
+     "size": 2741
+    },
+    "hxb": {
+     "name": "mayotte.1m.hxb",
+     "sha256": "45690bf5a0e09f6bd62469d3fb251c385f42e6bf84a8e7111aae5e647836d503",
+     "size": 3205850
+    },
+    "route": {
+     "name": "mayotte.route",
+     "sha256": "7f036ef526a69e047222348f6ad49b68cfccc849da022b820a914daf321465ca",
+     "size": 344192
+    },
+    "search": {
+     "name": "mayotte.search",
+     "sha256": "9fc9c9d08cfd4b7f79c0478b60210c9481e1bdd2c8174aa772425dff2fc97108",
+     "size": 939169
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "mayotte",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "2a09eb1d9f62d55d",
+ "region": "mayotte",
+ "schema": 1
+}
