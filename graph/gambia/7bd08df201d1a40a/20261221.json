@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:39:31Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "gambia.1m.hxb",
+      "sha256": "6e22b0d645755af27e5399c23be7db6f61631843e617d0fd15ec6402017cedfa",
+      "size": 3943641
+     },
+     {
+      "name": "gambia.route",
+      "sha256": "352b6252a03443ae4edde64fd4a95562c8a2bacf96f27c1cd334f088b4311bc8",
+      "size": 1923088
+     },
+     {
+      "name": "gambia.areas",
+      "sha256": "3a43d9505043dc906e3e061f48f0479796a93ecb87a5d80a909c11dfdcd64066",
+      "size": 4924
+     },
+     {
+      "name": "gambia.search",
+      "sha256": "405c909e81505fb01154d805ebc594fc48d85ff21fc63ccc213020de040673df",
+      "size": 295683
+     },
+     {
+      "name": "gambia.coverage.geojson",
+      "sha256": "ada85cc6c42339c95faac95396245f10017dcea4302e62e42604a391692cea5d",
+      "size": 2215
+     }
+    ],
+    "name": "gambia.tar.zst",
+    "sha256": "b0754ffb7efdcf7b993027f1de5ab85288ace571c004ff273304c8f972a38bef",
+    "size": 5512797
+   },
+   "epoch": "7bd08df201d1a40a",
+   "epoch_started": "2026-12-21T08:39:31Z",
+   "files": {
+    "areas": {
+     "name": "gambia.areas",
+     "sha256": "3a43d9505043dc906e3e061f48f0479796a93ecb87a5d80a909c11dfdcd64066",
+     "size": 4924
+    },
+    "hxb": {
+     "name": "gambia.1m.hxb",
+     "sha256": "6e22b0d645755af27e5399c23be7db6f61631843e617d0fd15ec6402017cedfa",
+     "size": 3943641
+    },
+    "route": {
+     "name": "gambia.route",
+     "sha256": "352b6252a03443ae4edde64fd4a95562c8a2bacf96f27c1cd334f088b4311bc8",
+     "size": 1923088
+    },
+    "search": {
+     "name": "gambia.search",
+     "sha256": "405c909e81505fb01154d805ebc594fc48d85ff21fc63ccc213020de040673df",
+     "size": 295683
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "gambia",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "7bd08df201d1a40a",
+ "region": "gambia",
+ "schema": 1
+}
