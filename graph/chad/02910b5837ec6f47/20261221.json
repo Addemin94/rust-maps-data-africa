@@ -1,0 +1,76 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0800Z",
+   "built": "2026-12-21T08:26:12Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "chad.1m.hxb",
+      "sha256": "bf3b2a117923fd9faad99eba6f0697e9b4533771ed12f603756da25c2118af9d",
+      "size": 30489934
+     },
+     {
+      "name": "chad.route",
+      "sha256": "dd27ca87675919917a8950ec6c755f9be7086d91041a58f4c32de9ec9ca7d1d4",
+      "size": 4731928
+     },
+     {
+      "name": "chad.areas",
+      "sha256": "07a02fe8ca7d3fddfb6f6c326a9f04da30a8112d59f257b78fb77086b735c3a0",
+      "size": 7290
+     },
+     {
+      "name": "chad.search",
+      "sha256": "a2d7dca37a1a5170fb6e3adac7f6ac021c92a6cdfbf644b78648833092a8781b",
+      "size": 2247845
+     },
+     {
+      "name": "chad.coverage.geojson",
+      "sha256": "f412592d177ee4e34ec1774943bb7a5a033bb1f380179624b0f1a31b31e27de4",
+      "size": 5868
+     }
+    ],
+    "name": "chad.tar.zst",
+    "sha256": "7e17c6ce54d575f944563e2872723cefa0e6c3e333bac3a2bf3777c4fd98cbf6",
+    "size": 34724508
+   },
+   "epoch": "02910b5837ec6f47",
+   "epoch_started": "2026-12-21T08:26:12Z",
+   "files": {
+    "areas": {
+     "name": "chad.areas",
+     "sha256": "07a02fe8ca7d3fddfb6f6c326a9f04da30a8112d59f257b78fb77086b735c3a0",
+     "size": 7290
+    },
+    "hxb": {
+     "name": "chad.1m.hxb",
+     "sha256": "bf3b2a117923fd9faad99eba6f0697e9b4533771ed12f603756da25c2118af9d",
+     "size": 30489934
+    },
+    "route": {
+     "name": "chad.route",
+     "sha256": "dd27ca87675919917a8950ec6c755f9be7086d91041a58f4c32de9ec9ca7d1d4",
+     "size": 4731928
+    },
+    "search": {
+     "name": "chad.search",
+     "sha256": "a2d7dca37a1a5170fb6e3adac7f6ac021c92a6cdfbf644b78648833092a8781b",
+     "size": 2247845
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {},
+   "region": "chad",
+   "release": "data-2026-12-21-r50757315896",
+   "sequenceNumber": 125113,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T08:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "02910b5837ec6f47",
+ "region": "chad",
+ "schema": 1
+}
