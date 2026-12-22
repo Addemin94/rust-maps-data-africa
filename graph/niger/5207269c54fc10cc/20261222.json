@@ -1,0 +1,142 @@
+{
+ "builds": [
+  {
+   "build": "20261222T1500Z",
+   "built": "2026-12-22T16:17:26Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "niger.1m.hxb",
+      "sha256": "8c788bdd4540dd5b2d04975312e144bedd621f491c4d6566d512727c6e97863c",
+      "size": 21555574
+     },
+     {
+      "name": "niger.route",
+      "sha256": "47655009fab6544f8b861382e0df64ce0992b0df24f1a4225ed8926ac55266ff",
+      "size": 8395864
+     },
+     {
+      "name": "niger.areas",
+      "sha256": "3ccd57b621a278c78c19772f67b4bb5b2bc245ab5df3c0c6e25ca9ef1d14fcbe",
+      "size": 9005
+     },
+     {
+      "name": "niger.search",
+      "sha256": "4c565319a720de042db6a24251f8356c4fe49e833fddc9ee4855af489566e6c5",
+      "size": 2076553
+     },
+     {
+      "name": "niger.coverage.geojson",
+      "sha256": "875b896673df49e3fb75f8bb018983578f7b10cc970be9548d8fc900b035f963",
+      "size": 3685
+     }
+    ],
+    "name": "niger.tar.zst",
+    "sha256": "f00ba82ed3543c1d881cd1b92446318ea99cb8c8d3294a19ba45d888e74e571f",
+    "size": 28586193
+   },
+   "epoch": "5207269c54fc10cc",
+   "epoch_started": "2026-12-21T08:32:29Z",
+   "files": {
+    "areas": {
+     "name": "niger.areas",
+     "sha256": "3ccd57b621a278c78c19772f67b4bb5b2bc245ab5df3c0c6e25ca9ef1d14fcbe",
+     "size": 9005
+    },
+    "hxb": {
+     "logical_sha256": "0bc0f5f7f1e6a85a2f4c89cf9a18ac4d7bf15a82e8117e99a2beb285468c883c",
+     "name": "niger.1m.hxb",
+     "sha256": "8c788bdd4540dd5b2d04975312e144bedd621f491c4d6566d512727c6e97863c",
+     "size": 21555574
+    },
+    "route": {
+     "name": "niger.route",
+     "sha256": "47655009fab6544f8b861382e0df64ce0992b0df24f1a4225ed8926ac55266ff",
+     "size": 8395864
+    },
+    "search": {
+     "name": "niger.search",
+     "sha256": "4c565319a720de042db6a24251f8356c4fe49e833fddc9ee4855af489566e6c5",
+     "size": 2076553
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "79dcd39fc461cdbd4e644e46cb99479acd8fd05c096acebf34d7c68e8134223e",
+      "from": "20261221T1900Z",
+      "name": "niger.areas.from-79dcd39fc461.patch",
+      "sha256": "fdaeca126bd2fb95d86f1a8e6d4a3198fbb8b3cb0a65de3c93b4be697df7ccd5",
+      "size": 125
+     },
+     {
+      "base_sha256": "041a4dcf1478ad269cd881418c918822f8d17cf87b05f052af90c0a0ecf144ab",
+      "from": "20261221T0800Z",
+      "name": "niger.areas.from-041a4dcf1478.patch",
+      "sha256": "78dffd5a5047728d6822bb842aa96146b57d58a580c3916803a88c6a1c686f5d",
+      "size": 126
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "4c38401c81b2eff5702a1a458a17c0bcd507a55c92556943fbcf032912889d86",
+      "from": "20261221T1900Z",
+      "name": "niger.1m.from-4c38401c81b2.patch",
+      "sha256": "addd09223a1f447089af5034d1880d7563725dde0e3bf028254746d2301fd166",
+      "size": 30547
+     },
+     {
+      "base_sha256": "c2375fe9a461f69b3a012ed1694bb29681ca39c2d55bf63a1310bd1561bcdfba",
+      "from": "20261221T0800Z",
+      "name": "niger.1m.from-c2375fe9a461.patch",
+      "sha256": "812a2d338ec2fb6bc741802abf5cc6c76c5b6ce3a43078c95fdc3251a1de3e9c",
+      "size": 92868
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "bd7799e261cfd50fd549db65f09966b5e012e37ea4b42bc6bf71052cbb09de65",
+      "from": "20261221T1900Z",
+      "name": "niger.route.from-bd7799e261cf.patch",
+      "sha256": "2b4eb6f9452b5e5dcd64a9cde8da6b49ed1fd29853403fe55e1da28411f3da0e",
+      "size": 2805
+     },
+     {
+      "base_sha256": "1f4070ff1a306b7eba269485b94c188b38fbfebfdbf49b93a330a5366cb5fbc8",
+      "from": "20261221T0800Z",
+      "name": "niger.route.from-1f4070ff1a30.patch",
+      "sha256": "ab7d6d9877c3ff40b5468321a1fe4c5d2aeee6eb7d6d2c9e705f11aafad7e1d4",
+      "size": 3331
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "dd1328ddee9092515aae5de567626d2634fda0ab9300e3f31cac1c3b9cb4a980",
+      "from": "20261221T1900Z",
+      "name": "niger.search.from-dd1328ddee90.patch",
+      "sha256": "c1e8480a5fe1f3b0a6b0e6327c47f9bc6887483b737b5cc0ebdabe2ff69679b5",
+      "size": 746
+     },
+     {
+      "base_sha256": "3cf63e499a0f9ed25de243c6b6248c6f96e63833f075463f77bb0d33b0a00c89",
+      "from": "20261221T0800Z",
+      "name": "niger.search.from-3cf63e499a0f.patch",
+      "sha256": "f35b1b3e6601bf809f748c3d2ca3d537b757b90f34336da52405834317e4a2b3",
+      "size": 798
+     }
+    ]
+   },
+   "region": "niger",
+   "release": "data-2026-12-22-r51102460885",
+   "sequenceNumber": 125144,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T15:00:00Z"
+  }
+ ],
+ "day": "20261222",
+ "epoch": "5207269c54fc10cc",
+ "region": "niger",
+ "schema": 1
+}
