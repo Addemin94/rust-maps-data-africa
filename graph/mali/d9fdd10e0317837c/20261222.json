@@ -1,0 +1,142 @@
+{
+ "builds": [
+  {
+   "build": "20261222T1500Z",
+   "built": "2026-12-22T16:10:19Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "mali.1m.hxb",
+      "sha256": "8b80f657c05f099c701f7b205e74c333dfc48c20498e6ff4c6344ab63605d960",
+      "size": 47232367
+     },
+     {
+      "name": "mali.route",
+      "sha256": "14a29b207988ed68222c85d030b9d8ebd06772bede4853311d2652f441a8f20d",
+      "size": 14183256
+     },
+     {
+      "name": "mali.areas",
+      "sha256": "33b89fea10f29ca06343a241268ffe51bce9f70d7168f27ce25532d310185ffe",
+      "size": 8190
+     },
+     {
+      "name": "mali.search",
+      "sha256": "0d54b66b5f88a6d7e421e055629bfce2a54d9c08952be3e1ed85cf9f096f2a2a",
+      "size": 3193602
+     },
+     {
+      "name": "mali.coverage.geojson",
+      "sha256": "36408a28c99ba1345090416a716d305bd1d5dc85ef908a35c9400c067fdcbbec",
+      "size": 7980
+     }
+    ],
+    "name": "mali.tar.zst",
+    "sha256": "544a27f4d5a4aae68e4db59a08aa291f1b0e3d14cb16458f45fac23826d5e4b9",
+    "size": 57564366
+   },
+   "epoch": "d9fdd10e0317837c",
+   "epoch_started": "2026-12-21T08:24:48Z",
+   "files": {
+    "areas": {
+     "name": "mali.areas",
+     "sha256": "33b89fea10f29ca06343a241268ffe51bce9f70d7168f27ce25532d310185ffe",
+     "size": 8190
+    },
+    "hxb": {
+     "logical_sha256": "ef799db03660283c4f19b8b813ae122736fd9b902432f7dc9816f28151dcba73",
+     "name": "mali.1m.hxb",
+     "sha256": "8b80f657c05f099c701f7b205e74c333dfc48c20498e6ff4c6344ab63605d960",
+     "size": 47232367
+    },
+    "route": {
+     "name": "mali.route",
+     "sha256": "14a29b207988ed68222c85d030b9d8ebd06772bede4853311d2652f441a8f20d",
+     "size": 14183256
+    },
+    "search": {
+     "name": "mali.search",
+     "sha256": "0d54b66b5f88a6d7e421e055629bfce2a54d9c08952be3e1ed85cf9f096f2a2a",
+     "size": 3193602
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "39c63af2c811c2bb12273845684e49fa3253006677e8e20aa609b337de3bb807",
+      "from": "20261221T1900Z",
+      "name": "mali.areas.from-39c63af2c811.patch",
+      "sha256": "7da40b8cccd824c083bd5e409c8e998a0811dc9dd045861fc12188e0c6682ad9",
+      "size": 153
+     },
+     {
+      "base_sha256": "f7b745c6457b5a1405bf754c12aa8184f387bbb690e09dade815c24d3c68bbb3",
+      "from": "20261221T0800Z",
+      "name": "mali.areas.from-f7b745c6457b.patch",
+      "sha256": "8bffae57ce4cf15ed5704ab125b3a0fd8c52f402e36f5b3b98dcd47e8c0fbb25",
+      "size": 153
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "52f9d3c5616006e7b95be577931f34638e8098264e89ef9d42dcf34a1ce010fe",
+      "from": "20261221T1900Z",
+      "name": "mali.1m.from-52f9d3c56160.patch",
+      "sha256": "e68636ef59f248052a7e010372c3e9c47817371a5f50ab22d30474de7d5a65fc",
+      "size": 123177
+     },
+     {
+      "base_sha256": "8fa5c80065a2ff6ea5ffcea7786373a4906bc8ae358fa5eb548ec752a69c3ee2",
+      "from": "20261221T0800Z",
+      "name": "mali.1m.from-8fa5c80065a2.patch",
+      "sha256": "3557f8ac202a6d8fead3728159a4e4282be487dce188be7517c678fac43dca30",
+      "size": 123177
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "5be737d0a7c195b27b96af1c691f664469d7d4d1c3c1a617cfa897a9f2352992",
+      "from": "20261221T1900Z",
+      "name": "mali.route.from-5be737d0a7c1.patch",
+      "sha256": "de9c59d8caef4c61e85f81749b84c924241640b3339120ea653a971f248ef218",
+      "size": 12475
+     },
+     {
+      "base_sha256": "df1e59fdb5a6e7044853b51b34a4bfcb1cde4358abefaa6d210adeefdb5d6325",
+      "from": "20261221T0800Z",
+      "name": "mali.route.from-df1e59fdb5a6.patch",
+      "sha256": "1e712ece90396e627ebb8175f71ff943ae272851c2d3d42d7830f92b05dfd381",
+      "size": 12475
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "e5bb53e12179d619020ec924f13eb051d64ddbce7b6681d2d87fc729b292d223",
+      "from": "20261221T1900Z",
+      "name": "mali.search.from-e5bb53e12179.patch",
+      "sha256": "350e935c12365fc6427b509ed3835393f82218e29528d510ac1aa761a7230a58",
+      "size": 878
+     },
+     {
+      "base_sha256": "ceb3e38657b599a9e2bf15961ec8809eae2756a0c689569e4d4b3f8d240420f3",
+      "from": "20261221T0800Z",
+      "name": "mali.search.from-ceb3e38657b5.patch",
+      "sha256": "2bd0a6a2eca2090dca42d3c9db8a5b52a264eb602b626b94d559b92678499eeb",
+      "size": 878
+     }
+    ]
+   },
+   "region": "mali",
+   "release": "data-2026-12-22-r51102460885",
+   "sequenceNumber": 125144,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T15:00:00Z"
+  }
+ ],
+ "day": "20261222",
+ "epoch": "d9fdd10e0317837c",
+ "region": "mali",
+ "schema": 1
+}
