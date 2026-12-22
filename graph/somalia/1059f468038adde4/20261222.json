@@ -1,0 +1,142 @@
+{
+ "builds": [
+  {
+   "build": "20261222T1500Z",
+   "built": "2026-12-22T16:11:49Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "somalia.1m.hxb",
+      "sha256": "95e10e32e0ddda9a3c19e0d814b117b782912f200a6034f87d1f7fdb96ecaa62",
+      "size": 48284320
+     },
+     {
+      "name": "somalia.route",
+      "sha256": "e5f1d713253ecd5be998bbcd838737b1a62f184d0761e2827c4466ec257722f9",
+      "size": 14376136
+     },
+     {
+      "name": "somalia.areas",
+      "sha256": "f5a661c1c6097cbc285357ec2c98313cac1a4ebdcf75d2e0857d12249e2164b0",
+      "size": 6873
+     },
+     {
+      "name": "somalia.search",
+      "sha256": "2818da1617324e455fc0019bcdfa2a09e14f0f0dd3eb51d60135f3b4d6f4b2d5",
+      "size": 1113093
+     },
+     {
+      "name": "somalia.coverage.geojson",
+      "sha256": "3916e4dbf05ce91a09b9e0359516e743482b7cdb064329d3cde07eba153c21ce",
+      "size": 29561
+     }
+    ],
+    "name": "somalia.tar.zst",
+    "sha256": "6b1a7abce711344d995758d4449405821e2e500a22c31dd9e1fbf2f83960c3c2",
+    "size": 59008476
+   },
+   "epoch": "1059f468038adde4",
+   "epoch_started": "2026-12-21T08:24:29Z",
+   "files": {
+    "areas": {
+     "name": "somalia.areas",
+     "sha256": "f5a661c1c6097cbc285357ec2c98313cac1a4ebdcf75d2e0857d12249e2164b0",
+     "size": 6873
+    },
+    "hxb": {
+     "logical_sha256": "572958d0d5b80c9333aa30eec494a267f27784992b31f48eafc3af4fb06e4ab1",
+     "name": "somalia.1m.hxb",
+     "sha256": "95e10e32e0ddda9a3c19e0d814b117b782912f200a6034f87d1f7fdb96ecaa62",
+     "size": 48284320
+    },
+    "route": {
+     "name": "somalia.route",
+     "sha256": "e5f1d713253ecd5be998bbcd838737b1a62f184d0761e2827c4466ec257722f9",
+     "size": 14376136
+    },
+    "search": {
+     "name": "somalia.search",
+     "sha256": "2818da1617324e455fc0019bcdfa2a09e14f0f0dd3eb51d60135f3b4d6f4b2d5",
+     "size": 1113093
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "b0a4a4dcb873413f48d618e7109f4d653f28d1f6ce4739eae22534c92f940399",
+      "from": "20261221T1900Z",
+      "name": "somalia.areas.from-b0a4a4dcb873.patch",
+      "sha256": "ddf3f52c9b0f18eaa8ed1bc13db84c842ff20d2b5e5b99b16ef49ed22bd558c0",
+      "size": 121
+     },
+     {
+      "base_sha256": "26ac1b28018e23337295bf72a952bb0f7dc9790998fdd8d223aef80bc7c94d39",
+      "from": "20261221T0800Z",
+      "name": "somalia.areas.from-26ac1b28018e.patch",
+      "sha256": "a4f81d5b3e81b0cfe050662b2915ccad2537c9e4a622982e137e5c5363e759e4",
+      "size": 124
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "9892e5f3893d379fe85cba4de6aea052dfe25df3c17a545b9b716dc019e06abc",
+      "from": "20261221T1900Z",
+      "name": "somalia.1m.from-9892e5f3893d.patch",
+      "sha256": "b1eb57b0db3faae6b469670855b1bd5b1d8678f94e193c51543681d3a30ea59a",
+      "size": 34594
+     },
+     {
+      "base_sha256": "6cefd910ed31b9f368f7cec02a726c86d5c136c8d72bc68177ebbae14242bb2d",
+      "from": "20261221T0800Z",
+      "name": "somalia.1m.from-6cefd910ed31.patch",
+      "sha256": "9d1fe8b429a586379e9b2d185a74329c2d26dfa61df140e361ca125c3a3e7e71",
+      "size": 71542
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "6d78accdf75e1253eb5287a660f29c717ee8a9aa6528b81c24b751450fec7c24",
+      "from": "20261221T1900Z",
+      "name": "somalia.route.from-6d78accdf75e.patch",
+      "sha256": "57981dc8419dbf0d257e7d99e57f13eea778f99fdd8ddf06ef3b75f1ef78798a",
+      "size": 2791
+     },
+     {
+      "base_sha256": "dc8b8d89fc8f86828aa499eba8c4deb6c1507dde0232c4f532739368e24337c5",
+      "from": "20261221T0800Z",
+      "name": "somalia.route.from-dc8b8d89fc8f.patch",
+      "sha256": "e600adb6d8e4bc8477f8fabac8b31cb202ad63c806fe1da8ce4af51d626e1d0e",
+      "size": 8571
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "5d40a38a632d85bd379a11cb405c9962979248738ce8a0f9a517143bca50a4e2",
+      "from": "20261221T1900Z",
+      "name": "somalia.search.from-5d40a38a632d.patch",
+      "sha256": "3180a006fe4a6ad973c9a260799c42f62e007ead35e13502be27da6d8104ec10",
+      "size": 794
+     },
+     {
+      "base_sha256": "578d17505930afb8f7982d3e7bd63a54e72b850112077678711caf255a1f29ba",
+      "from": "20261221T0800Z",
+      "name": "somalia.search.from-578d17505930.patch",
+      "sha256": "8bfa859c443da84b365d910ef0752ae46b80b1df135682200cf0268e6f4bf662",
+      "size": 794
+     }
+    ]
+   },
+   "region": "somalia",
+   "release": "data-2026-12-22-r51102460885",
+   "sequenceNumber": 125144,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T15:00:00Z"
+  }
+ ],
+ "day": "20261222",
+ "epoch": "1059f468038adde4",
+ "region": "somalia",
+ "schema": 1
+}
