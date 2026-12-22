@@ -1,0 +1,142 @@
+{
+ "builds": [
+  {
+   "build": "20261222T1500Z",
+   "built": "2026-12-22T16:01:26Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "congo-kinshasa.1m.hxb",
+      "sha256": "04776e3500b408f26b5812e7fe868941404894df8e18938042f77e5753cdc359",
+      "size": 108846199
+     },
+     {
+      "name": "congo-kinshasa.route",
+      "sha256": "a7920e4717a1b58f1f319542a49344fc4b119230953fa9ac0cbe5bf619595c4d",
+      "size": 21695056
+     },
+     {
+      "name": "congo-kinshasa.areas",
+      "sha256": "ccf5e8e2646e979cdd066fc6f1950d1793bab9c170add10e8a235d32997f6d16",
+      "size": 150505
+     },
+     {
+      "name": "congo-kinshasa.search",
+      "sha256": "d472bdac469e5e444158ca417e4eeda66ff4038f2d6276811d9d1efe7f47c73c",
+      "size": 4757437
+     },
+     {
+      "name": "congo-kinshasa.coverage.geojson",
+      "sha256": "aabcb25004863a358771513fc0aa9859c6b0dcb1583ce12cf989cde9f6d75f4c",
+      "size": 15646
+     }
+    ],
+    "name": "congo-kinshasa.tar.zst",
+    "sha256": "c82420314250f05e7acbb9f974c66f97c857f2dbafe7f73e15e4e25514ca84fa",
+    "size": 125478369
+   },
+   "epoch": "62f76a89dd8aea5b",
+   "epoch_started": "2026-12-21T08:14:22Z",
+   "files": {
+    "areas": {
+     "name": "congo-kinshasa.areas",
+     "sha256": "ccf5e8e2646e979cdd066fc6f1950d1793bab9c170add10e8a235d32997f6d16",
+     "size": 150505
+    },
+    "hxb": {
+     "logical_sha256": "24901680d4acc2fe6b80ebbfc0bb2a59c1ae80ab2559c20ca37b5f9266f7c5b5",
+     "name": "congo-kinshasa.1m.hxb",
+     "sha256": "04776e3500b408f26b5812e7fe868941404894df8e18938042f77e5753cdc359",
+     "size": 108846199
+    },
+    "route": {
+     "name": "congo-kinshasa.route",
+     "sha256": "a7920e4717a1b58f1f319542a49344fc4b119230953fa9ac0cbe5bf619595c4d",
+     "size": 21695056
+    },
+    "search": {
+     "name": "congo-kinshasa.search",
+     "sha256": "d472bdac469e5e444158ca417e4eeda66ff4038f2d6276811d9d1efe7f47c73c",
+     "size": 4757437
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "0b15d8b3d49dd40a397fb2b84d2ae6aef693a887b5dd4ef312f31f2ecb401efc",
+      "from": "20261221T1900Z",
+      "name": "congo-kinshasa.areas.from-0b15d8b3d49d.patch",
+      "sha256": "9db0f7e93f479f6954753c45ebb8a2e30550df23c9211a5157912acd3fa94e59",
+      "size": 162
+     },
+     {
+      "base_sha256": "8d7eea14bc92a44f8251fb324e197138242ee5f611fa775847feff5e50d78abb",
+      "from": "20261221T0800Z",
+      "name": "congo-kinshasa.areas.from-8d7eea14bc92.patch",
+      "sha256": "1da6e1e36c895163469ceeb2bd5d7c767401f032893d31f9486420aea7ca13b0",
+      "size": 219
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "da83cbbe7f2b7fb219b3f5e22463e316f4f609ff5f649bbe1f7a7030b5d16385",
+      "from": "20261221T1900Z",
+      "name": "congo-kinshasa.1m.from-da83cbbe7f2b.patch",
+      "sha256": "d4cf0873c3d576fb92f7f0b64ad106a3d7b90bf540e50bcb5b313a5433577d2b",
+      "size": 535039
+     },
+     {
+      "base_sha256": "94af9ef9128a006346bec9a07c8f527bed89a981a0b0333429746f1671162ac4",
+      "from": "20261221T0800Z",
+      "name": "congo-kinshasa.1m.from-94af9ef9128a.patch",
+      "sha256": "2d823c46eada9b32c2b54ee1c66d105173fa4e7815bc086a300e9630482e0bb7",
+      "size": 1089141
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "cfd6114f216698dbd9c6a4f950054bf38df1c1c145f0d56d95120bcef82579d5",
+      "from": "20261221T1900Z",
+      "name": "congo-kinshasa.route.from-cfd6114f2166.patch",
+      "sha256": "5f6fdaad0d7543da309c8f77f3e25250e72190cbc3f8b1ebdc21535bd6855703",
+      "size": 23411
+     },
+     {
+      "base_sha256": "eb34c4c80fcdfd9150bbf0db5ad9894bc5768f1db88b32c0fc663f3f80d761f0",
+      "from": "20261221T0800Z",
+      "name": "congo-kinshasa.route.from-eb34c4c80fcd.patch",
+      "sha256": "1b211d1eec2d839aa6902f5eafbadb33bbbd53c1a2735bf0e80fb54ba852df1a",
+      "size": 84056
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "a0d46ee0ad21d0e29a5283d1c4fb4309450bdc87ae4bfa9050a10ce08f34f818",
+      "from": "20261221T1900Z",
+      "name": "congo-kinshasa.search.from-a0d46ee0ad21.patch",
+      "sha256": "b8a78444e5b84645e730b4337cc5c1249c567c3e0e90abdbd8896f70754dfbfd",
+      "size": 1108
+     },
+     {
+      "base_sha256": "7eb112f540980991ac0a54a01a1775af1ceb9c7b22000825f9973c007ce04d33",
+      "from": "20261221T0800Z",
+      "name": "congo-kinshasa.search.from-7eb112f54098.patch",
+      "sha256": "928d195df5c0ae3551e9e127c674fea08cf47b4e4daa8bc2964ba2c12b5c1502",
+      "size": 1658
+     }
+    ]
+   },
+   "region": "congo-kinshasa",
+   "release": "data-2026-12-22-r51102460885",
+   "sequenceNumber": 125144,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T15:00:00Z"
+  }
+ ],
+ "day": "20261222",
+ "epoch": "62f76a89dd8aea5b",
+ "region": "congo-kinshasa",
+ "schema": 1
+}
