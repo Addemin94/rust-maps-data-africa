@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261223T1600Z",
+   "built": "2026-12-23T16:58:37Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "burkina-faso.1m.hxb",
+      "sha256": "b57cba27f90ea154c01327b2777caa83467e05ac3e438abbe8dee7f860dae00b",
+      "size": 23738325
+     },
+     {
+      "name": "burkina-faso.route",
+      "sha256": "360d0449fe703fe78c33fd6572806e82420c019d5e99f3167beb7c310fe390d6",
+      "size": 11246040
+     },
+     {
+      "name": "burkina-faso.areas",
+      "sha256": "f5e7e232f3065ea6449be5293b76fdd3be2dbe4b63284e30630845da193a7ce2",
+      "size": 22351
+     },
+     {
+      "name": "burkina-faso.search",
+      "sha256": "f39a2d455f26000b097f63b1c6478589221397f5fdcd9785a46b975aa56c7272",
+      "size": 1914173
+     },
+     {
+      "name": "burkina-faso.coverage.geojson",
+      "sha256": "10513fe36e14d17aee309cd00155db945ce620f1f65d9b61e69805aa1ede9677",
+      "size": 12503
+     }
+    ],
+    "name": "burkina-faso.tar.zst",
+    "sha256": "e607bf373e88aa2c50a6623984bc07f6a6f501cbf465be0c898bf605fce70336",
+    "size": 32774662
+   },
+   "epoch": "769414f06fe676c2",
+   "epoch_started": "2026-12-21T08:30:40Z",
+   "files": {
+    "areas": {
+     "name": "burkina-faso.areas",
+     "sha256": "f5e7e232f3065ea6449be5293b76fdd3be2dbe4b63284e30630845da193a7ce2",
+     "size": 22351
+    },
+    "hxb": {
+     "logical_sha256": "ee11d46a6044d48e54649eb378caf375c1a56c2ed20602b300bad85b4736d769",
+     "name": "burkina-faso.1m.hxb",
+     "sha256": "b57cba27f90ea154c01327b2777caa83467e05ac3e438abbe8dee7f860dae00b",
+     "size": 23738325
+    },
+    "route": {
+     "name": "burkina-faso.route",
+     "sha256": "360d0449fe703fe78c33fd6572806e82420c019d5e99f3167beb7c310fe390d6",
+     "size": 11246040
+    },
+    "search": {
+     "name": "burkina-faso.search",
+     "sha256": "f39a2d455f26000b097f63b1c6478589221397f5fdcd9785a46b975aa56c7272",
+     "size": 1914173
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "93dd1640928faf491b8fa935e701c2830ef22cec3258ee2107bd196f41199f24",
+      "from": "20261222T1500Z",
+      "name": "burkina-faso.areas.from-93dd1640928f.patch",
+      "sha256": "9949ed7c3c8695130e821100739757a780978ddd6729540e50bc88a471f5ba2e",
+      "size": 144
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "f4d0aa5366e870c155fb5f33afa47ed02b16ebf2846e4937539e12b8d086d955",
+      "from": "20261222T1500Z",
+      "name": "burkina-faso.1m.from-f4d0aa5366e8.patch",
+      "sha256": "91f7175a8f41649ca81e8c62ba82b8e918d28b82a049e75f94dc5aa4e361b172",
+      "size": 184536
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "f1b2b43083a513f11288af4adace5b5e599e0dbf5ceaf0563293bee5d87f71ef",
+      "from": "20261222T1500Z",
+      "name": "burkina-faso.route.from-f1b2b43083a5.patch",
+      "sha256": "11deedae6d3f192d141c3ffaf4f7be34f175fb42afef9687a1052fac5b1a42e2",
+      "size": 46948
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "90eae2b490f5652c7060aa31a3eccbcecf83ccbcda4c90c258a8421b49901b05",
+      "from": "20261222T1500Z",
+      "name": "burkina-faso.search.from-90eae2b490f5.patch",
+      "sha256": "896659f9cde8fd109859227eb5120dd2385513c3756d73d69ac8c2ec2d5fae8a",
+      "size": 597
+     }
+    ]
+   },
+   "region": "burkina-faso",
+   "release": "data-2026-12-23-r51385086085",
+   "sequenceNumber": 125169,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-23T16:00:00Z"
+  }
+ ],
+ "day": "20261223",
+ "epoch": "769414f06fe676c2",
+ "region": "burkina-faso",
+ "schema": 1
+}
