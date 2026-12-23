@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261223T1600Z",
+   "built": "2026-12-23T16:49:52Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "kenya.1m.hxb",
+      "sha256": "e3f78c6a9df9b0ea1cf24a95ce3c661e57f6e6f2b8c09586487b84822029f397",
+      "size": 80906124
+     },
+     {
+      "name": "kenya.route",
+      "sha256": "9040476d2744fa0e35f1d8293c56dd8136264a587933bbaf18a794fda1131818",
+      "size": 22986280
+     },
+     {
+      "name": "kenya.areas",
+      "sha256": "ec5faac00e93fa92b292e6e5d63610ae7861cc29a07c6499681be73fc706947e",
+      "size": 128540
+     },
+     {
+      "name": "kenya.search",
+      "sha256": "65f8f74156ef7c428006205743e3202dd5213cdfa61e4f9bf8560a2858b381be",
+      "size": 5328721
+     },
+     {
+      "name": "kenya.coverage.geojson",
+      "sha256": "3eff658bea0b9383a48f92bdcc57f4b46539a352c920b9920885c597b6fc6782",
+      "size": 3169
+     }
+    ],
+    "name": "kenya.tar.zst",
+    "sha256": "e756755fc649e676d6f27321ec378279fec52b0ef19cd4b3e8707f6f8798e493",
+    "size": 98942119
+   },
+   "epoch": "24e52896975703da",
+   "epoch_started": "2026-12-21T08:19:02Z",
+   "files": {
+    "areas": {
+     "name": "kenya.areas",
+     "sha256": "ec5faac00e93fa92b292e6e5d63610ae7861cc29a07c6499681be73fc706947e",
+     "size": 128540
+    },
+    "hxb": {
+     "logical_sha256": "3c1f12628d0e0791bac426c6e895d1f759e405305d4ea33518453e1cfd9b85bb",
+     "name": "kenya.1m.hxb",
+     "sha256": "e3f78c6a9df9b0ea1cf24a95ce3c661e57f6e6f2b8c09586487b84822029f397",
+     "size": 80906124
+    },
+    "route": {
+     "name": "kenya.route",
+     "sha256": "9040476d2744fa0e35f1d8293c56dd8136264a587933bbaf18a794fda1131818",
+     "size": 22986280
+    },
+    "search": {
+     "name": "kenya.search",
+     "sha256": "65f8f74156ef7c428006205743e3202dd5213cdfa61e4f9bf8560a2858b381be",
+     "size": 5328721
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "1245dec4034e42b96e3a4a7baf52a87b698a14d27f6e24b5fe4cdd70b6d369de",
+      "from": "20261222T1500Z",
+      "name": "kenya.areas.from-1245dec4034e.patch",
+      "sha256": "6090d85c3d4955b65ce16440233cdd33d0f133552b0e575a568dc4ad67a98e0d",
+      "size": 3755
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "86247c66be730ecbac671a15328dda25c7b5f811106cc2413e9241727afb5524",
+      "from": "20261222T1500Z",
+      "name": "kenya.1m.from-86247c66be73.patch",
+      "sha256": "ae8cadf31c067a3a7a186f9eb8bce784a40f373cc3d51de23fe360b1dc04e519",
+      "size": 740944
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "10efba3b6772c6638c534dd3af85bf6b54ea18f1e00656e88a48576b18f1dd1b",
+      "from": "20261222T1500Z",
+      "name": "kenya.route.from-10efba3b6772.patch",
+      "sha256": "64f027959729358f1f9ed381a81f9103974c3c8bd3d25497e1eae2203081bd07",
+      "size": 31368
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "e38d8b8f0554204a85490aed80e22f261e055ca92486e9571635dd56f2fb7fb2",
+      "from": "20261222T1500Z",
+      "name": "kenya.search.from-e38d8b8f0554.patch",
+      "sha256": "c6e9f6c412b530fe03c5d74759d506c6e6b3ea10e8946dd861af41f23aab5a90",
+      "size": 1666
+     }
+    ]
+   },
+   "region": "kenya",
+   "release": "data-2026-12-23-r51385086085",
+   "sequenceNumber": 125169,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-23T16:00:00Z"
+  }
+ ],
+ "day": "20261223",
+ "epoch": "24e52896975703da",
+ "region": "kenya",
+ "schema": 1
+}
