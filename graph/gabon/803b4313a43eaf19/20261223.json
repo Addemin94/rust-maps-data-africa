@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261223T1600Z",
+   "built": "2026-12-23T17:03:27Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "gabon.1m.hxb",
+      "sha256": "00fdf04e856153ed9a9decec6af8ff7acab15414b88785554cd648d6c6a78e99",
+      "size": 7278755
+     },
+     {
+      "name": "gabon.route",
+      "sha256": "257db32118e10866e90164dbdde848f7d70341dd74e0b8f2bd3720b0017ad921",
+      "size": 727976
+     },
+     {
+      "name": "gabon.areas",
+      "sha256": "2400be31407b70db754710bf7d4a0309d3f2d75e388bb3f418d9fb1dd3654206",
+      "size": 6119
+     },
+     {
+      "name": "gabon.search",
+      "sha256": "cb7a41d0491229aa8ff863aee75d0c24e0f477c87727a37f26a8b53e40a46323",
+      "size": 605128
+     },
+     {
+      "name": "gabon.coverage.geojson",
+      "sha256": "51df69d02aee5f1b582729384f08fdff68a0e22706290f1b022ca90a35caae1d",
+      "size": 11846
+     }
+    ],
+    "name": "gabon.tar.zst",
+    "sha256": "6e5a9b44c00395909e0d5aa5fdf898adba2d93db21a4a8e66531868f91cb41ae",
+    "size": 8090926
+   },
+   "epoch": "803b4313a43eaf19",
+   "epoch_started": "2026-12-21T08:40:03Z",
+   "files": {
+    "areas": {
+     "name": "gabon.areas",
+     "sha256": "2400be31407b70db754710bf7d4a0309d3f2d75e388bb3f418d9fb1dd3654206",
+     "size": 6119
+    },
+    "hxb": {
+     "logical_sha256": "e4effc0b8e6c8e5eeba5da6e54c3ad547487789e3bbe58d26ac726c984d83086",
+     "name": "gabon.1m.hxb",
+     "sha256": "00fdf04e856153ed9a9decec6af8ff7acab15414b88785554cd648d6c6a78e99",
+     "size": 7278755
+    },
+    "route": {
+     "name": "gabon.route",
+     "sha256": "257db32118e10866e90164dbdde848f7d70341dd74e0b8f2bd3720b0017ad921",
+     "size": 727976
+    },
+    "search": {
+     "name": "gabon.search",
+     "sha256": "cb7a41d0491229aa8ff863aee75d0c24e0f477c87727a37f26a8b53e40a46323",
+     "size": 605128
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "a69c8d7d4ec451eda7abe98889bf9f7c3ef1fc95cb862756833c5d428ab2d442",
+      "from": "20261222T1500Z",
+      "name": "gabon.areas.from-a69c8d7d4ec4.patch",
+      "sha256": "ac41cb0f01861e290c2c070c386c59c4e2c23cb79e5659132dd855c6739c3231",
+      "size": 129
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "757b62d842224885ffb882a6800fe45c317f0fa5de34d3e8392e633498120380",
+      "from": "20261222T1500Z",
+      "name": "gabon.1m.from-757b62d84222.patch",
+      "sha256": "baf873bec4b2db5517786ed41eae7a27e7ec3126a776e7979aec3fefd11d4b65",
+      "size": 324781
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "4cc97193060eae2e2c90a8e641c31ad7bfd8361cb9dc605db01f1209e4b10d7e",
+      "from": "20261222T1500Z",
+      "name": "gabon.route.from-4cc97193060e.patch",
+      "sha256": "9840b9f02fd83978eda2f60d2a8612f4acbe293b1c6719a5b869fa1317ec580c",
+      "size": 14623
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "d54322245d9c0a011238cdd1b8814933a9dcdbfd56baa39294831817693a515e",
+      "from": "20261222T1500Z",
+      "name": "gabon.search.from-d54322245d9c.patch",
+      "sha256": "3899a25f205ea55f8a77536e6c0880b3f121aaf79c70668906186f4d7b736310",
+      "size": 1581
+     }
+    ]
+   },
+   "region": "gabon",
+   "release": "data-2026-12-23-r51385086085",
+   "sequenceNumber": 125169,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-23T16:00:00Z"
+  }
+ ],
+ "day": "20261223",
+ "epoch": "803b4313a43eaf19",
+ "region": "gabon",
+ "schema": 1
+}
