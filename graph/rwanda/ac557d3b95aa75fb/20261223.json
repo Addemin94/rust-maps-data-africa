@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261223T1600Z",
+   "built": "2026-12-23T17:00:40Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "rwanda.1m.hxb",
+      "sha256": "e5ab32f1d5d57824162e2760e8539a94860e2ef7d25740fbeb01e0fdf67b9852",
+      "size": 17450582
+     },
+     {
+      "name": "rwanda.route",
+      "sha256": "e344fc752a6befcf33c778d11e2a027a5229a29b7706f1058b400c1872e8cac4",
+      "size": 5366168
+     },
+     {
+      "name": "rwanda.areas",
+      "sha256": "38a489d9a528a313d56e474ef5327ac55ce57d2af98f4ccd013e71655ffc9865",
+      "size": 36176
+     },
+     {
+      "name": "rwanda.search",
+      "sha256": "ef991d5c3468903e516136c9c9eb820597632100fdb2b5bc2cc3ed04a57a32e3",
+      "size": 812104
+     },
+     {
+      "name": "rwanda.coverage.geojson",
+      "sha256": "0a561a21bc3c6e1a8636aac31d2ea5562ed42c6e1fa27e7fcb62e05b7558cbdc",
+      "size": 3897
+     }
+    ],
+    "name": "rwanda.tar.zst",
+    "sha256": "069d14941e1627f89a93693f548763f30fb7e9a55fe18eb429a6cc20ad9e3c46",
+    "size": 21574737
+   },
+   "epoch": "ac557d3b95aa75fb",
+   "epoch_started": "2026-12-21T08:34:07Z",
+   "files": {
+    "areas": {
+     "name": "rwanda.areas",
+     "sha256": "38a489d9a528a313d56e474ef5327ac55ce57d2af98f4ccd013e71655ffc9865",
+     "size": 36176
+    },
+    "hxb": {
+     "logical_sha256": "32cc42401af2e8d0b5cdb8fe953df0e5ae7e3d1e82ef640428e63f85e0fb9b25",
+     "name": "rwanda.1m.hxb",
+     "sha256": "e5ab32f1d5d57824162e2760e8539a94860e2ef7d25740fbeb01e0fdf67b9852",
+     "size": 17450582
+    },
+    "route": {
+     "name": "rwanda.route",
+     "sha256": "e344fc752a6befcf33c778d11e2a027a5229a29b7706f1058b400c1872e8cac4",
+     "size": 5366168
+    },
+    "search": {
+     "name": "rwanda.search",
+     "sha256": "ef991d5c3468903e516136c9c9eb820597632100fdb2b5bc2cc3ed04a57a32e3",
+     "size": 812104
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "3b4f6fbd17914b425d024697c10e7af73f6663f80e18bc8e6eb4a13b03f994f8",
+      "from": "20261222T1500Z",
+      "name": "rwanda.areas.from-3b4f6fbd1791.patch",
+      "sha256": "bdc0c147a45011eef51d8c6573fa190456bf2c6fb1ee353696c9ab5276b0bfc4",
+      "size": 131
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "ed14a2eb6011fe3da98ae8391e4af4f1ab40e46b33754c73a246e99f03c6e152",
+      "from": "20261222T1500Z",
+      "name": "rwanda.1m.from-ed14a2eb6011.patch",
+      "sha256": "cd4f64237a8355c8c32ab515cf445e6b33ec4a1899cf3fc0d2b293fc0053aa78",
+      "size": 424732
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "af4cc2a8647720061e043fb4abdd6527085775beeb018b52ec4c59331b75ce50",
+      "from": "20261222T1500Z",
+      "name": "rwanda.route.from-af4cc2a86477.patch",
+      "sha256": "2835e4847a877cd0b2c256ddb48608b079bc9d3b7e784f0e4117fce07ab5a2ae",
+      "size": 23387
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "8de95a5ac2b94e69b09b3e6e65c42c92eb599ff615112b404adf62db82ee027e",
+      "from": "20261222T1500Z",
+      "name": "rwanda.search.from-8de95a5ac2b9.patch",
+      "sha256": "2fcb41cc590c8d88cde31115a094a6b6c7d5e2cb503fd6f3515856fe79266674",
+      "size": 1142
+     }
+    ]
+   },
+   "region": "rwanda",
+   "release": "data-2026-12-23-r51385086085",
+   "sequenceNumber": 125169,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-23T16:00:00Z"
+  }
+ ],
+ "day": "20261223",
+ "epoch": "ac557d3b95aa75fb",
+ "region": "rwanda",
+ "schema": 1
+}
