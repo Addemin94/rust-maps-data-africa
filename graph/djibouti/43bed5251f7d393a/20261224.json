@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261224T1600Z",
+   "built": "2026-12-24T16:56:03Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "djibouti.1m.hxb",
+      "sha256": "ec1f6144b2a670f99a42289133408ce5a1baae485440df8d0c3344f780ed551b",
+      "size": 1938824
+     },
+     {
+      "name": "djibouti.route",
+      "sha256": "6ed937a51e6b51c9499bcf0a3bcccfa1f1689f58a2c9702699f9c50e782713e5",
+      "size": 308320
+     },
+     {
+      "name": "djibouti.areas",
+      "sha256": "ff327239bff767349fda8fe7b10e7f12a058131b0ec88b31027cb521f659365d",
+      "size": 1569
+     },
+     {
+      "name": "djibouti.search",
+      "sha256": "fc20bb2b6d6e9f4216c1b9eeaf6ed678dab903d4d8cc98879b0d890775da7aad",
+      "size": 320263
+     },
+     {
+      "name": "djibouti.coverage.geojson",
+      "sha256": "02c0322d83b1c02a7b44bbcb36162db657173a06b725ff705fbea9f1184c06de",
+      "size": 1938
+     }
+    ],
+    "name": "djibouti.tar.zst",
+    "sha256": "e1884ca4859898f49d98eb3675002370c6702484e008605943aaf39a9338a421",
+    "size": 2308630
+   },
+   "epoch": "43bed5251f7d393a",
+   "epoch_started": "2026-12-21T08:41:58Z",
+   "files": {
+    "areas": {
+     "name": "djibouti.areas",
+     "sha256": "ff327239bff767349fda8fe7b10e7f12a058131b0ec88b31027cb521f659365d",
+     "size": 1569
+    },
+    "hxb": {
+     "logical_sha256": "d4811135cf02df1dcfcf944dffeb1ab9376f853420ddefd9a6d798845a8c334a",
+     "name": "djibouti.1m.hxb",
+     "sha256": "ec1f6144b2a670f99a42289133408ce5a1baae485440df8d0c3344f780ed551b",
+     "size": 1938824
+    },
+    "route": {
+     "name": "djibouti.route",
+     "sha256": "6ed937a51e6b51c9499bcf0a3bcccfa1f1689f58a2c9702699f9c50e782713e5",
+     "size": 308320
+    },
+    "search": {
+     "name": "djibouti.search",
+     "sha256": "fc20bb2b6d6e9f4216c1b9eeaf6ed678dab903d4d8cc98879b0d890775da7aad",
+     "size": 320263
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "5ca0a864345c4506d286806ed326428c36f0625cf42dcacb24f9bc6e5cf8f40b",
+      "from": "20261223T1600Z",
+      "name": "djibouti.areas.from-5ca0a864345c.patch",
+      "sha256": "0e31cee8b0d453810ff973a88ba167bf93c45d23a4ee58e4cb98d251ae28365e",
+      "size": 125
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "528e02a205fc5a2f173d8594a7b004dd54e35a8948b8ea17039948191c58da50",
+      "from": "20261223T1600Z",
+      "name": "djibouti.1m.from-528e02a205fc.patch",
+      "sha256": "cd6f46b18b0fc8aea9a61617f71bac5c7adb7f39366b97be6e24b08fc680dbf4",
+      "size": 55717
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "fb0b56d3d604d51ad32531f672383ee68266411b23492cabccfaf16e20d16919",
+      "from": "20261223T1600Z",
+      "name": "djibouti.route.from-fb0b56d3d604.patch",
+      "sha256": "106eb728927ed6c3132dd40485773aef164d3aba73851c0e89d1dd390a4afad3",
+      "size": 3882
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "126fa4fe0272a275a04389d378fa4fce9ead6c6df317e1539a2ccd58b4e0fdfe",
+      "from": "20261223T1600Z",
+      "name": "djibouti.search.from-126fa4fe0272.patch",
+      "sha256": "69d9362b4bef1866f7238de3f547460b5fe7d4ebc6f1d6b814f81c868c038b10",
+      "size": 591
+     }
+    ]
+   },
+   "region": "djibouti",
+   "release": "data-2026-12-24-r51626257598",
+   "sequenceNumber": 125193,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-24T16:00:00Z"
+  }
+ ],
+ "day": "20261224",
+ "epoch": "43bed5251f7d393a",
+ "region": "djibouti",
+ "schema": 1
+}
