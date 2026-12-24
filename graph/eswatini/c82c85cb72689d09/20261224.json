@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261224T1600Z",
+   "built": "2026-12-24T16:54:42Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "eswatini.1m.hxb",
+      "sha256": "f1b5c297376f547c070a69d0ad1807db983723f1053ae2d64b73af9b013b20fb",
+      "size": 6836848
+     },
+     {
+      "name": "eswatini.route",
+      "sha256": "8a5ce6d42727b703f720a5fabb376647ac8f38d2e5df7305694f5c6dfde23f2d",
+      "size": 1423544
+     },
+     {
+      "name": "eswatini.areas",
+      "sha256": "a3a552f7a2795dd87e5d2336325b4a53c45a8d0927e3610804fc9c83f6749193",
+      "size": 5083
+     },
+     {
+      "name": "eswatini.search",
+      "sha256": "b77c958fa50f4caa3d1f9f1b5643ab6263558b5dde1d578e819cb366db05f08c",
+      "size": 194866
+     },
+     {
+      "name": "eswatini.coverage.geojson",
+      "sha256": "301f9e0f09d09c5f9cb06090f0bfbcce4276510e11701836a97a6f7669c047f7",
+      "size": 1252
+     }
+    ],
+    "name": "eswatini.tar.zst",
+    "sha256": "0490cb4905a5eaa7f37b60dea72247b3b821a161720184cc6aace318ef1cafdf",
+    "size": 7886523
+   },
+   "epoch": "c82c85cb72689d09",
+   "epoch_started": "2026-12-21T08:38:40Z",
+   "files": {
+    "areas": {
+     "name": "eswatini.areas",
+     "sha256": "a3a552f7a2795dd87e5d2336325b4a53c45a8d0927e3610804fc9c83f6749193",
+     "size": 5083
+    },
+    "hxb": {
+     "logical_sha256": "725057be6ecfce55e9992079ba4c755af476b8957163eaa01530aa569a2e56cc",
+     "name": "eswatini.1m.hxb",
+     "sha256": "f1b5c297376f547c070a69d0ad1807db983723f1053ae2d64b73af9b013b20fb",
+     "size": 6836848
+    },
+    "route": {
+     "name": "eswatini.route",
+     "sha256": "8a5ce6d42727b703f720a5fabb376647ac8f38d2e5df7305694f5c6dfde23f2d",
+     "size": 1423544
+    },
+    "search": {
+     "name": "eswatini.search",
+     "sha256": "b77c958fa50f4caa3d1f9f1b5643ab6263558b5dde1d578e819cb366db05f08c",
+     "size": 194866
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "31b4d269be8e8e5554a8d43fd2b3a115d54e3ab305c8976d797821a5972bd257",
+      "from": "20261223T1600Z",
+      "name": "eswatini.areas.from-31b4d269be8e.patch",
+      "sha256": "c1e2cba781d749b626dceb5f14b2d13ba9112bc482e67ac32df3526b92ffb5d0",
+      "size": 133
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "e1bcca7a33cf84c670a54de2e204bdf2ecb958e4009e5cd76a4f45fa5ecbaf8a",
+      "from": "20261223T1600Z",
+      "name": "eswatini.1m.from-e1bcca7a33cf.patch",
+      "sha256": "458f0dda0c7cc4a6e0a9b5f60b0f1634abd72db807e0c920a4369aa98bc4af75",
+      "size": 15582
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "d1f685a4f159ad44c6c2f613abb506b222f90be1a50a5aab83b18594ff1e972c",
+      "from": "20261223T1600Z",
+      "name": "eswatini.route.from-d1f685a4f159.patch",
+      "sha256": "73864620fb87c8af6912d3ac0d85c880508f6630abef2166a37fd617fd543220",
+      "size": 2128
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "6d329bf6c4109ab1406f531fe57f2ebd3aba4563dfde505a945132364d65a2cb",
+      "from": "20261223T1600Z",
+      "name": "eswatini.search.from-6d329bf6c410.patch",
+      "sha256": "d31e44fa1e8abc02d47ab6e247e5cb117d37a98da45009e70de4e345ecd979cb",
+      "size": 596
+     }
+    ]
+   },
+   "region": "eswatini",
+   "release": "data-2026-12-24-r51626257598",
+   "sequenceNumber": 125193,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-24T16:00:00Z"
+  }
+ ],
+ "day": "20261224",
+ "epoch": "c82c85cb72689d09",
+ "region": "eswatini",
+ "schema": 1
+}
