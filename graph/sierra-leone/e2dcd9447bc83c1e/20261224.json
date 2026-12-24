@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261224T1600Z",
+   "built": "2026-12-24T16:53:13Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "sierra-leone.1m.hxb",
+      "sha256": "5af4196893fd613eb1509fec08f50b914b1a444cff3d5c983f4d1a1710e39691",
+      "size": 11114494
+     },
+     {
+      "name": "sierra-leone.route",
+      "sha256": "dac180f2f5aee5e260d05bcc81d5a024f700e9ee4a502e04bdf01daf66b1654e",
+      "size": 2458248
+     },
+     {
+      "name": "sierra-leone.areas",
+      "sha256": "54ad9e4f4793b74aab5cd75817856104f9b6b390ff2fc2253b09d058288d1a51",
+      "size": 5492
+     },
+     {
+      "name": "sierra-leone.search",
+      "sha256": "7803b16a3d8b3da440209e7d09b139d08468760cf16b2a76f2cb398931d89684",
+      "size": 1192683
+     },
+     {
+      "name": "sierra-leone.coverage.geojson",
+      "sha256": "8b0afd29af6e767fceb66b5d332167744a5f2e15b2718c731dfae871c6b18a6c",
+      "size": 45220
+     }
+    ],
+    "name": "sierra-leone.tar.zst",
+    "sha256": "f4a5f72b58b1b08dbe76622862cdecc485c10ca43bf2f6c1929650290047f78f",
+    "size": 13458972
+   },
+   "epoch": "e2dcd9447bc83c1e",
+   "epoch_started": "2026-12-21T08:35:50Z",
+   "files": {
+    "areas": {
+     "name": "sierra-leone.areas",
+     "sha256": "54ad9e4f4793b74aab5cd75817856104f9b6b390ff2fc2253b09d058288d1a51",
+     "size": 5492
+    },
+    "hxb": {
+     "logical_sha256": "1167a899992b345e6b389a8fec3fa9e2975e61770d179c3cf39fb84bb24f8689",
+     "name": "sierra-leone.1m.hxb",
+     "sha256": "5af4196893fd613eb1509fec08f50b914b1a444cff3d5c983f4d1a1710e39691",
+     "size": 11114494
+    },
+    "route": {
+     "name": "sierra-leone.route",
+     "sha256": "dac180f2f5aee5e260d05bcc81d5a024f700e9ee4a502e04bdf01daf66b1654e",
+     "size": 2458248
+    },
+    "search": {
+     "name": "sierra-leone.search",
+     "sha256": "7803b16a3d8b3da440209e7d09b139d08468760cf16b2a76f2cb398931d89684",
+     "size": 1192683
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "dbacf0826506c4a5d5f51c44ac8842e804cc73d0d366e3a3f5a4e2ff3bf8179d",
+      "from": "20261223T1600Z",
+      "name": "sierra-leone.areas.from-dbacf0826506.patch",
+      "sha256": "2d846d216fc020efb03ca0d14a4889405ec1e94df3697528e18e77358884381f",
+      "size": 121
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "3fad7ebfe6ad0e15ff79d18c12bd027a7baac144e7658abab3a8226d71b01919",
+      "from": "20261223T1600Z",
+      "name": "sierra-leone.1m.from-3fad7ebfe6ad.patch",
+      "sha256": "77e29111d81b6ee60d5d63723e26d309aa2ca001eba67e13acf17e32275976ad",
+      "size": 25985
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "b74b2a82787026ea1892d6b9c81c9cf7b78888881c4092a972aea219cb21d651",
+      "from": "20261223T1600Z",
+      "name": "sierra-leone.route.from-b74b2a827870.patch",
+      "sha256": "0aa1fe49d3e9de0c9d2d9621687abc2073c7fa8abcba5de8370cd8b59ed87302",
+      "size": 2324
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "e45bdb71c74de6d0f98047e1ed710ec8d071ed068a0a0dda754230b13dd74cae",
+      "from": "20261223T1600Z",
+      "name": "sierra-leone.search.from-e45bdb71c74d.patch",
+      "sha256": "cb19e931885f15c21639420f9afe11685245f018c5b340386fe4bd6a83696606",
+      "size": 603
+     }
+    ]
+   },
+   "region": "sierra-leone",
+   "release": "data-2026-12-24-r51626257598",
+   "sequenceNumber": 125193,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-24T16:00:00Z"
+  }
+ ],
+ "day": "20261224",
+ "epoch": "e2dcd9447bc83c1e",
+ "region": "sierra-leone",
+ "schema": 1
+}
