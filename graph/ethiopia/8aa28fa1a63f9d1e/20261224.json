@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261224T1600Z",
+   "built": "2026-12-24T16:47:13Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "ethiopia.1m.hxb",
+      "sha256": "ea4be772d86658317d8411f74cd83ae70ceffb53220d9af3d8d72262f8012468",
+      "size": 39957158
+     },
+     {
+      "name": "ethiopia.route",
+      "sha256": "24c780dd2988b485ffa625739c5f1fdcc9396bfe4e990ad405ade7ba0fe491bf",
+      "size": 14428824
+     },
+     {
+      "name": "ethiopia.areas",
+      "sha256": "ab9b40d88e534cc9592d0874f025a02b555aecd88d4b73f6ff0eccd9256a1ac9",
+      "size": 21930
+     },
+     {
+      "name": "ethiopia.search",
+      "sha256": "444f9a0ba4dacdbc8f350c7168fd319aed0f238c14b132416f37192d08609373",
+      "size": 2966008
+     },
+     {
+      "name": "ethiopia.coverage.geojson",
+      "sha256": "618f315cfe6b9b1d15e6c94b9f417b75cd35d0c3add9a38476cc4f86a578530a",
+      "size": 5913
+     }
+    ],
+    "name": "ethiopia.tar.zst",
+    "sha256": "24827e11410ce2a6a855122693cdef2c6912971ecf3ad1b411a9bf4c13d46c00",
+    "size": 49295831
+   },
+   "epoch": "8aa28fa1a63f9d1e",
+   "epoch_started": "2026-12-21T08:26:02Z",
+   "files": {
+    "areas": {
+     "name": "ethiopia.areas",
+     "sha256": "ab9b40d88e534cc9592d0874f025a02b555aecd88d4b73f6ff0eccd9256a1ac9",
+     "size": 21930
+    },
+    "hxb": {
+     "logical_sha256": "be275e83447765e5e647c9e2b5fc18930720b92d116a088942d878c65098ca73",
+     "name": "ethiopia.1m.hxb",
+     "sha256": "ea4be772d86658317d8411f74cd83ae70ceffb53220d9af3d8d72262f8012468",
+     "size": 39957158
+    },
+    "route": {
+     "name": "ethiopia.route",
+     "sha256": "24c780dd2988b485ffa625739c5f1fdcc9396bfe4e990ad405ade7ba0fe491bf",
+     "size": 14428824
+    },
+    "search": {
+     "name": "ethiopia.search",
+     "sha256": "444f9a0ba4dacdbc8f350c7168fd319aed0f238c14b132416f37192d08609373",
+     "size": 2966008
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "31b333b1eb46ab18d154860e2a1e4381555c191a5ca8c3a50f8530ed6083d550",
+      "from": "20261223T1600Z",
+      "name": "ethiopia.areas.from-31b333b1eb46.patch",
+      "sha256": "600df238ed95250e059cafc1042078b2e27f2988cfedf2cf49fb5e2d9e58fce0",
+      "size": 253
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "c883028335a7d0d552dbaa0a331657d44c06a45fe61de6b10689d038b50f6ef9",
+      "from": "20261223T1600Z",
+      "name": "ethiopia.1m.from-c883028335a7.patch",
+      "sha256": "de91e03aee710a213842862170ee7ae3ed4579465c06327e4fff08a2b6fae597",
+      "size": 922185
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "91ca2afa438c5683261802511a06a0ccb4074ff519e0704270856fd16836d662",
+      "from": "20261223T1600Z",
+      "name": "ethiopia.route.from-91ca2afa438c.patch",
+      "sha256": "62f4317f1915872ee632a65089cb968ccf5c66c4f562726aea6273f3ccd9479f",
+      "size": 48638
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "0cd52f9c90f0a59396522d25d43fadf53df4c5872866a91772d2c206096ff541",
+      "from": "20261223T1600Z",
+      "name": "ethiopia.search.from-0cd52f9c90f0.patch",
+      "sha256": "e59ec924218d4090c9ec36c81d4a9204ce47c6458604880eeae27605ea917cb0",
+      "size": 927
+     }
+    ]
+   },
+   "region": "ethiopia",
+   "release": "data-2026-12-24-r51626257598",
+   "sequenceNumber": 125193,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-24T16:00:00Z"
+  }
+ ],
+ "day": "20261224",
+ "epoch": "8aa28fa1a63f9d1e",
+ "region": "ethiopia",
+ "schema": 1
+}
