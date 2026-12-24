@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261224T1600Z",
+   "built": "2026-12-24T16:56:06Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "guinea-bissau.1m.hxb",
+      "sha256": "d75399928d5603f274559b44199727d511715e338857afcc36e5ed03bb6b9bd1",
+      "size": 2781358
+     },
+     {
+      "name": "guinea-bissau.route",
+      "sha256": "294001640de255f5af8aa1a9f24fd57c3d422a294da231c927b122e3284f4e5d",
+      "size": 602792
+     },
+     {
+      "name": "guinea-bissau.areas",
+      "sha256": "f8309ea97c083c6d2baaa5e75d6a350407429f93f01d4af804b21be4926b0b4d",
+      "size": 4165
+     },
+     {
+      "name": "guinea-bissau.search",
+      "sha256": "4ca54507321ddb2e72ba2c32b8f8a6304b33b6867f4f123e6b0f478b8e79d689",
+      "size": 297473
+     },
+     {
+      "name": "guinea-bissau.coverage.geojson",
+      "sha256": "2d728fcb76f192bd2bbd76e3542ffe22a3e099564b9f924d7377c9bd56256ee0",
+      "size": 47371
+     }
+    ],
+    "name": "guinea-bissau.tar.zst",
+    "sha256": "e350741a664d8e83a15501192ae9ad8a7e9d0d1dc8bedc0f89ea15d0a8af38a5",
+    "size": 3361373
+   },
+   "epoch": "070d91f222750287",
+   "epoch_started": "2026-12-21T08:40:58Z",
+   "files": {
+    "areas": {
+     "name": "guinea-bissau.areas",
+     "sha256": "f8309ea97c083c6d2baaa5e75d6a350407429f93f01d4af804b21be4926b0b4d",
+     "size": 4165
+    },
+    "hxb": {
+     "logical_sha256": "7f5cb4ce3ee59439c30c67ed26eb9b34317f87889d5b035913ae5745a7973c15",
+     "name": "guinea-bissau.1m.hxb",
+     "sha256": "d75399928d5603f274559b44199727d511715e338857afcc36e5ed03bb6b9bd1",
+     "size": 2781358
+    },
+    "route": {
+     "name": "guinea-bissau.route",
+     "sha256": "294001640de255f5af8aa1a9f24fd57c3d422a294da231c927b122e3284f4e5d",
+     "size": 602792
+    },
+    "search": {
+     "name": "guinea-bissau.search",
+     "sha256": "4ca54507321ddb2e72ba2c32b8f8a6304b33b6867f4f123e6b0f478b8e79d689",
+     "size": 297473
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "61c0b25f91c77a922cd1fd21b587a1068848cc6cebcbd063fddb2ef4e03918be",
+      "from": "20261223T1600Z",
+      "name": "guinea-bissau.areas.from-61c0b25f91c7.patch",
+      "sha256": "4dcea3439edf7dff53c5886fae34af99aa76e3eab7d3aa3730514dff89b889c7",
+      "size": 121
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "554ab1212bc3e1f466508d721ab5d6b8b13e6210049c72d352b6f8f897e0a04e",
+      "from": "20261223T1600Z",
+      "name": "guinea-bissau.1m.from-554ab1212bc3.patch",
+      "sha256": "559b9e14286a7e218c068a283e098222ea627b0bad1813ca103d7f5679a065f9",
+      "size": 26414
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "0780a7fbb10b9a1f357b245a007e416b79a1e1d5b9d5afc36c581d240273f4e5",
+      "from": "20261223T1600Z",
+      "name": "guinea-bissau.route.from-0780a7fbb10b.patch",
+      "sha256": "d5fc4e03c63d7d55d7ac927cef14a7d53eed26203a44916ff0f7507564896d4a",
+      "size": 1711
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "a8e7e47b61db48d0254fdb1f9639d2a1db5b0dd7897cd628b186dfa0b9819525",
+      "from": "20261223T1600Z",
+      "name": "guinea-bissau.search.from-a8e7e47b61db.patch",
+      "sha256": "8626624ccc9ba759bbbf912d85f4d0e01e62fec3e22e8cf83e3a0283d76c0b69",
+      "size": 589
+     }
+    ]
+   },
+   "region": "guinea-bissau",
+   "release": "data-2026-12-24-r51626257598",
+   "sequenceNumber": 125193,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-24T16:00:00Z"
+  }
+ ],
+ "day": "20261224",
+ "epoch": "070d91f222750287",
+ "region": "guinea-bissau",
+ "schema": 1
+}
