@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261225T1600Z",
+   "built": "2026-12-25T16:44:57Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "tanzania.1m.hxb",
+      "sha256": "9f19816f22975eaf4fb8b4fafa96a8bd52112b80d9e1ec4a7148f30e7276b2c7",
+      "size": 153327232
+     },
+     {
+      "name": "tanzania.route",
+      "sha256": "8481958fe2e7a50134006850e3b5d3ebb0a323d30bb4da44cd03269590adadd3",
+      "size": 75308992
+     },
+     {
+      "name": "tanzania.areas",
+      "sha256": "f94e3d8a14a88eaac63f29e5d1f93bf01964c805bdcc873a5ec8592aa203f8bb",
+      "size": 49779
+     },
+     {
+      "name": "tanzania.search",
+      "sha256": "14136cd60b17729f6eab0580dea0a067fa180bb12275645267f3f8a3e0358317",
+      "size": 10452844
+     },
+     {
+      "name": "tanzania.coverage.geojson",
+      "sha256": "592719a279a048866de9d35e8b8ee74904dfca7dcbdb9bc9e34a9d8d5befb49f",
+      "size": 5544
+     }
+    ],
+    "name": "tanzania.tar.zst",
+    "sha256": "2902b766e786e2fe7ab0a6622c7e1dc965114337d6acc4e5f4217139146b74e3",
+    "size": 205703120
+   },
+   "epoch": "b4c9b12c926192df",
+   "epoch_started": "2026-12-21T08:16:17Z",
+   "files": {
+    "areas": {
+     "name": "tanzania.areas",
+     "sha256": "f94e3d8a14a88eaac63f29e5d1f93bf01964c805bdcc873a5ec8592aa203f8bb",
+     "size": 49779
+    },
+    "hxb": {
+     "logical_sha256": "0277f0f1aa81cfe9887432e519557ea2c0141a7a5a77fe1e8b471729a676157e",
+     "name": "tanzania.1m.hxb",
+     "sha256": "9f19816f22975eaf4fb8b4fafa96a8bd52112b80d9e1ec4a7148f30e7276b2c7",
+     "size": 153327232
+    },
+    "route": {
+     "name": "tanzania.route",
+     "sha256": "8481958fe2e7a50134006850e3b5d3ebb0a323d30bb4da44cd03269590adadd3",
+     "size": 75308992
+    },
+    "search": {
+     "name": "tanzania.search",
+     "sha256": "14136cd60b17729f6eab0580dea0a067fa180bb12275645267f3f8a3e0358317",
+     "size": 10452844
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "c101fbbb7a2b33093bab9621a8adb34a2199516a7df2f587e1e9877cfd9c4838",
+      "from": "20261224T1600Z",
+      "name": "tanzania.areas.from-c101fbbb7a2b.patch",
+      "sha256": "eb394b4d4d1858b0579e0137fcb87383ced400602e21afc0caf0c5093865009e",
+      "size": 126
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "e0c1c1365049531576e68a34792a69dab8608c83ad2ff656299ed844a1d5a677",
+      "from": "20261224T1600Z",
+      "name": "tanzania.1m.from-e0c1c1365049.patch",
+      "sha256": "c175479bc68edc828f798615d0d3206466577ac26e407365231d5149a092aec4",
+      "size": 429763
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "0c96411721b552c35bdf886dc846a43e4749f0b55eeb39dc4e3e0d156131489b",
+      "from": "20261224T1600Z",
+      "name": "tanzania.route.from-0c96411721b5.patch",
+      "sha256": "d4d562831c6b4f786f17bee9e113c061f37d8a19d707e6386dde7f63c0bc54b4",
+      "size": 853422
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "a5ae841d20bdb08398ce5fb991fe101912d725e8082ca8694c178f40d5fafce7",
+      "from": "20261224T1600Z",
+      "name": "tanzania.search.from-a5ae841d20bd.patch",
+      "sha256": "101752a7d7a87e072a04639cc62b1c8ce2cfeff07c0e1bad0d7b6f92c9418510",
+      "size": 1106
+     }
+    ]
+   },
+   "region": "tanzania",
+   "release": "data-2026-12-25-r51816073462",
+   "sequenceNumber": 125217,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-25T16:00:00Z"
+  }
+ ],
+ "day": "20261225",
+ "epoch": "b4c9b12c926192df",
+ "region": "tanzania",
+ "schema": 1
+}
