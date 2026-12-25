@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261225T1600Z",
+   "built": "2026-12-25T16:52:49Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "senegal.1m.hxb",
+      "sha256": "edc6d67466eb20ee45fc2e90db5ee59d9b231d2420ab57dfd0fe700515934ae8",
+      "size": 24937624
+     },
+     {
+      "name": "senegal.route",
+      "sha256": "fb3e0a69d7141515af19217299b6e98438f0a8605c3db1c95ea6932d75b92fa4",
+      "size": 17087056
+     },
+     {
+      "name": "senegal.areas",
+      "sha256": "68be0880fa55e9c011c51046d205c2c1c0797ef7bf87cc1763b8889d0f252b17",
+      "size": 61178
+     },
+     {
+      "name": "senegal.search",
+      "sha256": "a88b3ad41879ff8d68fb9748adc4295692a83924df4926babd25d2ea79a7511c",
+      "size": 2490170
+     },
+     {
+      "name": "senegal.coverage.geojson",
+      "sha256": "ca981feff5caccbe90d172ba7223aae3e6730eed8406278a68f52376a8097569",
+      "size": 13279
+     }
+    ],
+    "name": "senegal.tar.zst",
+    "sha256": "4f22d6b4ea83be6dc6050dc8884a9453421ebb4ab273f6cbe468c761835005f4",
+    "size": 36885695
+   },
+   "epoch": "0e6f4f65e39cfa9b",
+   "epoch_started": "2026-12-21T08:29:48Z",
+   "files": {
+    "areas": {
+     "name": "senegal.areas",
+     "sha256": "68be0880fa55e9c011c51046d205c2c1c0797ef7bf87cc1763b8889d0f252b17",
+     "size": 61178
+    },
+    "hxb": {
+     "logical_sha256": "861a1b754ee4b5464a20bfcf9f54117bc90778a423ad20226256b7222044d618",
+     "name": "senegal.1m.hxb",
+     "sha256": "edc6d67466eb20ee45fc2e90db5ee59d9b231d2420ab57dfd0fe700515934ae8",
+     "size": 24937624
+    },
+    "route": {
+     "name": "senegal.route",
+     "sha256": "fb3e0a69d7141515af19217299b6e98438f0a8605c3db1c95ea6932d75b92fa4",
+     "size": 17087056
+    },
+    "search": {
+     "name": "senegal.search",
+     "sha256": "a88b3ad41879ff8d68fb9748adc4295692a83924df4926babd25d2ea79a7511c",
+     "size": 2490170
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "d476a3a8c5080e3d2761aea7de35c89da505cb67a3a1b13970cefa4ae3e15db4",
+      "from": "20261224T1600Z",
+      "name": "senegal.areas.from-d476a3a8c508.patch",
+      "sha256": "ecc34b37c15c82f2643aad2f8927e20b522928d82ebd39c19b8d263f8fde7aa1",
+      "size": 1002
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "19db38fabca08f9d8cdc9282a0934c951ef27aef51282a65c403f22afa99ace5",
+      "from": "20261224T1600Z",
+      "name": "senegal.1m.from-19db38fabca0.patch",
+      "sha256": "9678ff20b70887c39296e8aeb1ed9a8895951b97cd2205878521af5ec180520a",
+      "size": 1273712
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "b6fdb2f7581733894420bf0ad92974a6eb6c002cd104a6dcfb0060cb5ac2ed22",
+      "from": "20261224T1600Z",
+      "name": "senegal.route.from-b6fdb2f75817.patch",
+      "sha256": "7e03e34fbbf6185568a160a185f1a368b885b81a430f5005e65456f977171048",
+      "size": 14130
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "304737339278d2766ed5efd44649a9f2afaec67e1e51d0fc35f4d0a8d3d899df",
+      "from": "20261224T1600Z",
+      "name": "senegal.search.from-304737339278.patch",
+      "sha256": "16dceb351ec7dda4006e72d2a2933751736c28f874dc6efc622dfb1fc45373b5",
+      "size": 831
+     }
+    ]
+   },
+   "region": "senegal",
+   "release": "data-2026-12-25-r51816073462",
+   "sequenceNumber": 125217,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-25T16:00:00Z"
+  }
+ ],
+ "day": "20261225",
+ "epoch": "0e6f4f65e39cfa9b",
+ "region": "senegal",
+ "schema": 1
+}
