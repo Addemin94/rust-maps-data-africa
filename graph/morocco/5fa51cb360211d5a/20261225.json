@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261225T1600Z",
+   "built": "2026-12-25T16:47:20Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "morocco.1m.hxb",
+      "sha256": "ed7566ff402e824d061f9c6e7a3036fe5b634a8884bda63b432d709db385aeb1",
+      "size": 51898257
+     },
+     {
+      "name": "morocco.route",
+      "sha256": "577bfa7e7e9273b9aecea92d296cb1f2cceb1871205cc140ecadcce7497413c7",
+      "size": 30342952
+     },
+     {
+      "name": "morocco.areas",
+      "sha256": "05ae231f6beedba33b852440a8f8675e0979f3e02436a9e75a83672985c09e2f",
+      "size": 193852
+     },
+     {
+      "name": "morocco.search",
+      "sha256": "36b5189b75d985c4f0d110f8721498a97368a71c72fdeca00a64da0ebc6676a2",
+      "size": 9932571
+     },
+     {
+      "name": "morocco.coverage.geojson",
+      "sha256": "2fa31b9a9c896e9c1a7c2d1b1720f34301090ea1bbdce30dcca52b056105a90b",
+      "size": 2351
+     }
+    ],
+    "name": "morocco.tar.zst",
+    "sha256": "ed838f272f3bc516fa2519c1d804a979212d46bd37ae082edfda6d887e08d222",
+    "size": 76290873
+   },
+   "epoch": "5fa51cb360211d5a",
+   "epoch_started": "2026-12-21T08:21:29Z",
+   "files": {
+    "areas": {
+     "name": "morocco.areas",
+     "sha256": "05ae231f6beedba33b852440a8f8675e0979f3e02436a9e75a83672985c09e2f",
+     "size": 193852
+    },
+    "hxb": {
+     "logical_sha256": "0ec1003860110fcabb185fe5a08907aef8771d3db24042984bacadf1c8e9ec57",
+     "name": "morocco.1m.hxb",
+     "sha256": "ed7566ff402e824d061f9c6e7a3036fe5b634a8884bda63b432d709db385aeb1",
+     "size": 51898257
+    },
+    "route": {
+     "name": "morocco.route",
+     "sha256": "577bfa7e7e9273b9aecea92d296cb1f2cceb1871205cc140ecadcce7497413c7",
+     "size": 30342952
+    },
+    "search": {
+     "name": "morocco.search",
+     "sha256": "36b5189b75d985c4f0d110f8721498a97368a71c72fdeca00a64da0ebc6676a2",
+     "size": 9932571
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "f7bc703c3f05a9cc4cf409967fc76e9eb9b1870ec34bd860552d8403a92c7cf0",
+      "from": "20261224T1600Z",
+      "name": "morocco.areas.from-f7bc703c3f05.patch",
+      "sha256": "f62599cc57ca61b6ff8f078e7437bc55aa15823d5fe62f368dbd96f55fc26227",
+      "size": 206
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "9fe1eb7bc45dc94e99bf80a157774aaa1441a9b2337dbe34cd47c2261a7a0793",
+      "from": "20261224T1600Z",
+      "name": "morocco.1m.from-9fe1eb7bc45d.patch",
+      "sha256": "c435cd8dd183da977ff1fe145fd951e24e1fca1e6d54f1d8d006d8721b892e9d",
+      "size": 1789290
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "f2856503bca523a49f7b1aa6235c34e9d08d06abe074dbbcf662b2d2eb4f468b",
+      "from": "20261224T1600Z",
+      "name": "morocco.route.from-f2856503bca5.patch",
+      "sha256": "7af5be7f1a2d9105a3c49283cc4a3507b81664e6ec97e1f88ca9dd37a819eaa9",
+      "size": 75971
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "b60cd1de761eb4e94282fa31cc9033c5f400709214cc54266561c364e4e0b3ae",
+      "from": "20261224T1600Z",
+      "name": "morocco.search.from-b60cd1de761e.patch",
+      "sha256": "f4ac6c2ab757e74cfa6ae6f5c9a2648943c757a0a36a85d98bfcb4daf8a28e8b",
+      "size": 3676
+     }
+    ]
+   },
+   "region": "morocco",
+   "release": "data-2026-12-25-r51816073462",
+   "sequenceNumber": 125217,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-25T16:00:00Z"
+  }
+ ],
+ "day": "20261225",
+ "epoch": "5fa51cb360211d5a",
+ "region": "morocco",
+ "schema": 1
+}
