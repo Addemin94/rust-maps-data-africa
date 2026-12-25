@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261225T1600Z",
+   "built": "2026-12-25T17:00:17Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "seychelles.1m.hxb",
+      "sha256": "ee1b7d96908fa4ed4b979d174a4e7df4e9b5f7b0ec07ddbd1087d8da12aef1c8",
+      "size": 732121
+     },
+     {
+      "name": "seychelles.route",
+      "sha256": "7f43afbf0bc9c799d6b6f8df9379cebcd56b7253f01d6c47a3ccee78c9e9ddc3",
+      "size": 79136
+     },
+     {
+      "name": "seychelles.areas",
+      "sha256": "eb0db4bd0f34d41acb373e23ba20fe10d622cb52a70b22b517221dcc1f9180d9",
+      "size": 2464
+     },
+     {
+      "name": "seychelles.search",
+      "sha256": "b45b67aaf6eac0682c246edbf72f75af454d36a15a0d96556830d8357475dfc2",
+      "size": 186937
+     },
+     {
+      "name": "seychelles.coverage.geojson",
+      "sha256": "cc2e8488de6b710fa6311a9a90b8fc64da364fe36832c234255254c3051d499d",
+      "size": 3519
+     }
+    ],
+    "name": "seychelles.tar.zst",
+    "sha256": "411fc78e33e60cd0c1c4f2f14e24859498d302e6334934e5d5111fc2e3d6fd60",
+    "size": 890162
+   },
+   "epoch": "58aae2181a1d9ee0",
+   "epoch_started": "2026-12-21T08:42:12Z",
+   "files": {
+    "areas": {
+     "name": "seychelles.areas",
+     "sha256": "eb0db4bd0f34d41acb373e23ba20fe10d622cb52a70b22b517221dcc1f9180d9",
+     "size": 2464
+    },
+    "hxb": {
+     "logical_sha256": "690e28f389df7ff3d6cc604b772296119f5f8cc7f16f6f3b8dd2bc8f0e817c23",
+     "name": "seychelles.1m.hxb",
+     "sha256": "ee1b7d96908fa4ed4b979d174a4e7df4e9b5f7b0ec07ddbd1087d8da12aef1c8",
+     "size": 732121
+    },
+    "route": {
+     "name": "seychelles.route",
+     "sha256": "7f43afbf0bc9c799d6b6f8df9379cebcd56b7253f01d6c47a3ccee78c9e9ddc3",
+     "size": 79136
+    },
+    "search": {
+     "name": "seychelles.search",
+     "sha256": "b45b67aaf6eac0682c246edbf72f75af454d36a15a0d96556830d8357475dfc2",
+     "size": 186937
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "eb0db4bd0f34d41acb373e23ba20fe10d622cb52a70b22b517221dcc1f9180d9",
+      "from": "20261224T1600Z",
+      "name": "seychelles.areas.from-eb0db4bd0f34.patch",
+      "sha256": "b8ee7f6289f4221a96af6bd9ece58921b04e83377b19cb3081645b52e4c70061",
+      "size": 107
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "ee1b7d96908fa4ed4b979d174a4e7df4e9b5f7b0ec07ddbd1087d8da12aef1c8",
+      "from": "20261224T1600Z",
+      "name": "seychelles.1m.from-ee1b7d96908f.patch",
+      "sha256": "63e6c13d3de98e4231db6df6bc7ec76313e44ee6953aadd293d5f3c339d60630",
+      "size": 1002
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "013193ae498d68d26171e0c8deaf53c04ed502ef26595f43573c8c48144cb8f5",
+      "from": "20261224T1600Z",
+      "name": "seychelles.route.from-013193ae498d.patch",
+      "sha256": "ffc5fadab87083b1fd0955dac93bffe2c2ce019eb024cfbe1a0aa636ad7c5b49",
+      "size": 1508
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "b45b67aaf6eac0682c246edbf72f75af454d36a15a0d96556830d8357475dfc2",
+      "from": "20261224T1600Z",
+      "name": "seychelles.search.from-b45b67aaf6ea.patch",
+      "sha256": "f6a65679f0734026a1ad3169a916d687a7b9236dbfe25a988e5542188e0c7d4e",
+      "size": 594
+     }
+    ]
+   },
+   "region": "seychelles",
+   "release": "data-2026-12-25-r51816073462",
+   "sequenceNumber": 125217,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-25T16:00:00Z"
+  }
+ ],
+ "day": "20261225",
+ "epoch": "58aae2181a1d9ee0",
+ "region": "seychelles",
+ "schema": 1
+}
