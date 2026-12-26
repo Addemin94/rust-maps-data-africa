@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261226T1500Z",
+   "built": "2026-12-26T15:37:47Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "benin.1m.hxb",
+      "sha256": "6b3ca23a61c0d00211fa21655ac6984836bb9f56e727bad8133216cf35c975f2",
+      "size": 12263201
+     },
+     {
+      "name": "benin.route",
+      "sha256": "76afd10589a30603d9eedee8fc0e0e1b4fdd2d9b1f64ec65c4a0b15862a1e855",
+      "size": 4082248
+     },
+     {
+      "name": "benin.areas",
+      "sha256": "7a04ffce75c992023d0863c7d8695719ff78cfe35e8e044b8e47118923ea31e1",
+      "size": 9607
+     },
+     {
+      "name": "benin.search",
+      "sha256": "9d74dc7371304e9cea4e88f2c9482dab424d9e686f93bf1902b195187ef643f6",
+      "size": 1996223
+     },
+     {
+      "name": "benin.coverage.geojson",
+      "sha256": "b1bca9ee9c222a985f3ff5b68ce0028fbfd9a096e63b1290042359c67d1970d6",
+      "size": 8008
+     }
+    ],
+    "name": "benin.tar.zst",
+    "sha256": "c40f73520dfb478b1b701efd35076f324ae59c2e04e9a8e8fa7f1210f5d38d91",
+    "size": 16120061
+   },
+   "epoch": "9c3d22be917409f4",
+   "epoch_started": "2026-12-21T08:34:50Z",
+   "files": {
+    "areas": {
+     "name": "benin.areas",
+     "sha256": "7a04ffce75c992023d0863c7d8695719ff78cfe35e8e044b8e47118923ea31e1",
+     "size": 9607
+    },
+    "hxb": {
+     "logical_sha256": "6d911dc396faed2fb881367ae919431af5439d8f3e4193ca4aa96d6443cee9c3",
+     "name": "benin.1m.hxb",
+     "sha256": "6b3ca23a61c0d00211fa21655ac6984836bb9f56e727bad8133216cf35c975f2",
+     "size": 12263201
+    },
+    "route": {
+     "name": "benin.route",
+     "sha256": "76afd10589a30603d9eedee8fc0e0e1b4fdd2d9b1f64ec65c4a0b15862a1e855",
+     "size": 4082248
+    },
+    "search": {
+     "name": "benin.search",
+     "sha256": "9d74dc7371304e9cea4e88f2c9482dab424d9e686f93bf1902b195187ef643f6",
+     "size": 1996223
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "59b64674073ff533083f4e8ddaaf220bcfecf60c08def3ff151dcf8b89f63770",
+      "from": "20261225T1600Z",
+      "name": "benin.areas.from-59b64674073f.patch",
+      "sha256": "0d7225878d8199a9a0148179c9378d5854fc5e52c50829e0b2da237451147fd0",
+      "size": 125
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "f3b771d51098015641a231ad8ba9ebc1e3ff01e84d91d982649a15d72176ddc3",
+      "from": "20261225T1600Z",
+      "name": "benin.1m.from-f3b771d51098.patch",
+      "sha256": "765cebc7927734fb5901748376a66b51aafd97f1deeb11f29bb2ccd5c2117b7c",
+      "size": 82290
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "9d8039a282a92db58387cdc9e04bf9c5b7e757996fc47e48f9e1463d994d1221",
+      "from": "20261225T1600Z",
+      "name": "benin.route.from-9d8039a282a9.patch",
+      "sha256": "d38303242aa20d7a0fc7ec68d27c4f8b98c7e5b7dc29e764dcd52e36903091f8",
+      "size": 2881
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "8b77dd8625701028fd820e5b5e36f5ae22b990504350e1fecf857d5446499c28",
+      "from": "20261225T1600Z",
+      "name": "benin.search.from-8b77dd862570.patch",
+      "sha256": "058bff51c0ee0f5c1531839c695f0558e3eec028536518d587e5994c98109a7d",
+      "size": 689
+     }
+    ]
+   },
+   "region": "benin",
+   "release": "data-2026-12-26-r51967578670",
+   "sequenceNumber": 125240,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-26T15:00:00Z"
+  }
+ ],
+ "day": "20261226",
+ "epoch": "9c3d22be917409f4",
+ "region": "benin",
+ "schema": 1
+}
