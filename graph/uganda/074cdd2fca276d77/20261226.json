@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261226T1500Z",
+   "built": "2026-12-26T15:26:10Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "uganda.1m.hxb",
+      "sha256": "238b83f22fa4be3dbd1f16071f316c2c54744c7d5bebc2a172fa3e464a4b447b",
+      "size": 86203062
+     },
+     {
+      "name": "uganda.route",
+      "sha256": "e35632b1268520551273e3216b62ef44f754a4a2233e6091c8a0caed6015095b",
+      "size": 20551616
+     },
+     {
+      "name": "uganda.areas",
+      "sha256": "a5296fae67643146fbdcb399494b7b157445755d9968c73ad200416459b0779a",
+      "size": 45143
+     },
+     {
+      "name": "uganda.search",
+      "sha256": "ee123e5d1c034182b3daa8c52123a0ae5d1f1b7c7eef8dcc96b07a3fe56aacba",
+      "size": 9474055
+     },
+     {
+      "name": "uganda.coverage.geojson",
+      "sha256": "71a84b57b92129861c4933b0c69b84fd9a811e92f367080dea017c09080b66b3",
+      "size": 8547
+     }
+    ],
+    "name": "uganda.tar.zst",
+    "sha256": "76eddb72486d1234aa99210496d48705400e00967ed3533f004a521ba453d7bc",
+    "size": 104249901
+   },
+   "epoch": "074cdd2fca276d77",
+   "epoch_started": "2026-12-21T08:15:15Z",
+   "files": {
+    "areas": {
+     "name": "uganda.areas",
+     "sha256": "a5296fae67643146fbdcb399494b7b157445755d9968c73ad200416459b0779a",
+     "size": 45143
+    },
+    "hxb": {
+     "logical_sha256": "5c722f473d737b6ee1ad9ad0bd18561474ccd3c8a7b84cd2e62a625107352289",
+     "name": "uganda.1m.hxb",
+     "sha256": "238b83f22fa4be3dbd1f16071f316c2c54744c7d5bebc2a172fa3e464a4b447b",
+     "size": 86203062
+    },
+    "route": {
+     "name": "uganda.route",
+     "sha256": "e35632b1268520551273e3216b62ef44f754a4a2233e6091c8a0caed6015095b",
+     "size": 20551616
+    },
+    "search": {
+     "name": "uganda.search",
+     "sha256": "ee123e5d1c034182b3daa8c52123a0ae5d1f1b7c7eef8dcc96b07a3fe56aacba",
+     "size": 9474055
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "947bfe20bdaa4af5e9d6c2c10267cc6ce024fd7ccbe3d3938c664fdcfaaf808d",
+      "from": "20261225T1600Z",
+      "name": "uganda.areas.from-947bfe20bdaa.patch",
+      "sha256": "92bb62b1ea6d3f283e50d8445f378bee0ccdff2206eeed3efb930f78701660f0",
+      "size": 365
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "72c23c7b6dfd12723a66f457b026794d47a107b07d405a84526c36319d709eba",
+      "from": "20261225T1600Z",
+      "name": "uganda.1m.from-72c23c7b6dfd.patch",
+      "sha256": "338b5dfcf6ed831db12dcc4235e5e48491db347fc6ebc6c316b4f0518f7dc8cf",
+      "size": 777524
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "6105466eb12ca690c011e645f5b3009a57788306c747c5a7fe8029e840c80484",
+      "from": "20261225T1600Z",
+      "name": "uganda.route.from-6105466eb12c.patch",
+      "sha256": "dbc6ec8c4b064b6909500d35c7561fc333c6c38da450c0551736a1879ea471ff",
+      "size": 23642
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "0032a2e3e57571302d85ecca6987cc7e5bb47aa0cc6a63c3531c995444064113",
+      "from": "20261225T1600Z",
+      "name": "uganda.search.from-0032a2e3e575.patch",
+      "sha256": "0dcd90931dbed7d63093addf2195700f6541d0748791d463a5045d7166922679",
+      "size": 642
+     }
+    ]
+   },
+   "region": "uganda",
+   "release": "data-2026-12-26-r51967578670",
+   "sequenceNumber": 125240,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-26T15:00:00Z"
+  }
+ ],
+ "day": "20261226",
+ "epoch": "074cdd2fca276d77",
+ "region": "uganda",
+ "schema": 1
+}
