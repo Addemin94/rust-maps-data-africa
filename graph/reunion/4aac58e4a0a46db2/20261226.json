@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261226T1500Z",
+   "built": "2026-12-26T15:38:55Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "reunion.1m.hxb",
+      "sha256": "5018d1d4aee1e113a657f523982e1595055b800eaee2c5c92d3de7770f516094",
+      "size": 7150463
+     },
+     {
+      "name": "reunion.route",
+      "sha256": "311a9655751957eb20e85d0cb87ada7d2c6d74034cdc21a8c94b728b7fe82433",
+      "size": 1682336
+     },
+     {
+      "name": "reunion.areas",
+      "sha256": "e66127837a62f11143be66e5127faa00af0d673b5aced1c80817f882d4a9cb52",
+      "size": 9861
+     },
+     {
+      "name": "reunion.search",
+      "sha256": "41ff01b2d8b3d9a164cc90c2778f3d2a180c233ef43d9fa23e4c72a5b416ee9f",
+      "size": 2228012
+     },
+     {
+      "name": "reunion.coverage.geojson",
+      "sha256": "8c25e1c2ccae8ac50f5568eefdf2542768671ea5ce948d0913daac252040df7c",
+      "size": 1092
+     }
+    ],
+    "name": "reunion.tar.zst",
+    "sha256": "e4c1de52d1cda28c71308d66ce2c26a55bf310cfd156ec411991bb2d0a5d4b68",
+    "size": 9395693
+   },
+   "epoch": "4aac58e4a0a46db2",
+   "epoch_started": "2026-12-21T08:37:12Z",
+   "files": {
+    "areas": {
+     "name": "reunion.areas",
+     "sha256": "e66127837a62f11143be66e5127faa00af0d673b5aced1c80817f882d4a9cb52",
+     "size": 9861
+    },
+    "hxb": {
+     "logical_sha256": "280e07516350602c4d136f0326e6454576c21bd0f9000dfc8b79ccb1e96a8233",
+     "name": "reunion.1m.hxb",
+     "sha256": "5018d1d4aee1e113a657f523982e1595055b800eaee2c5c92d3de7770f516094",
+     "size": 7150463
+    },
+    "route": {
+     "name": "reunion.route",
+     "sha256": "311a9655751957eb20e85d0cb87ada7d2c6d74034cdc21a8c94b728b7fe82433",
+     "size": 1682336
+    },
+    "search": {
+     "name": "reunion.search",
+     "sha256": "41ff01b2d8b3d9a164cc90c2778f3d2a180c233ef43d9fa23e4c72a5b416ee9f",
+     "size": 2228012
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "924d29da91845b5c5a4e6991757d6309caee4c86cc9fc87dd7bec0ffe5e045ea",
+      "from": "20261225T1600Z",
+      "name": "reunion.areas.from-924d29da9184.patch",
+      "sha256": "55fa040fec3603afe624507f3997b6a973a68b12fdbc25cae526400a6ae21586",
+      "size": 125
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "655233aba12ebdeb48450d4d416cecaf94b98bf807cdb6405ec87f874c9f7fd1",
+      "from": "20261225T1600Z",
+      "name": "reunion.1m.from-655233aba12e.patch",
+      "sha256": "8941f47473123057ee560c51f8a4bb98149ca37a72f9c4f397794dd6bc2f9c9c",
+      "size": 214305
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "d1707dd4e3835590145fc766a810ce592a88b8be8fd37521f09ca5b18a13a773",
+      "from": "20261225T1600Z",
+      "name": "reunion.route.from-d1707dd4e383.patch",
+      "sha256": "0e1c3b5cefc72898130881a22ff5a0f1cf8abd0a27163e4ea85d07c890624c20",
+      "size": 2026
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "6b8cb9c68b31a1d7d92209ae3af105fb146af1b16220471704f76b06758cf1e4",
+      "from": "20261225T1600Z",
+      "name": "reunion.search.from-6b8cb9c68b31.patch",
+      "sha256": "0b2c8febd13d99b17382cf176ef70ad8fc5e15997e4ffd316b85307e8987958b",
+      "size": 713
+     }
+    ]
+   },
+   "region": "reunion",
+   "release": "data-2026-12-26-r51967578670",
+   "sequenceNumber": 125240,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-26T15:00:00Z"
+  }
+ ],
+ "day": "20261226",
+ "epoch": "4aac58e4a0a46db2",
+ "region": "reunion",
+ "schema": 1
+}
