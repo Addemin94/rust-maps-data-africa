@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261227T1600Z",
+   "built": "2026-12-27T16:46:11Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "mozambique.1m.hxb",
+      "sha256": "43e616b2f01bdca67dda68dcdcf989bfc1624b24dc95446017921107a33651c2",
+      "size": 61588411
+     },
+     {
+      "name": "mozambique.route",
+      "sha256": "6d588f6254958022b9f8875fc5688c7e495f7295e745fec419e7abb0099eb3e8",
+      "size": 20189272
+     },
+     {
+      "name": "mozambique.areas",
+      "sha256": "987dd28cf64f13be2cc75397649acc092979be889645e7f70a021133a68fec19",
+      "size": 37697
+     },
+     {
+      "name": "mozambique.search",
+      "sha256": "750d5071adda835329a49098be650f7eb1133119ec49602ed1c833ca6e8f9db0",
+      "size": 1281738
+     },
+     {
+      "name": "mozambique.coverage.geojson",
+      "sha256": "c0d75555105dd44a4e39300f9b82ff2f1017f96dea1bcd996d295ebeacf7b40d",
+      "size": 8101
+     }
+    ],
+    "name": "mozambique.tar.zst",
+    "sha256": "030d7fa1fca81aaebb378274851480f920d3051f07d570dbcf7dd134d90f1a82",
+    "size": 74297277
+   },
+   "epoch": "568894046cac326f",
+   "epoch_started": "2026-12-21T08:19:21Z",
+   "files": {
+    "areas": {
+     "name": "mozambique.areas",
+     "sha256": "987dd28cf64f13be2cc75397649acc092979be889645e7f70a021133a68fec19",
+     "size": 37697
+    },
+    "hxb": {
+     "logical_sha256": "6e8aa0eec3da754593d7f89a7cc0dbc3c411d51b176303f649db46e15b6f5b7f",
+     "name": "mozambique.1m.hxb",
+     "sha256": "43e616b2f01bdca67dda68dcdcf989bfc1624b24dc95446017921107a33651c2",
+     "size": 61588411
+    },
+    "route": {
+     "name": "mozambique.route",
+     "sha256": "6d588f6254958022b9f8875fc5688c7e495f7295e745fec419e7abb0099eb3e8",
+     "size": 20189272
+    },
+    "search": {
+     "name": "mozambique.search",
+     "sha256": "750d5071adda835329a49098be650f7eb1133119ec49602ed1c833ca6e8f9db0",
+     "size": 1281738
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "84659de63daa2b779d9e9330dda2d972249b4c9ce0c993446a938979f1b7f8c4",
+      "from": "20261226T1500Z",
+      "name": "mozambique.areas.from-84659de63daa.patch",
+      "sha256": "dd0bc34efbb4f851bcfbeb1aa5bc26e85b0904c3cf8eed2fe26978191f70ee5b",
+      "size": 166
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "eaa1a5ea8307cb75aa768420a24def79953007cf5e626dcc4f3f682ff7eef8ab",
+      "from": "20261226T1500Z",
+      "name": "mozambique.1m.from-eaa1a5ea8307.patch",
+      "sha256": "403b38770d663fc55d004ae338b255a541b2e80a89f239756830675b72dd79e1",
+      "size": 360157
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "cdc8767668aa2dcf8cf6cb11cae8d6a2bc516cc151c631f6ff148de47b8c4518",
+      "from": "20261226T1500Z",
+      "name": "mozambique.route.from-cdc8767668aa.patch",
+      "sha256": "002fd9dd5170d35b7c1796d9d70b262846ad94049e6b35f5aa99cde2633eba70",
+      "size": 8636
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "4ce9759a15cab4800c9486bba8aac8e8180822680f1a0b74d4d3db190c4f2b40",
+      "from": "20261226T1500Z",
+      "name": "mozambique.search.from-4ce9759a15ca.patch",
+      "sha256": "d7a3c37c90ec94bc19a1d469200a384fba075e12e0411c4f3f845869fda6c494",
+      "size": 684
+     }
+    ]
+   },
+   "region": "mozambique",
+   "release": "data-2026-12-27-r52139218408",
+   "sequenceNumber": 125265,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-27T16:00:00Z"
+  }
+ ],
+ "day": "20261227",
+ "epoch": "568894046cac326f",
+ "region": "mozambique",
+ "schema": 1
+}
