@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261227T1600Z",
+   "built": "2026-12-27T16:52:14Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "guinea.1m.hxb",
+      "sha256": "f5a90517c918ae103a4ec16e2fd8314852d843486c15ae6babdb25726b6540d1",
+      "size": 28025953
+     },
+     {
+      "name": "guinea.route",
+      "sha256": "d037d986448809c6d4977acb35df6d3cf62bd04db369bba3ceb2492397f5fd30",
+      "size": 8017408
+     },
+     {
+      "name": "guinea.areas",
+      "sha256": "24721ac3da16590a73b896122a3a6554a1d949ef68de88500a3c5ea43f983b5e",
+      "size": 31695
+     },
+     {
+      "name": "guinea.search",
+      "sha256": "5dfb888b2e39af3d2b63cc69bbb65a272a667d9828f60297906696390864e51c",
+      "size": 1641204
+     },
+     {
+      "name": "guinea.coverage.geojson",
+      "sha256": "cf9a8395f6f199ab884dcd0bcf4315233937bb3d7514a69d9eb2d6dc30966f54",
+      "size": 17718
+     }
+    ],
+    "name": "guinea.tar.zst",
+    "sha256": "7c46785f0eeb8083e81ae0f443c0d6023bfa6be522dc40fb451938fd61784166",
+    "size": 34122813
+   },
+   "epoch": "6f3db950e0d4e660",
+   "epoch_started": "2026-12-21T08:27:57Z",
+   "files": {
+    "areas": {
+     "name": "guinea.areas",
+     "sha256": "24721ac3da16590a73b896122a3a6554a1d949ef68de88500a3c5ea43f983b5e",
+     "size": 31695
+    },
+    "hxb": {
+     "logical_sha256": "77af8fb7990e7076f4c1c22088ae6a0d63f1e325871aaee5ce15757f101602a1",
+     "name": "guinea.1m.hxb",
+     "sha256": "f5a90517c918ae103a4ec16e2fd8314852d843486c15ae6babdb25726b6540d1",
+     "size": 28025953
+    },
+    "route": {
+     "name": "guinea.route",
+     "sha256": "d037d986448809c6d4977acb35df6d3cf62bd04db369bba3ceb2492397f5fd30",
+     "size": 8017408
+    },
+    "search": {
+     "name": "guinea.search",
+     "sha256": "5dfb888b2e39af3d2b63cc69bbb65a272a667d9828f60297906696390864e51c",
+     "size": 1641204
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "ecc6bfd03c6a380116f5d93801303a8f81602760f3873b0aa8e4469520d29de1",
+      "from": "20261226T1500Z",
+      "name": "guinea.areas.from-ecc6bfd03c6a.patch",
+      "sha256": "6be52ff2aefa58593e7c084606baa40f092481afef69323b5d19f52e1aa936a2",
+      "size": 122
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "a8a9ca99aa0bffcee33f63d2f748bdfc2aece73f8cbe73376cce887c5c36ccde",
+      "from": "20261226T1500Z",
+      "name": "guinea.1m.from-a8a9ca99aa0b.patch",
+      "sha256": "520c707f197b4edbbe0d2b15a9765ab8c7d105f2d252f3a7e49ed97ee593a6e7",
+      "size": 57851
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "0db65b46d8bec29cfd84530dc5c06d37fea71c008509b0cad9aff8c4c4b6c795",
+      "from": "20261226T1500Z",
+      "name": "guinea.route.from-0db65b46d8be.patch",
+      "sha256": "3a72783e27977da8adaafc8555b63bcf7b849807e0f10998827bb121b26e25b7",
+      "size": 2551
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "328d1c72e1d2fcb4437874c26644a414d15617dbc040813563f7ff40643851c7",
+      "from": "20261226T1500Z",
+      "name": "guinea.search.from-328d1c72e1d2.patch",
+      "sha256": "5b225f93e485d198d3c551b06967ad9a3fbad5c19b399a8550617108f8f654b2",
+      "size": 601
+     }
+    ]
+   },
+   "region": "guinea",
+   "release": "data-2026-12-27-r52139218408",
+   "sequenceNumber": 125265,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-27T16:00:00Z"
+  }
+ ],
+ "day": "20261227",
+ "epoch": "6f3db950e0d4e660",
+ "region": "guinea",
+ "schema": 1
+}
