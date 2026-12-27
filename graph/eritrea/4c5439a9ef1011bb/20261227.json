@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261227T1600Z",
+   "built": "2026-12-27T16:56:33Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "eritrea.1m.hxb",
+      "sha256": "84a9d2a73375527c30eea5cf723105d48b60dc1e8418540ca26c5de313281758",
+      "size": 6785195
+     },
+     {
+      "name": "eritrea.route",
+      "sha256": "804277fe9e3f98e5d62372dc2744e24d545c28678c8715f89a558f00de594de3",
+      "size": 1256632
+     },
+     {
+      "name": "eritrea.areas",
+      "sha256": "371af479947aa1bba87e308e659af41c26daa3dd06f12f3c49858307abbe8dc8",
+      "size": 1157
+     },
+     {
+      "name": "eritrea.search",
+      "sha256": "09c27cf17bd4424270b78c8f555bc6e07c137048630639c1cb49607dfac52acd",
+      "size": 326065
+     },
+     {
+      "name": "eritrea.coverage.geojson",
+      "sha256": "c578e3d2dd0477ae995e7e4bbad1de009823ba804c1d0ff32c1b8d6e01c995b0",
+      "size": 7217
+     }
+    ],
+    "name": "eritrea.tar.zst",
+    "sha256": "0f8fc7a690c1d4f203b35b4ff446c393fa3e53c22ec2a4c0d4e0715f88715628",
+    "size": 7821527
+   },
+   "epoch": "4c5439a9ef1011bb",
+   "epoch_started": "2026-12-21T08:37:18Z",
+   "files": {
+    "areas": {
+     "name": "eritrea.areas",
+     "sha256": "371af479947aa1bba87e308e659af41c26daa3dd06f12f3c49858307abbe8dc8",
+     "size": 1157
+    },
+    "hxb": {
+     "logical_sha256": "f374e3842c297fd45137add5607e2ccefa2f4a71e17c852b31a84d83b7be0c4c",
+     "name": "eritrea.1m.hxb",
+     "sha256": "84a9d2a73375527c30eea5cf723105d48b60dc1e8418540ca26c5de313281758",
+     "size": 6785195
+    },
+    "route": {
+     "name": "eritrea.route",
+     "sha256": "804277fe9e3f98e5d62372dc2744e24d545c28678c8715f89a558f00de594de3",
+     "size": 1256632
+    },
+    "search": {
+     "name": "eritrea.search",
+     "sha256": "09c27cf17bd4424270b78c8f555bc6e07c137048630639c1cb49607dfac52acd",
+     "size": 326065
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "fc2a9362e1cae0cc12708700dc3c8c011df23dacd487659b0334568787232726",
+      "from": "20261226T1500Z",
+      "name": "eritrea.areas.from-fc2a9362e1ca.patch",
+      "sha256": "a7c6da60eeb3d1fcdecd95a81886792dacfdaa62bfedd6329610fb650725d5fe",
+      "size": 125
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "5ca4e0f71df57162b7689daa3176b812db4657d59625f995c1c5543befa4f1e3",
+      "from": "20261226T1500Z",
+      "name": "eritrea.1m.from-5ca4e0f71df5.patch",
+      "sha256": "b50ec762c35d9a20a94e37d46f306f72361d1ceab45b6ae398bc7933ee775f1a",
+      "size": 128484
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "09fe1d4f53d641c37ce907b042be58cf2d30e65aecc86c45b74dae6ab4168d87",
+      "from": "20261226T1500Z",
+      "name": "eritrea.route.from-09fe1d4f53d6.patch",
+      "sha256": "d822ec3bb136811717c2a558593fbfab88d2fbca38147e9ec713eb044b26d468",
+      "size": 2463
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "21c1ab653f07fee70d45e21a3e2e36d57bd5c1bed6995920b4e87c4051e84162",
+      "from": "20261226T1500Z",
+      "name": "eritrea.search.from-21c1ab653f07.patch",
+      "sha256": "5c7f48faec7d40a14d69b358b2e2d435ed87bd87604f2baa72bb7d29f6d59084",
+      "size": 590
+     }
+    ]
+   },
+   "region": "eritrea",
+   "release": "data-2026-12-27-r52139218408",
+   "sequenceNumber": 125265,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-27T16:00:00Z"
+  }
+ ],
+ "day": "20261227",
+ "epoch": "4c5439a9ef1011bb",
+ "region": "eritrea",
+ "schema": 1
+}
