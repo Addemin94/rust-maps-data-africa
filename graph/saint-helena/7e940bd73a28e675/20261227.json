@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261227T1600Z",
+   "built": "2026-12-27T16:58:59Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "saint-helena.1m.hxb",
+      "sha256": "23e394b6dcd995db9ce855d518e4d37cf4e1e412dc0490e9ff376e71617c7fd4",
+      "size": 294095
+     },
+     {
+      "name": "saint-helena.route",
+      "sha256": "4024fe97f777b852d1e608c8019de8e9f13f12f81a33e8a9d06e4726d29326e0",
+      "size": 31368
+     },
+     {
+      "name": "saint-helena.areas",
+      "sha256": "5dc511c74d8f7f62088975df211bce126e22118bf94e474c844e9adc622f04b1",
+      "size": 700
+     },
+     {
+      "name": "saint-helena.search",
+      "sha256": "c23f7c685af02092d8c0fa49cfa1825af7c8691e06a7f10f314ce609081fa381",
+      "size": 57000
+     },
+     {
+      "name": "saint-helena.coverage.geojson",
+      "sha256": "8dc102abded8f23c20ab152a5fb54ba9b53bc69ec005c575b13d6c1b59cf6a02",
+      "size": 31850
+     }
+    ],
+    "name": "saint-helena.tar.zst",
+    "sha256": "344bebecf449fc698402e628c1c589148f2baf0bb15a006e72c46f189e3860d4",
+    "size": 353913
+   },
+   "epoch": "7e940bd73a28e675",
+   "epoch_started": "2026-12-21T08:44:02Z",
+   "files": {
+    "areas": {
+     "name": "saint-helena.areas",
+     "sha256": "5dc511c74d8f7f62088975df211bce126e22118bf94e474c844e9adc622f04b1",
+     "size": 700
+    },
+    "hxb": {
+     "logical_sha256": "0f06ba471f56a5e4035923869a962b8d9b4de83badfff68e372397be71011698",
+     "name": "saint-helena.1m.hxb",
+     "sha256": "23e394b6dcd995db9ce855d518e4d37cf4e1e412dc0490e9ff376e71617c7fd4",
+     "size": 294095
+    },
+    "route": {
+     "name": "saint-helena.route",
+     "sha256": "4024fe97f777b852d1e608c8019de8e9f13f12f81a33e8a9d06e4726d29326e0",
+     "size": 31368
+    },
+    "search": {
+     "name": "saint-helena.search",
+     "sha256": "c23f7c685af02092d8c0fa49cfa1825af7c8691e06a7f10f314ce609081fa381",
+     "size": 57000
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "5500bacdc5b20973020558a0c632b533c3adbffa4280cbc09af26d3d7fb4e83b",
+      "from": "20261226T1500Z",
+      "name": "saint-helena.areas.from-5500bacdc5b2.patch",
+      "sha256": "e2d5ef4d8b61caec84508d010f3c3790173aef2038f776c755a2ab2ab3c05c21",
+      "size": 120
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "a26120c51d981aec92b6839dc7fab80056ec1244b83375f008c62e0c5b983e95",
+      "from": "20261226T1500Z",
+      "name": "saint-helena.1m.from-a26120c51d98.patch",
+      "sha256": "814cd4ad62c4a36c67196342e7a3bec4a810089f68dae192e55debb4ecd9e23a",
+      "size": 18519
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "9f8decd47cebba937e853e1bd8294597215bb5c294ed30af565cfe6de21bed4b",
+      "from": "20261226T1500Z",
+      "name": "saint-helena.route.from-9f8decd47ceb.patch",
+      "sha256": "b27555306f882b29d971187695426c40522daf69550d03c095079b4633516535",
+      "size": 1465
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "aa107cde9b39efe20960f05df4601c22247a9d6c76be2694fc2ed57687987cc2",
+      "from": "20261226T1500Z",
+      "name": "saint-helena.search.from-aa107cde9b39.patch",
+      "sha256": "d5a79ebac5bc46a67c61501eb9e6b97f12c2c6c9baae998f40f0108629eb79ef",
+      "size": 606
+     }
+    ]
+   },
+   "region": "saint-helena",
+   "release": "data-2026-12-27-r52139218408",
+   "sequenceNumber": 125265,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-27T16:00:00Z"
+  }
+ ],
+ "day": "20261227",
+ "epoch": "7e940bd73a28e675",
+ "region": "saint-helena",
+ "schema": 1
+}
