@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261227T1600Z",
+   "built": "2026-12-27T16:49:03Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "egypt.1m.hxb",
+      "sha256": "6f84715bf2303f60a9184469d88ced251e9dc69329428794810b1fc909fd7d0d",
+      "size": 47078108
+     },
+     {
+      "name": "egypt.route",
+      "sha256": "43d02092c3ee06085bee0696df1081a61369da40aac27f79358a8190ab795029",
+      "size": 58785176
+     },
+     {
+      "name": "egypt.areas",
+      "sha256": "1f71ad3b0944060af09984d8b0e4008dc2bf576e94f0ca7ad1d94badd7297fdb",
+      "size": 4134
+     },
+     {
+      "name": "egypt.search",
+      "sha256": "6ca3e92f77eb1d8db78d05a570e236dd34c32b6188037bcef6095123c8116a86",
+      "size": 47542724
+     },
+     {
+      "name": "egypt.coverage.geojson",
+      "sha256": "5e5e185835f0974903b4e24ef68c04b0c93182c34b68dc2888d9ca0c088c7f5f",
+      "size": 1066
+     }
+    ],
+    "name": "egypt.tar.zst",
+    "sha256": "d8d0194d240075fa19055527614ddc11b68b310b50cac59bdc31d169056eb8ab",
+    "size": 105956865
+   },
+   "epoch": "33be4f06ee1fbd12",
+   "epoch_started": "2026-12-21T08:23:07Z",
+   "files": {
+    "areas": {
+     "name": "egypt.areas",
+     "sha256": "1f71ad3b0944060af09984d8b0e4008dc2bf576e94f0ca7ad1d94badd7297fdb",
+     "size": 4134
+    },
+    "hxb": {
+     "logical_sha256": "229066482a7993fab2396b01b18ac264b741649fb6443b11413b0abbd13fb694",
+     "name": "egypt.1m.hxb",
+     "sha256": "6f84715bf2303f60a9184469d88ced251e9dc69329428794810b1fc909fd7d0d",
+     "size": 47078108
+    },
+    "route": {
+     "name": "egypt.route",
+     "sha256": "43d02092c3ee06085bee0696df1081a61369da40aac27f79358a8190ab795029",
+     "size": 58785176
+    },
+    "search": {
+     "name": "egypt.search",
+     "sha256": "6ca3e92f77eb1d8db78d05a570e236dd34c32b6188037bcef6095123c8116a86",
+     "size": 47542724
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "3552f6426894602126deabe8eda92d8534e84fabeebe2baabccaa129ce301347",
+      "from": "20261226T1500Z",
+      "name": "egypt.areas.from-3552f6426894.patch",
+      "sha256": "54e6834c9794e2b8e53d423ae92eb85e8f83a5cce34e2bd38810e4d5a806d456",
+      "size": 129
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "501b2364be112b6d70d96346a3f1b73364b6c4139bda2cbd4edc986df799c54c",
+      "from": "20261226T1500Z",
+      "name": "egypt.1m.from-501b2364be11.patch",
+      "sha256": "690c471282ba36cedd1a3ae85b2a7d991f99cd99809668e671dd98abd8d143ca",
+      "size": 2967795
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "9fb04c92d5731a39b268c419ae69ce7d778d9ca9b9fb79b3890529fe89c0622d",
+      "from": "20261226T1500Z",
+      "name": "egypt.route.from-9fb04c92d573.patch",
+      "sha256": "40897b399f74b9c71c0d27c5da0405ddcab825670eff41bd9dc611b7cc1baae9",
+      "size": 45990
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "3ec5747b6f06d1830192c58b3c5d13f8e90940a0d4057cae8e36a667ff3a4485",
+      "from": "20261226T1500Z",
+      "name": "egypt.search.from-3ec5747b6f06.patch",
+      "sha256": "9c825f82f5b9faa48ce7494ef5743de0e16b18cd8b0ef13015ec23fd77b364d8",
+      "size": 13085
+     }
+    ]
+   },
+   "region": "egypt",
+   "release": "data-2026-12-27-r52139218408",
+   "sequenceNumber": 125265,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-27T16:00:00Z"
+  }
+ ],
+ "day": "20261227",
+ "epoch": "33be4f06ee1fbd12",
+ "region": "egypt",
+ "schema": 1
+}
