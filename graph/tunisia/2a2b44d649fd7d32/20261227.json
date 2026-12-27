@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261227T1600Z",
+   "built": "2026-12-27T16:52:58Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "tunisia.1m.hxb",
+      "sha256": "347986f8e0fa569253754785edd223a1faaf2bd44f810a8ee5678de8247ec3db",
+      "size": 17780558
+     },
+     {
+      "name": "tunisia.route",
+      "sha256": "207675073837daf02fc4ac7257ab4143a6db8330713377fbf2cab79f82cda704",
+      "size": 13245928
+     },
+     {
+      "name": "tunisia.areas",
+      "sha256": "5397ae341774fd8b96cc0b90c358c8ca95c80fb2b32b71bab3fc6895054df344",
+      "size": 140299
+     },
+     {
+      "name": "tunisia.search",
+      "sha256": "27d5fc92792c20e1aabf6ea7d3425633ff671198a05d87822ec27401da9b3a2e",
+      "size": 4258389
+     },
+     {
+      "name": "tunisia.coverage.geojson",
+      "sha256": "19bd3c5a22a9c5a4d1bb8b0835198fc0c5cc88efbb19ea515206e7cf4f732d2b",
+      "size": 6376
+     }
+    ],
+    "name": "tunisia.tar.zst",
+    "sha256": "cf9d3012d719124a4e43c7dbf8c85287dffd75a5f94a21c840fd2342521c00f2",
+    "size": 27570301
+   },
+   "epoch": "2a2b44d649fd7d32",
+   "epoch_started": "2026-12-21T08:30:28Z",
+   "files": {
+    "areas": {
+     "name": "tunisia.areas",
+     "sha256": "5397ae341774fd8b96cc0b90c358c8ca95c80fb2b32b71bab3fc6895054df344",
+     "size": 140299
+    },
+    "hxb": {
+     "logical_sha256": "c9d05cb95fb31d4974a54aa3dc226291acd69e282e0d7d509dac5a3bde44d8a6",
+     "name": "tunisia.1m.hxb",
+     "sha256": "347986f8e0fa569253754785edd223a1faaf2bd44f810a8ee5678de8247ec3db",
+     "size": 17780558
+    },
+    "route": {
+     "name": "tunisia.route",
+     "sha256": "207675073837daf02fc4ac7257ab4143a6db8330713377fbf2cab79f82cda704",
+     "size": 13245928
+    },
+    "search": {
+     "name": "tunisia.search",
+     "sha256": "27d5fc92792c20e1aabf6ea7d3425633ff671198a05d87822ec27401da9b3a2e",
+     "size": 4258389
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "ffb480f22aa9bc8826bf83f55e2861878f6da09bd5f4679b043ad2678f96017f",
+      "from": "20261226T1500Z",
+      "name": "tunisia.areas.from-ffb480f22aa9.patch",
+      "sha256": "7f4ee16ee1988d3b6f45168e690298b661ad8c1e1da740721cd7c6c2e90d4f9b",
+      "size": 163
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "466be11ee67c8567eab598da69b002eb3b796438589801192ec8a7a7be4987ff",
+      "from": "20261226T1500Z",
+      "name": "tunisia.1m.from-466be11ee67c.patch",
+      "sha256": "9b71a3158616f77cc842f491bd0e7f8ed3852df0065031071283441c057b950a",
+      "size": 206930
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "81365b6523604dd119a689b38a7c7c90fc234ae2147d61358e2cdb050fd3a28d",
+      "from": "20261226T1500Z",
+      "name": "tunisia.route.from-81365b652360.patch",
+      "sha256": "b4b1b5c306e115afd5c2f729d33e53b1143b373e9d1d5eb77a358f25622ab5f1",
+      "size": 3316
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "03a9bcd7d409adf414bdf5d908b1821cc572e6a124314a75568b35ba2e3043da",
+      "from": "20261226T1500Z",
+      "name": "tunisia.search.from-03a9bcd7d409.patch",
+      "sha256": "eea74e54330a4a0bc5584ab91b3978eac2422f5b262130e37eb17f0d0201da97",
+      "size": 966
+     }
+    ]
+   },
+   "region": "tunisia",
+   "release": "data-2026-12-27-r52139218408",
+   "sequenceNumber": 125265,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-27T16:00:00Z"
+  }
+ ],
+ "day": "20261227",
+ "epoch": "2a2b44d649fd7d32",
+ "region": "tunisia",
+ "schema": 1
+}
