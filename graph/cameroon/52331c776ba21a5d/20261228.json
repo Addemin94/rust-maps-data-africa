@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261228T2000Z",
+   "built": "2026-12-28T20:17:23Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "cameroon.1m.hxb",
+      "sha256": "895b68e676972211481862af2bc547c2e8fbdf3785e544d6df9f6056eadacfa3",
+      "size": 67284930
+     },
+     {
+      "name": "cameroon.route",
+      "sha256": "deaca5b28926baf34fb73324c08d284e3e706f5c7e0d286ba3cc7afcf33b8492",
+      "size": 8880984
+     },
+     {
+      "name": "cameroon.areas",
+      "sha256": "b0d32630dd279285919e034424d11711a71f2f9a45c004d817a3e787da836ddb",
+      "size": 47686
+     },
+     {
+      "name": "cameroon.search",
+      "sha256": "cd6593411daf38c20ec89700cad0f8f9308ea248f145412e916afa03406284d2",
+      "size": 3700902
+     },
+     {
+      "name": "cameroon.coverage.geojson",
+      "sha256": "f164d6aeef05cba98e7736e3d1a375714feada27bc26c075486cfbacae6f5bdf",
+      "size": 8439
+     }
+    ],
+    "name": "cameroon.tar.zst",
+    "sha256": "2d35af959160252c92871af1440ccc9147b20257e6de9742813080d64df6aa00",
+    "size": 74772394
+   },
+   "epoch": "52331c776ba21a5d",
+   "epoch_started": "2026-12-21T08:20:45Z",
+   "files": {
+    "areas": {
+     "name": "cameroon.areas",
+     "sha256": "b0d32630dd279285919e034424d11711a71f2f9a45c004d817a3e787da836ddb",
+     "size": 47686
+    },
+    "hxb": {
+     "logical_sha256": "dfe70fa97d4badaa26c44c8f0173f86ae504b329a88d3c53f26e39d061f72da1",
+     "name": "cameroon.1m.hxb",
+     "sha256": "895b68e676972211481862af2bc547c2e8fbdf3785e544d6df9f6056eadacfa3",
+     "size": 67284930
+    },
+    "route": {
+     "name": "cameroon.route",
+     "sha256": "deaca5b28926baf34fb73324c08d284e3e706f5c7e0d286ba3cc7afcf33b8492",
+     "size": 8880984
+    },
+    "search": {
+     "name": "cameroon.search",
+     "sha256": "cd6593411daf38c20ec89700cad0f8f9308ea248f145412e916afa03406284d2",
+     "size": 3700902
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "8ee530f01950a80e2d4e6ff33334fd771ab2fb075e54a4e541b94247c97b7137",
+      "from": "20261227T1600Z",
+      "name": "cameroon.areas.from-8ee530f01950.patch",
+      "sha256": "eda0be69a871a3d8b9c9611fe7b9d8d0807c1c887b77d3b9bb0b1ec17ba9858e",
+      "size": 195
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "b41ebe5dcceec35d4d14098dfcfc4560bd54c955ca31f254b609feaf0e9ecff7",
+      "from": "20261227T1600Z",
+      "name": "cameroon.1m.from-b41ebe5dccee.patch",
+      "sha256": "ada85f1bbc9f6419c628897c12c9a95ee358af619db9498798a4c78d5eaecb70",
+      "size": 265646
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "2283f09f0db95dcf1de1e63b726d3ac8e21e659160c438662ab940fd5ad697a1",
+      "from": "20261227T1600Z",
+      "name": "cameroon.route.from-2283f09f0db9.patch",
+      "sha256": "68a47184f128ab65e6edb8c6d1fb24d063b2f03d7e671a2fb2d2df608a9786b9",
+      "size": 13100
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "a61c37783974750dc6bd1bfb91fd8778e67b52a8d0d4c91b97e0645a9893a1e5",
+      "from": "20261227T1600Z",
+      "name": "cameroon.search.from-a61c37783974.patch",
+      "sha256": "9094f15db0b4d6955ff1ecd49e9e60634cfbb9c9e8b0ec158324e220aa75d901",
+      "size": 742
+     }
+    ]
+   },
+   "region": "cameroon",
+   "release": "data-2026-12-28-r52375690774",
+   "sequenceNumber": 125293,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-28T20:00:00Z"
+  }
+ ],
+ "day": "20261228",
+ "epoch": "52331c776ba21a5d",
+ "region": "cameroon",
+ "schema": 1
+}
