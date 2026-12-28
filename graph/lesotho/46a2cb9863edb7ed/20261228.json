@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261228T2000Z",
+   "built": "2026-12-28T20:21:45Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "lesotho.1m.hxb",
+      "sha256": "8db67f596e7044f5c89e5292ab7260c2c359129b4f5f5cceadeaa62b136c0bcd",
+      "size": 28776922
+     },
+     {
+      "name": "lesotho.route",
+      "sha256": "01468b7955f973f3de8952f1678fb00e76f261df9af95a1f903e4b6f709dbda1",
+      "size": 3526872
+     },
+     {
+      "name": "lesotho.areas",
+      "sha256": "1c24c549227ae54ad10b2413fddd6c25bfeace0aef754582375426a3cf285625",
+      "size": 2505
+     },
+     {
+      "name": "lesotho.search",
+      "sha256": "a26ab61c6488626cfa785d05d78ecad0339acef47d347ea6686b9fd2862e6744",
+      "size": 941480
+     },
+     {
+      "name": "lesotho.coverage.geojson",
+      "sha256": "16dc210849ca6315881f7a6ed2ab9bf43f01c1a529791b4c4447ce2915bf36b3",
+      "size": 4552
+     }
+    ],
+    "name": "lesotho.tar.zst",
+    "sha256": "2d74e2c1bf409f18341a832605ef2aa312a1e711ac0ef42cf6796ac28b8bf026",
+    "size": 31658993
+   },
+   "epoch": "46a2cb9863edb7ed",
+   "epoch_started": "2026-12-21T08:28:18Z",
+   "files": {
+    "areas": {
+     "name": "lesotho.areas",
+     "sha256": "1c24c549227ae54ad10b2413fddd6c25bfeace0aef754582375426a3cf285625",
+     "size": 2505
+    },
+    "hxb": {
+     "logical_sha256": "2887f9011676e4d6d839ad79bd330de7b2a9b0cc0fbfb4b66c6199f9c6e9a327",
+     "name": "lesotho.1m.hxb",
+     "sha256": "8db67f596e7044f5c89e5292ab7260c2c359129b4f5f5cceadeaa62b136c0bcd",
+     "size": 28776922
+    },
+    "route": {
+     "name": "lesotho.route",
+     "sha256": "01468b7955f973f3de8952f1678fb00e76f261df9af95a1f903e4b6f709dbda1",
+     "size": 3526872
+    },
+    "search": {
+     "name": "lesotho.search",
+     "sha256": "a26ab61c6488626cfa785d05d78ecad0339acef47d347ea6686b9fd2862e6744",
+     "size": 941480
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "2f9a43066cd83dbe71315f4ed5003a83368fbb6266e17463e2a866a66533e6b7",
+      "from": "20261227T1600Z",
+      "name": "lesotho.areas.from-2f9a43066cd8.patch",
+      "sha256": "6534fefdc563fde144a0b56b9b09d08406d04089633de2c18d964036849c1fd1",
+      "size": 124
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "331c27dea4271516107d60cd36f64dd010d6abc383e54f96ff4af15a544f3898",
+      "from": "20261227T1600Z",
+      "name": "lesotho.1m.from-331c27dea427.patch",
+      "sha256": "859d3fb9c53a0371dbe7858a4a2cf97d8be0ae3bbed94ce5ffa6f7ec4c42b1d7",
+      "size": 801166
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "b14b0b6d3fde6408aa86251da9c79791114c9730590dc333ad1930eaa4b0644f",
+      "from": "20261227T1600Z",
+      "name": "lesotho.route.from-b14b0b6d3fde.patch",
+      "sha256": "be30ef07ac0cf6355a4bcb5a06b06b31c3a51ad64851812ed1afe2f319f3a01b",
+      "size": 13338
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "95177f30772f35a93428ea3c50845b5155af88ba989062111eaf97c6f2dbc997",
+      "from": "20261227T1600Z",
+      "name": "lesotho.search.from-95177f30772f.patch",
+      "sha256": "f9a905e64a4022a5a8dce830b6c573f73db4337eeb97dcccbdc486df04ef4f4b",
+      "size": 1403
+     }
+    ]
+   },
+   "region": "lesotho",
+   "release": "data-2026-12-28-r52375690774",
+   "sequenceNumber": 125293,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-28T20:00:00Z"
+  }
+ ],
+ "day": "20261228",
+ "epoch": "46a2cb9863edb7ed",
+ "region": "lesotho",
+ "schema": 1
+}
