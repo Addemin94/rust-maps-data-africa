@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261228T2000Z",
+   "built": "2026-12-28T20:27:50Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "liberia.1m.hxb",
+      "sha256": "cc8e88c14009847229d3940bd89431c3c374ab244a065f0258481caf3dbaec28",
+      "size": 8899755
+     },
+     {
+      "name": "liberia.route",
+      "sha256": "580f729e620b83b58546100b9a971a96815fdbdbe4e8eaeebd5117778bac5062",
+      "size": 1494480
+     },
+     {
+      "name": "liberia.areas",
+      "sha256": "1e1efb326b449e8c5990182e2c01decfc1f21e0b18cc2b66a379fa0e2fdc3ea5",
+      "size": 19233
+     },
+     {
+      "name": "liberia.search",
+      "sha256": "b4a7d9cda07547d544165bcbeea7b6a0f00842fffdc3113854d22598c3110b45",
+      "size": 1486680
+     },
+     {
+      "name": "liberia.coverage.geojson",
+      "sha256": "e71046263df63d7f0a1c3dc5571e05b52e3d6a6b0a23a85cc7c40e1dc67d2ffe",
+      "size": 46128
+     }
+    ],
+    "name": "liberia.tar.zst",
+    "sha256": "3a9d9f595a54604711a32f8dd09d7f3854b75b1fd1ea61c24925aa8f885544c9",
+    "size": 10589110
+   },
+   "epoch": "f3c1230523cc9dec",
+   "epoch_started": "2026-12-21T08:37:06Z",
+   "files": {
+    "areas": {
+     "name": "liberia.areas",
+     "sha256": "1e1efb326b449e8c5990182e2c01decfc1f21e0b18cc2b66a379fa0e2fdc3ea5",
+     "size": 19233
+    },
+    "hxb": {
+     "logical_sha256": "e5757cc1473e26c05329550b0f556de5e9cbcd1de9e7d7b2b10467d919079924",
+     "name": "liberia.1m.hxb",
+     "sha256": "cc8e88c14009847229d3940bd89431c3c374ab244a065f0258481caf3dbaec28",
+     "size": 8899755
+    },
+    "route": {
+     "name": "liberia.route",
+     "sha256": "580f729e620b83b58546100b9a971a96815fdbdbe4e8eaeebd5117778bac5062",
+     "size": 1494480
+    },
+    "search": {
+     "name": "liberia.search",
+     "sha256": "b4a7d9cda07547d544165bcbeea7b6a0f00842fffdc3113854d22598c3110b45",
+     "size": 1486680
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "147c49c8b277449af755cd367ef0a60beae2c9d05c7da31d5b39a56a9dca3912",
+      "from": "20261227T1600Z",
+      "name": "liberia.areas.from-147c49c8b277.patch",
+      "sha256": "2e7f66779dfcee447c509213291756d2e58af3f2d2f3621f8c46fe4e0f151f47",
+      "size": 125
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "1381f7c8aa21819897696a4e8edd24404eafdb72d2edb480e86eb3f447ded644",
+      "from": "20261227T1600Z",
+      "name": "liberia.1m.from-1381f7c8aa21.patch",
+      "sha256": "c0d12c55872e273bd6b50f38a24041eac2f094f6230053c76688dff926131094",
+      "size": 129454
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "28b03fe2f99c3f6b48f276679af8977ca7451c06fa020f81cd8572b3e186cfb3",
+      "from": "20261227T1600Z",
+      "name": "liberia.route.from-28b03fe2f99c.patch",
+      "sha256": "bfa3a812e94143e06f33a3e0284a140822dd5896321f0260892b8af4c7451038",
+      "size": 5558
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "da84a4ba396c66d44b2d058b29e8fcdfcec2c91765000cb208377da0a5536873",
+      "from": "20261227T1600Z",
+      "name": "liberia.search.from-da84a4ba396c.patch",
+      "sha256": "cf9738a1aeb4e2e84514900e4fd09a9a918d6b64e8c1c30f51bc5082773af75f",
+      "size": 643
+     }
+    ]
+   },
+   "region": "liberia",
+   "release": "data-2026-12-28-r52375690774",
+   "sequenceNumber": 125293,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-28T20:00:00Z"
+  }
+ ],
+ "day": "20261228",
+ "epoch": "f3c1230523cc9dec",
+ "region": "liberia",
+ "schema": 1
+}
