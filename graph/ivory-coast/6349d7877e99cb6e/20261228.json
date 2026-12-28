@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261228T2000Z",
+   "built": "2026-12-28T20:24:14Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "ivory-coast.1m.hxb",
+      "sha256": "fc29110a7955bf3ca611421b241e2ad400ce8d46f88fd46c384a14ad091c29e1",
+      "size": 24331950
+     },
+     {
+      "name": "ivory-coast.route",
+      "sha256": "3e989c4cad29013a910c65eeaec0b9d92a6954d9f28c5ffa64103578a5aa2a6f",
+      "size": 6558160
+     },
+     {
+      "name": "ivory-coast.areas",
+      "sha256": "76002bc1822d7ad97fd90137a991498958f797fdc5708fe2c1de3e25fc9e8892",
+      "size": 16092
+     },
+     {
+      "name": "ivory-coast.search",
+      "sha256": "4552e96cf4b9cbfef36fd7a89c811b504e753af4b2b5013ec8b965107da830b2",
+      "size": 5127334
+     },
+     {
+      "name": "ivory-coast.coverage.geojson",
+      "sha256": "a287529f28a3dc7434df12f3a52804878087bc214bdbbb7233820579790e9a90",
+      "size": 13663
+     }
+    ],
+    "name": "ivory-coast.tar.zst",
+    "sha256": "6940eb2f798c425a2149fc6524e3564f1943c5138c962a66194225139818d937",
+    "size": 31252156
+   },
+   "epoch": "6349d7877e99cb6e",
+   "epoch_started": "2026-12-21T08:30:47Z",
+   "files": {
+    "areas": {
+     "name": "ivory-coast.areas",
+     "sha256": "76002bc1822d7ad97fd90137a991498958f797fdc5708fe2c1de3e25fc9e8892",
+     "size": 16092
+    },
+    "hxb": {
+     "logical_sha256": "d8a6a44670eb3680e4fc538a8535a9fa02bc00033c5513488012977901aca383",
+     "name": "ivory-coast.1m.hxb",
+     "sha256": "fc29110a7955bf3ca611421b241e2ad400ce8d46f88fd46c384a14ad091c29e1",
+     "size": 24331950
+    },
+    "route": {
+     "name": "ivory-coast.route",
+     "sha256": "3e989c4cad29013a910c65eeaec0b9d92a6954d9f28c5ffa64103578a5aa2a6f",
+     "size": 6558160
+    },
+    "search": {
+     "name": "ivory-coast.search",
+     "sha256": "4552e96cf4b9cbfef36fd7a89c811b504e753af4b2b5013ec8b965107da830b2",
+     "size": 5127334
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "4920a9c306b603b16c10141eea34f31f21d50c39f6b7c39902d2a74131eec140",
+      "from": "20261227T1600Z",
+      "name": "ivory-coast.areas.from-4920a9c306b6.patch",
+      "sha256": "0ca798eca2ee6e19d63234e6bb5b8fc6153c0af6a1ea542fad095e4bab9d1443",
+      "size": 173
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "adc22a6f46556a1cd9f3635c04a0a3f45f50a178c969bd21b684eac1711bdcbc",
+      "from": "20261227T1600Z",
+      "name": "ivory-coast.1m.from-adc22a6f4655.patch",
+      "sha256": "363bceddf0bcd6eefecdf40edb8d205b243a0a3c62f39e18802bf98f0234a9e6",
+      "size": 480873
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "000db0d45ba4e60f5742de3d9fc40ad52387b4462eb5ddbb1e52e33470c54c35",
+      "from": "20261227T1600Z",
+      "name": "ivory-coast.route.from-000db0d45ba4.patch",
+      "sha256": "6bb78ae5846343edd31ba80c3137c0cce313e4d92a83f8c7bbf7544520494f10",
+      "size": 38036
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "f33a0a4818533e0a62713bb1e164fe271e07ece7da518c2a5e0db479bb9f0586",
+      "from": "20261227T1600Z",
+      "name": "ivory-coast.search.from-f33a0a481853.patch",
+      "sha256": "075b66a8bf3d8b06b6f034ddddf2fa3ff5c4a56364130a46aed91887a2356737",
+      "size": 904
+     }
+    ]
+   },
+   "region": "ivory-coast",
+   "release": "data-2026-12-28-r52375690774",
+   "sequenceNumber": 125293,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-28T20:00:00Z"
+  }
+ ],
+ "day": "20261228",
+ "epoch": "6349d7877e99cb6e",
+ "region": "ivory-coast",
+ "schema": 1
+}
