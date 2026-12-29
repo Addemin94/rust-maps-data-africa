@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261229T1100Z",
+   "built": "2026-12-29T11:25:09Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "malawi.1m.hxb",
+      "sha256": "fd977d20db474997b1af691a79d79b55842c6d021188a4fb6d2d1e4f054ad498",
+      "size": 35986414
+     },
+     {
+      "name": "malawi.route",
+      "sha256": "b3d75d82f12c448ce70a581a5da6995c7f7d7e07e2b3f3cdfac48970484a28c4",
+      "size": 14692256
+     },
+     {
+      "name": "malawi.areas",
+      "sha256": "679e34cc0cc74bca3446df6be9ad529dd8bfebcc7b9dce8822edafab41ff15fc",
+      "size": 10453
+     },
+     {
+      "name": "malawi.search",
+      "sha256": "ad6f6986dc3acccfc897c9e63490fdf0e1132808ced562bf176bb5aefbb32be3",
+      "size": 716443
+     },
+     {
+      "name": "malawi.coverage.geojson",
+      "sha256": "3bffdd154e9a4caef1f9874d76fec32912b9edf67541b6104254fda8e42654bd",
+      "size": 14115
+     }
+    ],
+    "name": "malawi.tar.zst",
+    "sha256": "f70b4af83ce7ec8a361eba70bb6a6a1565e583b430a914f434d2ef8b0c3fe26e",
+    "size": 46314611
+   },
+   "epoch": "e0bb0e9243322a6f",
+   "epoch_started": "2026-12-21T08:24:26Z",
+   "files": {
+    "areas": {
+     "name": "malawi.areas",
+     "sha256": "679e34cc0cc74bca3446df6be9ad529dd8bfebcc7b9dce8822edafab41ff15fc",
+     "size": 10453
+    },
+    "hxb": {
+     "logical_sha256": "2be38f8a5758af9d8e9c18086f6da92c8ebe9d5b62ebef7214f902f12acb305f",
+     "name": "malawi.1m.hxb",
+     "sha256": "fd977d20db474997b1af691a79d79b55842c6d021188a4fb6d2d1e4f054ad498",
+     "size": 35986414
+    },
+    "route": {
+     "name": "malawi.route",
+     "sha256": "b3d75d82f12c448ce70a581a5da6995c7f7d7e07e2b3f3cdfac48970484a28c4",
+     "size": 14692256
+    },
+    "search": {
+     "name": "malawi.search",
+     "sha256": "ad6f6986dc3acccfc897c9e63490fdf0e1132808ced562bf176bb5aefbb32be3",
+     "size": 716443
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "a4bef51dc280fc8b099febd7b76f0730d5e79d54514f35665e6374d4b1dd9d9a",
+      "from": "20261228T2000Z",
+      "name": "malawi.areas.from-a4bef51dc280.patch",
+      "sha256": "cb2e14edef7e3473845fed77ac5a84bff358866461bd8076d8516ec9c4a2e2b7",
+      "size": 134
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "077df038ebdd58d73901d8a0bb130c07606389c481689b9ca60818c77d0b6ea0",
+      "from": "20261228T2000Z",
+      "name": "malawi.1m.from-077df038ebdd.patch",
+      "sha256": "637ee42c3cb72640da8f3bc4ec44400f45a12688ee14025eb0fd6f3470fcc8f8",
+      "size": 97478
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "9097812f0583a8ed0c9334f29127086fab625aaa61978b9872ad8d20ed8121f8",
+      "from": "20261228T2000Z",
+      "name": "malawi.route.from-9097812f0583.patch",
+      "sha256": "c77895d2d1a8d997ce2146e2fc420bd9ca74a00d3b8e97d53cf1b39d1bb00eb0",
+      "size": 5575
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "1ac8cc7286b53779d06b1804cde51dae17a84de8b98fd6ec2df114faa8790244",
+      "from": "20261228T2000Z",
+      "name": "malawi.search.from-1ac8cc7286b5.patch",
+      "sha256": "fa5d2bfbc60e17b8dc2f3d2ad83c4e053ce77b27a5e88641809d0e2017969212",
+      "size": 630
+     }
+    ]
+   },
+   "region": "malawi",
+   "release": "data-2026-12-29-r52508798610",
+   "sequenceNumber": 125308,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-29T11:00:00Z"
+  }
+ ],
+ "day": "20261229",
+ "epoch": "e0bb0e9243322a6f",
+ "region": "malawi",
+ "schema": 1
+}
