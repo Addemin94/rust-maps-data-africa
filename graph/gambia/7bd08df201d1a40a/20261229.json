@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261229T1100Z",
+   "built": "2026-12-29T11:32:02Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "gambia.1m.hxb",
+      "sha256": "cff93a07209b6450f07cf99d7280addfac7c3ba73679b154ce789451bd3a2224",
+      "size": 3965879
+     },
+     {
+      "name": "gambia.route",
+      "sha256": "e80b50fe5f5fbb354b200dc33d0ed1b9adc6fbe0f9b2552a3bca4a1d3cc83d7d",
+      "size": 2018576
+     },
+     {
+      "name": "gambia.areas",
+      "sha256": "4b87e23cf7534b0760b206c67364352d1eb169383b079f894799d802ebc6c06d",
+      "size": 4924
+     },
+     {
+      "name": "gambia.search",
+      "sha256": "778c629c972cf9b89a6f7a554133695713d8d4f95f9c3ce5f7e70ecb7b37622b",
+      "size": 295691
+     },
+     {
+      "name": "gambia.coverage.geojson",
+      "sha256": "ada85cc6c42339c95faac95396245f10017dcea4302e62e42604a391692cea5d",
+      "size": 2215
+     }
+    ],
+    "name": "gambia.tar.zst",
+    "sha256": "76be3a96dd62177c77dde1653c47318ab27a3d517820be129865d4aeb224982b",
+    "size": 5614359
+   },
+   "epoch": "7bd08df201d1a40a",
+   "epoch_started": "2026-12-21T08:39:31Z",
+   "files": {
+    "areas": {
+     "name": "gambia.areas",
+     "sha256": "4b87e23cf7534b0760b206c67364352d1eb169383b079f894799d802ebc6c06d",
+     "size": 4924
+    },
+    "hxb": {
+     "logical_sha256": "c189f1134629a87ef6eddf9029cc811b4f3b2c2d6f756731a1739a61361fc171",
+     "name": "gambia.1m.hxb",
+     "sha256": "cff93a07209b6450f07cf99d7280addfac7c3ba73679b154ce789451bd3a2224",
+     "size": 3965879
+    },
+    "route": {
+     "name": "gambia.route",
+     "sha256": "e80b50fe5f5fbb354b200dc33d0ed1b9adc6fbe0f9b2552a3bca4a1d3cc83d7d",
+     "size": 2018576
+    },
+    "search": {
+     "name": "gambia.search",
+     "sha256": "778c629c972cf9b89a6f7a554133695713d8d4f95f9c3ce5f7e70ecb7b37622b",
+     "size": 295691
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "183e45127c286c04ce096101be768edace5e5e3638d85315895e14cde4859e50",
+      "from": "20261228T2000Z",
+      "name": "gambia.areas.from-183e45127c28.patch",
+      "sha256": "38652cdf3cfe91044de538c4fad13840526a84312c0b3e93983ddd42f8ed3dd6",
+      "size": 111
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "c5f571dbd552f46c5a2b90f724ad200fcdf79b8977d18e62a0f79b5207de6748",
+      "from": "20261228T2000Z",
+      "name": "gambia.1m.from-c5f571dbd552.patch",
+      "sha256": "c4741a6ccc938cdfafb467668f2313e80923e8dcf248a377d26695ecfdf5bde2",
+      "size": 4625
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "39793e92273c654461569ba08909243e89f570af53ce9104e2e876a06b3e12c3",
+      "from": "20261228T2000Z",
+      "name": "gambia.route.from-39793e92273c.patch",
+      "sha256": "19a010b55b589d90d92e005a87085d5a2b69b15f132f2efda2bbfdacada10989",
+      "size": 1763
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "0d5dfc0af1a6cd1b8390de200ae4a99440ec1c8cd9bc5632fca003f1976b6d09",
+      "from": "20261228T2000Z",
+      "name": "gambia.search.from-0d5dfc0af1a6.patch",
+      "sha256": "ece20085dcbb44fcd4997913a17d6712247686418ace5eb194600ddb02e69fad",
+      "size": 593
+     }
+    ]
+   },
+   "region": "gambia",
+   "release": "data-2026-12-29-r52508798610",
+   "sequenceNumber": 125308,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-29T11:00:00Z"
+  }
+ ],
+ "day": "20261229",
+ "epoch": "7bd08df201d1a40a",
+ "region": "gambia",
+ "schema": 1
+}
