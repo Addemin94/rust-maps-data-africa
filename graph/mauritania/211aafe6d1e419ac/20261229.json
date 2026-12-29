@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261229T1100Z",
+   "built": "2026-12-29T11:31:11Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "mauritania.1m.hxb",
+      "sha256": "ff077cbe1acc86bebc3c6e00b89e57cce712975d6b65598ade53dcea52bd4e04",
+      "size": 9724136
+     },
+     {
+      "name": "mauritania.route",
+      "sha256": "1d9b8725f1a51ee232fc9a48c8de740861857931aad9ddfb1eff8ec0ec26d5e1",
+      "size": 3100280
+     },
+     {
+      "name": "mauritania.areas",
+      "sha256": "bdad36ac841e97823d8489699ab8f208d9c1debe4af5f8362eef2f745e9f4f77",
+      "size": 4520
+     },
+     {
+      "name": "mauritania.search",
+      "sha256": "ff7ba3bae85976ea834584d4eea10e15209f0c2a78813bcdaa979dedc8b2fc40",
+      "size": 1182516
+     },
+     {
+      "name": "mauritania.coverage.geojson",
+      "sha256": "8167f01c055a76578a6f81edc0ccf211a11b2fcb46dca65a39d3105ab05ae711",
+      "size": 5161
+     }
+    ],
+    "name": "mauritania.tar.zst",
+    "sha256": "814fe485e78f32c9475ff2d23d7e82acd0c8e877139eb02e2f9ee0f5aafcbd4b",
+    "size": 12389544
+   },
+   "epoch": "211aafe6d1e419ac",
+   "epoch_started": "2026-12-21T08:36:55Z",
+   "files": {
+    "areas": {
+     "name": "mauritania.areas",
+     "sha256": "bdad36ac841e97823d8489699ab8f208d9c1debe4af5f8362eef2f745e9f4f77",
+     "size": 4520
+    },
+    "hxb": {
+     "logical_sha256": "a980af9dd90548f73864ccdcd0a5e376bdf5dd17b2dbe218c065e3c696b7ac9c",
+     "name": "mauritania.1m.hxb",
+     "sha256": "ff077cbe1acc86bebc3c6e00b89e57cce712975d6b65598ade53dcea52bd4e04",
+     "size": 9724136
+    },
+    "route": {
+     "name": "mauritania.route",
+     "sha256": "1d9b8725f1a51ee232fc9a48c8de740861857931aad9ddfb1eff8ec0ec26d5e1",
+     "size": 3100280
+    },
+    "search": {
+     "name": "mauritania.search",
+     "sha256": "ff7ba3bae85976ea834584d4eea10e15209f0c2a78813bcdaa979dedc8b2fc40",
+     "size": 1182516
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "6528182278f3866f176a9e5e700f02fd557082dfbd3c5b117fed77f645700341",
+      "from": "20261228T2000Z",
+      "name": "mauritania.areas.from-6528182278f3.patch",
+      "sha256": "404fcc0c78fad5d215994af4c214ad90bec1c95effe3cd5b42b47c06888cc1ef",
+      "size": 122
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "3bcf35d49323d2f57ba938a1a558f22f27df19ec905689380166597c10d7d728",
+      "from": "20261228T2000Z",
+      "name": "mauritania.1m.from-3bcf35d49323.patch",
+      "sha256": "62b077f907877300f4d8929948ae63a8d62bf57023adc3167df46b59713b7a8c",
+      "size": 112930
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "08acf87044d6a374c80b00248478a01aaaff5fc5b3a28e894a6c58ab67614d17",
+      "from": "20261228T2000Z",
+      "name": "mauritania.route.from-08acf87044d6.patch",
+      "sha256": "613cc817f17561ec111c3fcace81e5a6aff7793216d6f89960e5083a0376d7de",
+      "size": 2344
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "01610b0e1cfac5e55a99b81bd0fd372b48367dd21b3884adae37d001b66c09f5",
+      "from": "20261228T2000Z",
+      "name": "mauritania.search.from-01610b0e1cfa.patch",
+      "sha256": "c747e9ad8de701c08a3458d343701cadd631dfbb78ac528e9cc615908f644735",
+      "size": 593
+     }
+    ]
+   },
+   "region": "mauritania",
+   "release": "data-2026-12-29-r52508798610",
+   "sequenceNumber": 125308,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-29T11:00:00Z"
+  }
+ ],
+ "day": "20261229",
+ "epoch": "211aafe6d1e419ac",
+ "region": "mauritania",
+ "schema": 1
+}
