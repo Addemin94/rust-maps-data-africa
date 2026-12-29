@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261229T1100Z",
+   "built": "2026-12-29T11:20:31Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "nigeria.1m.hxb",
+      "sha256": "7093adacf43b6d7f88f5de9583dcf9d307cc3131bf914676aa01e85cb8670446",
+      "size": 171300393
+     },
+     {
+      "name": "nigeria.route",
+      "sha256": "a57564bc5bda8ea1dcc18bfed7b1f8784b7b549fe497f5d2cd05cce56cb849ad",
+      "size": 58467992
+     },
+     {
+      "name": "nigeria.areas",
+      "sha256": "19764e84a5d1129b74d6f76e3b94d519a99eab05be8249c14de9e4db94566df3",
+      "size": 237079
+     },
+     {
+      "name": "nigeria.search",
+      "sha256": "12444344b2840d08ea8984ed50da8d73fbfbdf7ae2d0b71cd4ce9a0bb5503b31",
+      "size": 5371473
+     },
+     {
+      "name": "nigeria.coverage.geojson",
+      "sha256": "b656ac469c46a146fca66ef7cc2c95c12eaa3bc97a192276957d738e5bd12ea5",
+      "size": 12106
+     }
+    ],
+    "name": "nigeria.tar.zst",
+    "sha256": "f01f3d12dc25494f28fe3346d0c5bb144ce4cbcd627b68dec3ba4bf61d500bbe",
+    "size": 211830458
+   },
+   "epoch": "50a00e5e138abcee",
+   "epoch_started": "2026-12-21T08:15:21Z",
+   "files": {
+    "areas": {
+     "name": "nigeria.areas",
+     "sha256": "19764e84a5d1129b74d6f76e3b94d519a99eab05be8249c14de9e4db94566df3",
+     "size": 237079
+    },
+    "hxb": {
+     "logical_sha256": "424a055c917dad043588d0ce9361c85708f6842b323f39813e8c44351d1c94e9",
+     "name": "nigeria.1m.hxb",
+     "sha256": "7093adacf43b6d7f88f5de9583dcf9d307cc3131bf914676aa01e85cb8670446",
+     "size": 171300393
+    },
+    "route": {
+     "name": "nigeria.route",
+     "sha256": "a57564bc5bda8ea1dcc18bfed7b1f8784b7b549fe497f5d2cd05cce56cb849ad",
+     "size": 58467992
+    },
+    "search": {
+     "name": "nigeria.search",
+     "sha256": "12444344b2840d08ea8984ed50da8d73fbfbdf7ae2d0b71cd4ce9a0bb5503b31",
+     "size": 5371473
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "08d62ee2f36612e83ccbeca5c894ea305c80302ca309c0042e26beeb01029bbb",
+      "from": "20261228T2000Z",
+      "name": "nigeria.areas.from-08d62ee2f366.patch",
+      "sha256": "5e50f16b1cb25d2e69607d773f0d0dae389468121023e9b0b373a00eb4e1a2ba",
+      "size": 308
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "82f2e9097578096e0d3c81418774ad90190e3dc2b5ff92677be4d76f5582e8ae",
+      "from": "20261228T2000Z",
+      "name": "nigeria.1m.from-82f2e9097578.patch",
+      "sha256": "dd2ed720976cae7253cfed4240b52714854859330bb637576b1a5381fb6b2bff",
+      "size": 769096
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "d18aaf1055dd48639f57c2942fe31cb4dd00c506d3d62af02a28978fa38183be",
+      "from": "20261228T2000Z",
+      "name": "nigeria.route.from-d18aaf1055dd.patch",
+      "sha256": "f0f161115d5b74b323ba22a77f9c5be1e50cfacf4bbb10ff56f14c56871f7ce3",
+      "size": 52964
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "cece5929036dd3646b48302c4d4422161b4f439dc00fc69bf3710ec789df1b44",
+      "from": "20261228T2000Z",
+      "name": "nigeria.search.from-cece5929036d.patch",
+      "sha256": "e4227230958048cbbb9ebddf910787e91faef8134907b0f4b9b6e6d213ef93d6",
+      "size": 819
+     }
+    ]
+   },
+   "region": "nigeria",
+   "release": "data-2026-12-29-r52508798610",
+   "sequenceNumber": 125308,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-29T11:00:00Z"
+  }
+ ],
+ "day": "20261229",
+ "epoch": "50a00e5e138abcee",
+ "region": "nigeria",
+ "schema": 1
+}
