@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261230T1600Z",
+   "built": "2026-12-30T16:20:11Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "madagascar.1m.hxb",
+      "sha256": "7119375cc3bc1487c22a3cea179886eda950f2a4a87a4ee2cafa3ec2d598e240",
+      "size": 99339328
+     },
+     {
+      "name": "madagascar.route",
+      "sha256": "dd9f4d0b3ec16152622bed8aa76e00630bdaa810fc23f4e94ace04daf9282ccb",
+      "size": 45615624
+     },
+     {
+      "name": "madagascar.areas",
+      "sha256": "f86904054d3ab494a04d22aa365774190adc588bc32bfc98268ab8d236eda41b",
+      "size": 85577
+     },
+     {
+      "name": "madagascar.search",
+      "sha256": "7481821f85bbf2adeab22309d7b22df1892e2cf2fb2033768ee860078203e3dc",
+      "size": 2867393
+     },
+     {
+      "name": "madagascar.coverage.geojson",
+      "sha256": "73a8a79b8c9089c797dd236f409a9e438f163a112eb3bbc4a11fe676c5344991",
+      "size": 589
+     }
+    ],
+    "name": "madagascar.tar.zst",
+    "sha256": "f9e001e2d82a7d6cf63797ccd9b4d5922964001833e8c6be0936107ff06bc5f5",
+    "size": 133936682
+   },
+   "epoch": "3936f59871ad0ec3",
+   "epoch_started": "2026-12-21T08:14:16Z",
+   "files": {
+    "areas": {
+     "name": "madagascar.areas",
+     "sha256": "f86904054d3ab494a04d22aa365774190adc588bc32bfc98268ab8d236eda41b",
+     "size": 85577
+    },
+    "hxb": {
+     "logical_sha256": "1055648856be878d319a135049b3c52d3b46b711d83e91e60d83cf1fd1e15b3e",
+     "name": "madagascar.1m.hxb",
+     "sha256": "7119375cc3bc1487c22a3cea179886eda950f2a4a87a4ee2cafa3ec2d598e240",
+     "size": 99339328
+    },
+    "route": {
+     "name": "madagascar.route",
+     "sha256": "dd9f4d0b3ec16152622bed8aa76e00630bdaa810fc23f4e94ace04daf9282ccb",
+     "size": 45615624
+    },
+    "search": {
+     "name": "madagascar.search",
+     "sha256": "7481821f85bbf2adeab22309d7b22df1892e2cf2fb2033768ee860078203e3dc",
+     "size": 2867393
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "ee0dd2434cce0c585acaabeefa40f8a6e7767fa05dcdc40618d3c87cd546887a",
+      "from": "20261229T1100Z",
+      "name": "madagascar.areas.from-ee0dd2434cce.patch",
+      "sha256": "4c1f1f483918e7d87e37879ab881e914cd748bd187cd816b7b276f6550382f59",
+      "size": 367
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "058b29638a658f9ce72362bc0991caa558a2d325a86f5a8506a4bda92b8deaf3",
+      "from": "20261229T1100Z",
+      "name": "madagascar.1m.from-058b29638a65.patch",
+      "sha256": "5ebbcf22b5ee3ab4b8b7731e570d2b659f6346d3e4ab3de6b4aa3bf0e27ce702",
+      "size": 1024888
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "b57ed30a901bb9cf4b2f14ca2bc6bbccf809f93c30cfd44f978b17b3d6e8549e",
+      "from": "20261229T1100Z",
+      "name": "madagascar.route.from-b57ed30a901b.patch",
+      "sha256": "9d9b65298b5f14fa4d5042e478af18b5b205305f80ab0392270a326ff1713823",
+      "size": 83100
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "c12b12dc669734d1b1e179e2a19f5830d5edb81befac8b6c5fc233812b4636a2",
+      "from": "20261229T1100Z",
+      "name": "madagascar.search.from-c12b12dc6697.patch",
+      "sha256": "2a5d044566ca5e0c860046b09f018f8d39824157e950b7d8ca7c7cb899d5a667",
+      "size": 1041
+     }
+    ]
+   },
+   "region": "madagascar",
+   "release": "data-2026-12-30-r52789534536",
+   "sequenceNumber": 125337,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-30T16:00:00Z"
+  }
+ ],
+ "day": "20261230",
+ "epoch": "3936f59871ad0ec3",
+ "region": "madagascar",
+ "schema": 1
+}
