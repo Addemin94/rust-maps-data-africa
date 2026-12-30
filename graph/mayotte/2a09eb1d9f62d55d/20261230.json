@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261230T1600Z",
+   "built": "2026-12-30T16:37:20Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "mayotte.1m.hxb",
+      "sha256": "3ee456dc5d1d0b763f60362e6c875b0bb8d745c0a5c1eaee1b4bc5fe910ed39b",
+      "size": 3210878
+     },
+     {
+      "name": "mayotte.route",
+      "sha256": "72da21c000a68a23af369c3cece4c94c295ccb944096516f2a0a919535f3a5b7",
+      "size": 344768
+     },
+     {
+      "name": "mayotte.areas",
+      "sha256": "a4d855ad7e9ffa4372e0292cb5385e76664ab2c0ec88e1ac829ba3edc696acb4",
+      "size": 2741
+     },
+     {
+      "name": "mayotte.search",
+      "sha256": "d4a10bff17d75b19e8fc62e42649921bba25d492c3413cdc563140b6b3fc30b7",
+      "size": 939329
+     },
+     {
+      "name": "mayotte.coverage.geojson",
+      "sha256": "217f921f94db18f6b0b926b4c6de91c7237b0fc85897dbed0802f6047eb6e6b4",
+      "size": 1723
+     }
+    ],
+    "name": "mayotte.tar.zst",
+    "sha256": "5aceeb7e44206eb022fe4e8bd50709030733b7fd12049829dd43a0a98971c908",
+    "size": 3865421
+   },
+   "epoch": "2a09eb1d9f62d55d",
+   "epoch_started": "2026-12-21T08:40:01Z",
+   "files": {
+    "areas": {
+     "name": "mayotte.areas",
+     "sha256": "a4d855ad7e9ffa4372e0292cb5385e76664ab2c0ec88e1ac829ba3edc696acb4",
+     "size": 2741
+    },
+    "hxb": {
+     "logical_sha256": "741552edab3a6f2e495eae85f6dffcb2e217acc6f12d767f00213743632e05a3",
+     "name": "mayotte.1m.hxb",
+     "sha256": "3ee456dc5d1d0b763f60362e6c875b0bb8d745c0a5c1eaee1b4bc5fe910ed39b",
+     "size": 3210878
+    },
+    "route": {
+     "name": "mayotte.route",
+     "sha256": "72da21c000a68a23af369c3cece4c94c295ccb944096516f2a0a919535f3a5b7",
+     "size": 344768
+    },
+    "search": {
+     "name": "mayotte.search",
+     "sha256": "d4a10bff17d75b19e8fc62e42649921bba25d492c3413cdc563140b6b3fc30b7",
+     "size": 939329
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "f36ba77fcd4a8e0df59e0d1dafc2a99947b0e63e08c207cb9bd88e826abd2322",
+      "from": "20261229T1100Z",
+      "name": "mayotte.areas.from-f36ba77fcd4a.patch",
+      "sha256": "7996d659a0c2df6ddeb46daf0fe460ebc0d9c337f36ba8929ff450e083e0187a",
+      "size": 127
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "b2e110b9bb7ae2d2fc0466a30a3bda37dc51639fef10954c48c0caaedaa9089b",
+      "from": "20261229T1100Z",
+      "name": "mayotte.1m.from-b2e110b9bb7a.patch",
+      "sha256": "7ff8dc5c095d4e6e0530fb1cef443fe436534fa9ef7aa27b10ade11e8e0bafac",
+      "size": 99601
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "f24262af5d565cbdc49e7fc3066293ec240af7ebc666ee2ca045355868999378",
+      "from": "20261229T1100Z",
+      "name": "mayotte.route.from-f24262af5d56.patch",
+      "sha256": "0c9979a786cc5b22be62b7cf0625db2184bd0c4042a311d2c48068cdf94bfd6d",
+      "size": 3577
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "c7a778d15e5923cd494e6c297d6914bc4ed360a33816812a9fc3f64f46735951",
+      "from": "20261229T1100Z",
+      "name": "mayotte.search.from-c7a778d15e59.patch",
+      "sha256": "9095f4053d232c75d1d3c668606043e61804793b15faf87b99f053502a743eac",
+      "size": 632
+     }
+    ]
+   },
+   "region": "mayotte",
+   "release": "data-2026-12-30-r52789534536",
+   "sequenceNumber": 125337,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-30T16:00:00Z"
+  }
+ ],
+ "day": "20261230",
+ "epoch": "2a09eb1d9f62d55d",
+ "region": "mayotte",
+ "schema": 1
+}
