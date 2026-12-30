@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261230T1600Z",
+   "built": "2026-12-30T16:25:10Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "zimbabwe.1m.hxb",
+      "sha256": "1dd35e5caf7f6bd18dd560e5a33ed741c569d2ac1b8e81007e8836386412f39b",
+      "size": 37543006
+     },
+     {
+      "name": "zimbabwe.route",
+      "sha256": "b467a8444224c623bde7f48b2e9d833fdd8bbbd1b7f377cfa0ee72e69a5f2769",
+      "size": 7163968
+     },
+     {
+      "name": "zimbabwe.areas",
+      "sha256": "f5ad3457e91ebe3dc4f1d42efde3b55da0bc2705aa2c7efb7740e7bf3be3df23",
+      "size": 12871
+     },
+     {
+      "name": "zimbabwe.search",
+      "sha256": "98d1e94707dfe22423f9a356ed507e73a2d7834e47534d5c6685431e367ee77a",
+      "size": 1748271
+     },
+     {
+      "name": "zimbabwe.coverage.geojson",
+      "sha256": "4daecb9ebdeca38b0d7d0c88176b1036fbc0a9b8de7f2a6727c37e72c9255ba9",
+      "size": 12928
+     }
+    ],
+    "name": "zimbabwe.tar.zst",
+    "sha256": "6c8be4903f9a278b823e8e366031d6b0cdc24b41a66e058e633410618d19adaa",
+    "size": 43514281
+   },
+   "epoch": "f6e48291b67f5ff4",
+   "epoch_started": "2026-12-21T08:22:38Z",
+   "files": {
+    "areas": {
+     "name": "zimbabwe.areas",
+     "sha256": "f5ad3457e91ebe3dc4f1d42efde3b55da0bc2705aa2c7efb7740e7bf3be3df23",
+     "size": 12871
+    },
+    "hxb": {
+     "logical_sha256": "abe186a5cdb1067ad18835dbd61bda776ddb112063c5dd00180104c1f97f7eec",
+     "name": "zimbabwe.1m.hxb",
+     "sha256": "1dd35e5caf7f6bd18dd560e5a33ed741c569d2ac1b8e81007e8836386412f39b",
+     "size": 37543006
+    },
+    "route": {
+     "name": "zimbabwe.route",
+     "sha256": "b467a8444224c623bde7f48b2e9d833fdd8bbbd1b7f377cfa0ee72e69a5f2769",
+     "size": 7163968
+    },
+    "search": {
+     "name": "zimbabwe.search",
+     "sha256": "98d1e94707dfe22423f9a356ed507e73a2d7834e47534d5c6685431e367ee77a",
+     "size": 1748271
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "0488be7740bc9bf4c8472118cc1fb23f723cafa7469608642a918a70259d64d3",
+      "from": "20261229T1100Z",
+      "name": "zimbabwe.areas.from-0488be7740bc.patch",
+      "sha256": "7846d706deab4bed9fe2cc79ef2d9d6bc72fefe02f2635cfbb0d710aa2c1e968",
+      "size": 401
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "006ef7052716cb96ecd5c4591df436fdd8b751f05a97353df8f6b63e8fdb9635",
+      "from": "20261229T1100Z",
+      "name": "zimbabwe.1m.from-006ef7052716.patch",
+      "sha256": "07fd352e855f910df4efb4c9cad16b1abaf8dab49ef94028d1dd48ad9a88c15e",
+      "size": 1406376
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "864b4cb63f0da8cc725f38b606be57e81c6b4120de5eb4c0dc58962373a264de",
+      "from": "20261229T1100Z",
+      "name": "zimbabwe.route.from-864b4cb63f0d.patch",
+      "sha256": "2e34e896e8712d9cba595a5f2cb444d6de06723436544a3c0afa03aa42a1f7ae",
+      "size": 37073
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "df24cfd2431aa187919c1958efdf8deef80bdaa789a2dc57640ab4454ddb356c",
+      "from": "20261229T1100Z",
+      "name": "zimbabwe.search.from-df24cfd2431a.patch",
+      "sha256": "1a2ab1003e96c70335377dd9693806d4423a27a3475dc56ef8b120ea737bb2e2",
+      "size": 2808
+     }
+    ]
+   },
+   "region": "zimbabwe",
+   "release": "data-2026-12-30-r52789534536",
+   "sequenceNumber": 125337,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-30T16:00:00Z"
+  }
+ ],
+ "day": "20261230",
+ "epoch": "f6e48291b67f5ff4",
+ "region": "zimbabwe",
+ "schema": 1
+}
