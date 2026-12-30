@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261230T1600Z",
+   "built": "2026-12-30T16:34:41Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "burundi.1m.hxb",
+      "sha256": "64d40a5866a9d61891367507158762859b6ca1eaaad6818886779f814dd0480d",
+      "size": 11494873
+     },
+     {
+      "name": "burundi.route",
+      "sha256": "87cabb45382566ccf86b55f803f069bae0809bcaf8e611c2a793204b7aee5597",
+      "size": 5330176
+     },
+     {
+      "name": "burundi.areas",
+      "sha256": "8ce4861e9792bb02c1cf99feeb6d0bbe9aa6d89d6ae82a93e8369ec0e2d4cb58",
+      "size": 6433
+     },
+     {
+      "name": "burundi.search",
+      "sha256": "2638acae567dfd64cf0af9df0b39866e14da3c5e39827bc5bd57770a7440fe83",
+      "size": 399989
+     },
+     {
+      "name": "burundi.coverage.geojson",
+      "sha256": "79bcad9a7c16203a0f9caa0bf92e44585818122aa2b6e002f532f1e9e68c461e",
+      "size": 3877
+     }
+    ],
+    "name": "burundi.tar.zst",
+    "sha256": "d5e8ce8d22360d6e841d3b943a34e7078f74c2713aaf739876f40ff73c69db4b",
+    "size": 15524272
+   },
+   "epoch": "793103bb1a49030e",
+   "epoch_started": "2026-12-21T08:34:37Z",
+   "files": {
+    "areas": {
+     "name": "burundi.areas",
+     "sha256": "8ce4861e9792bb02c1cf99feeb6d0bbe9aa6d89d6ae82a93e8369ec0e2d4cb58",
+     "size": 6433
+    },
+    "hxb": {
+     "logical_sha256": "1b1ccf751a16462a868743bccc72967a48b60294176abd085873609e81662f79",
+     "name": "burundi.1m.hxb",
+     "sha256": "64d40a5866a9d61891367507158762859b6ca1eaaad6818886779f814dd0480d",
+     "size": 11494873
+    },
+    "route": {
+     "name": "burundi.route",
+     "sha256": "87cabb45382566ccf86b55f803f069bae0809bcaf8e611c2a793204b7aee5597",
+     "size": 5330176
+    },
+    "search": {
+     "name": "burundi.search",
+     "sha256": "2638acae567dfd64cf0af9df0b39866e14da3c5e39827bc5bd57770a7440fe83",
+     "size": 399989
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "7483005107af8901b6e2dccfba26b0f67424a122807b7d9493685f512aca8ed3",
+      "from": "20261229T1100Z",
+      "name": "burundi.areas.from-7483005107af.patch",
+      "sha256": "f1f5f973274b3db24cb66e6353c3c119542ddd477ce01aa611f4a3f9974dca02",
+      "size": 121
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "837a0ba3403e591501bf6f88beae1cf5672637480b385015bfc85f2891dcb467",
+      "from": "20261229T1100Z",
+      "name": "burundi.1m.from-837a0ba3403e.patch",
+      "sha256": "53310a048a36910c131da1ecdffa2cd13d51970398a552fac17ec48756434d99",
+      "size": 4771
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "5e28076bbaa4f1ecd0a80d0f033ded338a255a141a012ae326ce01c86303c01a",
+      "from": "20261229T1100Z",
+      "name": "burundi.route.from-5e28076bbaa4.patch",
+      "sha256": "227f158fad1196b2e0f5dd6bcca2c30a3873caa0d650fd6a5eb94089f2d9e795",
+      "size": 2418
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "855f5c4eca48242e16670d9da9b07d5b0b2604a7895c884b9a3beb90f6a2af0d",
+      "from": "20261229T1100Z",
+      "name": "burundi.search.from-855f5c4eca48.patch",
+      "sha256": "e8e4a366aa5d1ef9e4eb2e9453c5182d43975c819912f6e497063070e835dbe8",
+      "size": 597
+     }
+    ]
+   },
+   "region": "burundi",
+   "release": "data-2026-12-30-r52789534536",
+   "sequenceNumber": 125337,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-30T16:00:00Z"
+  }
+ ],
+ "day": "20261230",
+ "epoch": "793103bb1a49030e",
+ "region": "burundi",
+ "schema": 1
+}
