@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261230T1600Z",
+   "built": "2026-12-30T16:37:31Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "cape-verde.1m.hxb",
+      "sha256": "c5113f04e97dc2147afb8fd03e91df9add9d7daa8cf866c799d117c6a0fffb6b",
+      "size": 3288207
+     },
+     {
+      "name": "cape-verde.route",
+      "sha256": "27fd7714c8648362fb8909262d4002f986b71594408265cf2b820c2a7e82a78c",
+      "size": 676376
+     },
+     {
+      "name": "cape-verde.areas",
+      "sha256": "27bca994367de051c8a2dcde65763c66df9bb0fa560c6e3e9baaacade828ef6a",
+      "size": 4435
+     },
+     {
+      "name": "cape-verde.search",
+      "sha256": "089cca54ed25a9894210e8693c2bf5887d65256b1a4f2c4172062ff4c969587d",
+      "size": 411713
+     },
+     {
+      "name": "cape-verde.coverage.geojson",
+      "sha256": "38818aab2147c1fdf16e1e837e9db96bda68783a676f592ef19cb5517a44845a",
+      "size": 1114
+     }
+    ],
+    "name": "cape-verde.tar.zst",
+    "sha256": "3c9e1a5dcbb172576d1c9ae0c7b38b532601c9a1625e191eb60b152cdd1445b6",
+    "size": 3971527
+   },
+   "epoch": "16e1aa0bb8f5b7bc",
+   "epoch_started": "2026-12-21T08:39:15Z",
+   "files": {
+    "areas": {
+     "name": "cape-verde.areas",
+     "sha256": "27bca994367de051c8a2dcde65763c66df9bb0fa560c6e3e9baaacade828ef6a",
+     "size": 4435
+    },
+    "hxb": {
+     "logical_sha256": "0a1bb73f3c9e0318b730254050c7672a6b06141026891e1a642e6069dd3d48ac",
+     "name": "cape-verde.1m.hxb",
+     "sha256": "c5113f04e97dc2147afb8fd03e91df9add9d7daa8cf866c799d117c6a0fffb6b",
+     "size": 3288207
+    },
+    "route": {
+     "name": "cape-verde.route",
+     "sha256": "27fd7714c8648362fb8909262d4002f986b71594408265cf2b820c2a7e82a78c",
+     "size": 676376
+    },
+    "search": {
+     "name": "cape-verde.search",
+     "sha256": "089cca54ed25a9894210e8693c2bf5887d65256b1a4f2c4172062ff4c969587d",
+     "size": 411713
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "010a85835517a5d67062ce645755d31b51aaa51d2675dad8ca15fdb272f9f2a6",
+      "from": "20261229T1100Z",
+      "name": "cape-verde.areas.from-010a85835517.patch",
+      "sha256": "cfaa15deee27aafe4f18c9f7eba285596f2a3e9715af987e9709afafb48987cd",
+      "size": 122
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "16ac77b2d2982688a7902dc38d78c5efcef946c328dde078bb2b52852f4847bf",
+      "from": "20261229T1100Z",
+      "name": "cape-verde.1m.from-16ac77b2d298.patch",
+      "sha256": "01cb4871911c568c3176b4c95cf50a1f48d68bfdbcae85f9dc0663c5684b60f2",
+      "size": 90236
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "14498b7e49062e20cfad475d324a825f0b9ce836192f7048d517a98be1fdee91",
+      "from": "20261229T1100Z",
+      "name": "cape-verde.route.from-14498b7e4906.patch",
+      "sha256": "ea004c9f6a8d5fa655d8bcf78b98aef69cc4ceb66c676243b0d9853a69c288b8",
+      "size": 2195
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "bb81272117e149d4cd4da48b6e289f9bea47749b21f0ffb790d9a83696b6a48a",
+      "from": "20261229T1100Z",
+      "name": "cape-verde.search.from-bb81272117e1.patch",
+      "sha256": "b0a01a79cd326df03d484b52ae52505fa2906e16e39cd8d684dd1df9958faca3",
+      "size": 683
+     }
+    ]
+   },
+   "region": "cape-verde",
+   "release": "data-2026-12-30-r52789534536",
+   "sequenceNumber": 125337,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-30T16:00:00Z"
+  }
+ ],
+ "day": "20261230",
+ "epoch": "16e1aa0bb8f5b7bc",
+ "region": "cape-verde",
+ "schema": 1
+}
