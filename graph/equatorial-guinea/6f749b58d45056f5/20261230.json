@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261230T1600Z",
+   "built": "2026-12-30T16:38:49Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "equatorial-guinea.1m.hxb",
+      "sha256": "c1aca546a7115a84913d87d21f1d82bd70b332f0567e6e1ae179d67edf639022",
+      "size": 1792491
+     },
+     {
+      "name": "equatorial-guinea.route",
+      "sha256": "bcb4c1a67d1bdf081ef3e1ca4054c5c530a2ec300cbdc4736aaa13cd524f8b67",
+      "size": 313024
+     },
+     {
+      "name": "equatorial-guinea.areas",
+      "sha256": "e868a519f1d6be39932e1d2821271484beef544d71e47fe2a80fcc66a0be9b3f",
+      "size": 4888
+     },
+     {
+      "name": "equatorial-guinea.search",
+      "sha256": "f3f566772f4fc10925c3897bcc1a28a2db57f799fb99bae281cf5c6a80d94410",
+      "size": 119864
+     },
+     {
+      "name": "equatorial-guinea.coverage.geojson",
+      "sha256": "b681d31341c54f63f9eacbc27031d3e5ec1a74b634d8f654703a2044c44c9b57",
+      "size": 2837
+     }
+    ],
+    "name": "equatorial-guinea.tar.zst",
+    "sha256": "1c376d0912cd8a94f08ea687127e53967f0d9c28fe6dd862ccc80955df622eb9",
+    "size": 2075368
+   },
+   "epoch": "6f749b58d45056f5",
+   "epoch_started": "2026-12-21T08:42:53Z",
+   "files": {
+    "areas": {
+     "name": "equatorial-guinea.areas",
+     "sha256": "e868a519f1d6be39932e1d2821271484beef544d71e47fe2a80fcc66a0be9b3f",
+     "size": 4888
+    },
+    "hxb": {
+     "logical_sha256": "f9926df71c720eeb5b05e008ea301d829bdcc677af596b0b4324e765abad44c6",
+     "name": "equatorial-guinea.1m.hxb",
+     "sha256": "c1aca546a7115a84913d87d21f1d82bd70b332f0567e6e1ae179d67edf639022",
+     "size": 1792491
+    },
+    "route": {
+     "name": "equatorial-guinea.route",
+     "sha256": "bcb4c1a67d1bdf081ef3e1ca4054c5c530a2ec300cbdc4736aaa13cd524f8b67",
+     "size": 313024
+    },
+    "search": {
+     "name": "equatorial-guinea.search",
+     "sha256": "f3f566772f4fc10925c3897bcc1a28a2db57f799fb99bae281cf5c6a80d94410",
+     "size": 119864
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "87ee24b041951445d03b7e29fc09ea1fd6ff7c6fcadaa92ebf50d371965c1938",
+      "from": "20261229T1100Z",
+      "name": "equatorial-guinea.areas.from-87ee24b04195.patch",
+      "sha256": "997dccf0249f0ceed2a41d1c0e4ea62464549da8062458f807f929c035733dea",
+      "size": 121
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "749f50569c0407c5beb8f26b879b25552880d38772cf708d9bf8f875d28a6002",
+      "from": "20261229T1100Z",
+      "name": "equatorial-guinea.1m.from-749f50569c04.patch",
+      "sha256": "64a347ec40640840551bee5ca389bf49448f2cac71f05dec8dbe3084305c8bcd",
+      "size": 31465
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "9d31a5d4b40a2e957d8cc4f5d3b3a74a250efad924303c351ce548ce50f66c62",
+      "from": "20261229T1100Z",
+      "name": "equatorial-guinea.route.from-9d31a5d4b40a.patch",
+      "sha256": "cc22e55aedaeb2c6464e0f117d05e2c4f5fbcc8b00bbc904673d8b34fe106c69",
+      "size": 1692
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "7467b0e1f672c55db24d04f4d6709bc7b551e95ac17f9d191202014731ed68c5",
+      "from": "20261229T1100Z",
+      "name": "equatorial-guinea.search.from-7467b0e1f672.patch",
+      "sha256": "48ff2c197473a5d7f6a1d9dbe44c425efe5be217497952cf8475598e2a8b6c72",
+      "size": 627
+     }
+    ]
+   },
+   "region": "equatorial-guinea",
+   "release": "data-2026-12-30-r52789534536",
+   "sequenceNumber": 125337,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-30T16:00:00Z"
+  }
+ ],
+ "day": "20261230",
+ "epoch": "6f749b58d45056f5",
+ "region": "equatorial-guinea",
+ "schema": 1
+}
