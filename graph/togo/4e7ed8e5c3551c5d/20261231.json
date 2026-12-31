@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261231T1100Z",
+   "built": "2026-12-31T11:29:44Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "togo.1m.hxb",
+      "sha256": "cef1b68ac013a2ffbe5cd21e5ef7281dac8a87afc7731ba0972bba8fc0b59b2b",
+      "size": 15077315
+     },
+     {
+      "name": "togo.route",
+      "sha256": "02a79ef25950a6eaf358dabb171be0652e3945c6da51999160de2de806714548",
+      "size": 4513864
+     },
+     {
+      "name": "togo.areas",
+      "sha256": "e89d7fae64b9ad9fe706e9f9c9750db5825d3383abe25eef0455a9eacf73ac8c",
+      "size": 7883
+     },
+     {
+      "name": "togo.search",
+      "sha256": "b96ae609ab96821c5e62915f3f0c51f186ed0dc0c749c8290ec7912112e7595a",
+      "size": 1617101
+     },
+     {
+      "name": "togo.coverage.geojson",
+      "sha256": "41ceccb6fbd1dc9e182334c3f7b8a3213a2ba52a3a20f1c4460764c3fcafa4ca",
+      "size": 4803
+     }
+    ],
+    "name": "togo.tar.zst",
+    "sha256": "099292cc1265c393b63338a0eff1c90613503191b625683240d227753be5b942",
+    "size": 19040079
+   },
+   "epoch": "4e7ed8e5c3551c5d",
+   "epoch_started": "2026-12-21T08:34:15Z",
+   "files": {
+    "areas": {
+     "name": "togo.areas",
+     "sha256": "e89d7fae64b9ad9fe706e9f9c9750db5825d3383abe25eef0455a9eacf73ac8c",
+     "size": 7883
+    },
+    "hxb": {
+     "logical_sha256": "e241e06e80e628c3ad57fbdeba8af65f3c41111b790c6453c05f1ab52b5a8928",
+     "name": "togo.1m.hxb",
+     "sha256": "cef1b68ac013a2ffbe5cd21e5ef7281dac8a87afc7731ba0972bba8fc0b59b2b",
+     "size": 15077315
+    },
+    "route": {
+     "name": "togo.route",
+     "sha256": "02a79ef25950a6eaf358dabb171be0652e3945c6da51999160de2de806714548",
+     "size": 4513864
+    },
+    "search": {
+     "name": "togo.search",
+     "sha256": "b96ae609ab96821c5e62915f3f0c51f186ed0dc0c749c8290ec7912112e7595a",
+     "size": 1617101
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "5d3df320be2d719c8d4563a44b110cdc188261ebab637e7743f87d6c47a46081",
+      "from": "20261230T1600Z",
+      "name": "togo.areas.from-5d3df320be2d.patch",
+      "sha256": "066f1c1d5d0d28300721662906a55c4ffa0cfbe2ef2501789f7eeb0a9651af0c",
+      "size": 124
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "98695b779422ba75e5347d44a0e2d549fac3ad010c37954793aedc1f5e22b1fa",
+      "from": "20261230T1600Z",
+      "name": "togo.1m.from-98695b779422.patch",
+      "sha256": "992b1fd8a271dcb39e88f3fc30380031c3b3b0cb1cf029b1c692504949262c73",
+      "size": 94400
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "5863375fc62c3ca8f447093f7b497fe9fc9844a411edbc3ddd8db1547b8fa1d8",
+      "from": "20261230T1600Z",
+      "name": "togo.route.from-5863375fc62c.patch",
+      "sha256": "27b50fe44ac426f8fe69ca445084969c974ece0df4d5ea3a011067fca0648276",
+      "size": 4338
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "2b2e59ad446c6c541e881f5ea2b0f940c5b691a339522e1da99df128d885e68a",
+      "from": "20261230T1600Z",
+      "name": "togo.search.from-2b2e59ad446c.patch",
+      "sha256": "b6ffd455ffcadc4a29a5bc7ee15a8d84d893d7a0e5c7ac632f23ffdc4cc54eb1",
+      "size": 634
+     }
+    ]
+   },
+   "region": "togo",
+   "release": "data-2026-12-31-r52954400894",
+   "sequenceNumber": 125356,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-31T11:00:00Z"
+  }
+ ],
+ "day": "20261231",
+ "epoch": "4e7ed8e5c3551c5d",
+ "region": "togo",
+ "schema": 1
+}
