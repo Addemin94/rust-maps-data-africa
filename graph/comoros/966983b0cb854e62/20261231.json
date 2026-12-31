@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261231T1100Z",
+   "built": "2026-12-31T11:33:34Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "comoros.1m.hxb",
+      "sha256": "2c98175f711e22f53e0b59e5b848b0088b826b681ced4726b1d20d93e64327db",
+      "size": 1047917
+     },
+     {
+      "name": "comoros.route",
+      "sha256": "65802451098c90715fdafb3358deb75a95b102e5f77535a7892c6e5e8474a75b",
+      "size": 109072
+     },
+     {
+      "name": "comoros.areas",
+      "sha256": "ee4115c43ac8a48d54fb48bdfc05d64fdb9a6480400af890bce03faac9fd7242",
+      "size": 4623
+     },
+     {
+      "name": "comoros.search",
+      "sha256": "fa1e4bc2a93d2bc2bfce1c4952e0226ef499f89410a19369ad4b7ec6e017c608",
+      "size": 174896
+     },
+     {
+      "name": "comoros.coverage.geojson",
+      "sha256": "7544afd7892d00a2cbc55362d94e6ef57c2140fcd8c4e63b4cbbb32dda54212c",
+      "size": 871
+     }
+    ],
+    "name": "comoros.tar.zst",
+    "sha256": "d02bf661deb0fae85d20ca4e143afac01f30c794c8146e8897122a660f75d092",
+    "size": 1209026
+   },
+   "epoch": "966983b0cb854e62",
+   "epoch_started": "2026-12-21T08:42:52Z",
+   "files": {
+    "areas": {
+     "name": "comoros.areas",
+     "sha256": "ee4115c43ac8a48d54fb48bdfc05d64fdb9a6480400af890bce03faac9fd7242",
+     "size": 4623
+    },
+    "hxb": {
+     "logical_sha256": "31ee372472ab375c80407d8fb53f56a9f8f261899f2430a22f4f239464d19a7d",
+     "name": "comoros.1m.hxb",
+     "sha256": "2c98175f711e22f53e0b59e5b848b0088b826b681ced4726b1d20d93e64327db",
+     "size": 1047917
+    },
+    "route": {
+     "name": "comoros.route",
+     "sha256": "65802451098c90715fdafb3358deb75a95b102e5f77535a7892c6e5e8474a75b",
+     "size": 109072
+    },
+    "search": {
+     "name": "comoros.search",
+     "sha256": "fa1e4bc2a93d2bc2bfce1c4952e0226ef499f89410a19369ad4b7ec6e017c608",
+     "size": 174896
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "42c56dca6bebfeb21e590e9b79de64abc37540c06229400e3587301e89b20706",
+      "from": "20261230T1600Z",
+      "name": "comoros.areas.from-42c56dca6beb.patch",
+      "sha256": "6725ee905ddc4b01d4b01c9e0c9e54702edb87175586953e08965864ed5c91f2",
+      "size": 111
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "0e1ce002ee8bb2da3779b97f7da17210fe51507138e1abd1ddb58f10bbbd3d01",
+      "from": "20261230T1600Z",
+      "name": "comoros.1m.from-0e1ce002ee8b.patch",
+      "sha256": "4340144a82d42698212c482d1407b17a90eb42035f117730447948923a66be7f",
+      "size": 4511
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "44b7dc5737e62fc5edf3629daec46e246074236975eb1a4317cce77efe8f5eb8",
+      "from": "20261230T1600Z",
+      "name": "comoros.route.from-44b7dc5737e6.patch",
+      "sha256": "19b16a81b442f2d60c0eda9e0c7560058a9401ce58abb1c4712992cf2de00668",
+      "size": 1623
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "bf881926d55dc46804ad2cfa40d57351238181dd57f5e84399f0ac8bf5b9fe23",
+      "from": "20261230T1600Z",
+      "name": "comoros.search.from-bf881926d55d.patch",
+      "sha256": "b8c08fe7121a6d91b09d220e25ea93579c0fb111cb470316c7981da6e312fff8",
+      "size": 590
+     }
+    ]
+   },
+   "region": "comoros",
+   "release": "data-2026-12-31-r52954400894",
+   "sequenceNumber": 125356,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-31T11:00:00Z"
+  }
+ ],
+ "day": "20261231",
+ "epoch": "966983b0cb854e62",
+ "region": "comoros",
+ "schema": 1
+}
