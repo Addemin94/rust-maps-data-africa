@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270101T1600Z",
+   "built": "2027-01-01T17:13:47Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "congo-brazzaville.1m.hxb",
+      "sha256": "f73b81cb743f8ceac45fd876f63154170e2d804a696383d39d376e99cde0ceae",
+      "size": 9471821
+     },
+     {
+      "name": "congo-brazzaville.route",
+      "sha256": "cff9028e245a13432ce1e2fb4e87eea066a4672df5d869447d70b7894de47b21",
+      "size": 2135608
+     },
+     {
+      "name": "congo-brazzaville.areas",
+      "sha256": "8f9063d3c93f4f93b6737e2d2de7b9f649404878ccac61f8ae0c10e499e627a1",
+      "size": 11129
+     },
+     {
+      "name": "congo-brazzaville.search",
+      "sha256": "b63f0a266e7f4f1f84d2fbf75d699c14d80c4a3f5d56e977b22e30603c8673a0",
+      "size": 838092
+     },
+     {
+      "name": "congo-brazzaville.coverage.geojson",
+      "sha256": "99ee8dad93f7dbcc1af047076440c75ce505b754262176f9bc13f4e49ff96556",
+      "size": 10061
+     }
+    ],
+    "name": "congo-brazzaville.tar.zst",
+    "sha256": "7185bd9c7a76de030a79be5d63e4e83126fd703e7041ca433e0c7415ffdde1c9",
+    "size": 11376938
+   },
+   "epoch": "3f5b73866410d833",
+   "epoch_started": "2026-12-21T08:36:58Z",
+   "files": {
+    "areas": {
+     "name": "congo-brazzaville.areas",
+     "sha256": "8f9063d3c93f4f93b6737e2d2de7b9f649404878ccac61f8ae0c10e499e627a1",
+     "size": 11129
+    },
+    "hxb": {
+     "logical_sha256": "9fd97da497bf3a554483a3922b29e569b1eba1db56fd9ffe0569807d710da028",
+     "name": "congo-brazzaville.1m.hxb",
+     "sha256": "f73b81cb743f8ceac45fd876f63154170e2d804a696383d39d376e99cde0ceae",
+     "size": 9471821
+    },
+    "route": {
+     "name": "congo-brazzaville.route",
+     "sha256": "cff9028e245a13432ce1e2fb4e87eea066a4672df5d869447d70b7894de47b21",
+     "size": 2135608
+    },
+    "search": {
+     "name": "congo-brazzaville.search",
+     "sha256": "b63f0a266e7f4f1f84d2fbf75d699c14d80c4a3f5d56e977b22e30603c8673a0",
+     "size": 838092
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "67e0865197c7a2f1b094b9793510ec1905aba49150f4f8af30c3f28500e9b0e0",
+      "from": "20261231T1100Z",
+      "name": "congo-brazzaville.areas.from-67e0865197c7.patch",
+      "sha256": "98b0cb3b9400943e98c82762f81d25b323f48eefd060ac4f7fa1ba77759fc3cc",
+      "size": 121
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "9bd200b3a2501773e414374c9614abde5736ad32e9e8d7d10e27b1676d6cf747",
+      "from": "20261231T1100Z",
+      "name": "congo-brazzaville.1m.from-9bd200b3a250.patch",
+      "sha256": "0b2415f912c99aba5626a015e9a9f92cdf656f0cae401d2769fa8b0c0c93849e",
+      "size": 4831
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "f343c580b6621f086a05b987132641982789f0eb013b3313441631ceea40c217",
+      "from": "20261231T1100Z",
+      "name": "congo-brazzaville.route.from-f343c580b662.patch",
+      "sha256": "1516712eaa3cca8b309a19ec8d6b899c09b9ade1abf216501178fba3f2a77e3f",
+      "size": 1786
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "17880edd2842751865338b2f7a954cf71f20856937333689060d7256e296d59e",
+      "from": "20261231T1100Z",
+      "name": "congo-brazzaville.search.from-17880edd2842.patch",
+      "sha256": "f9d7fcb7d5074562e9b27581a4ae176ce62a32e9bb115feaeef81eb7b614692e",
+      "size": 602
+     }
+    ]
+   },
+   "region": "congo-brazzaville",
+   "release": "data-2027-01-01-r53169423249",
+   "sequenceNumber": 125385,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-01T16:00:00Z"
+  }
+ ],
+ "day": "20270101",
+ "epoch": "3f5b73866410d833",
+ "region": "congo-brazzaville",
+ "schema": 1
+}
