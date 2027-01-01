@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270101T1600Z",
+   "built": "2027-01-01T17:16:22Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "sao-tome-and-principe.1m.hxb",
+      "sha256": "91d8513126e6fc9d21d2ac50c25f1710c66dd092210ca456742eb6b055dfd795",
+      "size": 430911
+     },
+     {
+      "name": "sao-tome-and-principe.route",
+      "sha256": "d9731838fd093b47fa464eb6c5ee8ac14e1524caa6006dc1910648dd5cf8c480",
+      "size": 58560
+     },
+     {
+      "name": "sao-tome-and-principe.areas",
+      "sha256": "d11272490d097ce1776b093e1cd473f809d2a99a56a23962b3e4716039698b26",
+      "size": 2262
+     },
+     {
+      "name": "sao-tome-and-principe.search",
+      "sha256": "05bae13c896a4a1a438a953f7337f0c358dd714e2b3eb20e0c56ada4908eb10d",
+      "size": 93318
+     },
+     {
+      "name": "sao-tome-and-principe.coverage.geojson",
+      "sha256": "39e8779b8cbb3c262fe3c1517edea80b533f09eac5ca09938e1bdf57303e2b69",
+      "size": 799
+     }
+    ],
+    "name": "sao-tome-and-principe.tar.zst",
+    "sha256": "2e02970201f9c543a18438ff57fde9eacdc9eae14af9190228677fb288f0b15f",
+    "size": 524842
+   },
+   "epoch": "d493684523191037",
+   "epoch_started": "2026-12-21T08:43:55Z",
+   "files": {
+    "areas": {
+     "name": "sao-tome-and-principe.areas",
+     "sha256": "d11272490d097ce1776b093e1cd473f809d2a99a56a23962b3e4716039698b26",
+     "size": 2262
+    },
+    "hxb": {
+     "logical_sha256": "55b91c2af716f26933a907b4bedf8bbd9dfd4468fcd2c8a26ac74d1b5b0d2a4d",
+     "name": "sao-tome-and-principe.1m.hxb",
+     "sha256": "91d8513126e6fc9d21d2ac50c25f1710c66dd092210ca456742eb6b055dfd795",
+     "size": 430911
+    },
+    "route": {
+     "name": "sao-tome-and-principe.route",
+     "sha256": "d9731838fd093b47fa464eb6c5ee8ac14e1524caa6006dc1910648dd5cf8c480",
+     "size": 58560
+    },
+    "search": {
+     "name": "sao-tome-and-principe.search",
+     "sha256": "05bae13c896a4a1a438a953f7337f0c358dd714e2b3eb20e0c56ada4908eb10d",
+     "size": 93318
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "62f8fdbc8b20105c55d962826b8d88a839e509fae1535ba57a71ac4cf882bc1a",
+      "from": "20261231T1100Z",
+      "name": "sao-tome-and-principe.areas.from-62f8fdbc8b20.patch",
+      "sha256": "99c4069eb8567d82b583cfee0280b4d8729ebf58b27201ebf304d3d66487adbb",
+      "size": 121
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "6220c967094b84804a33c424ef6b9bcc33dcbfc173d33978d85b05b39dda71ab",
+      "from": "20261231T1100Z",
+      "name": "sao-tome-and-principe.1m.from-6220c967094b.patch",
+      "sha256": "32a4dd9df734d7bfaf71e4384c3b8b643ed3f02ecfa62df10fcaf69f309874e1",
+      "size": 46164
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "d58d6f59596271025d48e1c883a1d75e2926401acd5a05f3fab02ebb672a14d0",
+      "from": "20261231T1100Z",
+      "name": "sao-tome-and-principe.route.from-d58d6f595962.patch",
+      "sha256": "9c28e26c9fbbf7216189c3973b3f17ea4b3ad7d0569ef3b660109201ce65cbf0",
+      "size": 1498
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "40334ca0d38a9cd950a01ea987ff2ecd87fd3e9abc181fada4803940211e03f1",
+      "from": "20261231T1100Z",
+      "name": "sao-tome-and-principe.search.from-40334ca0d38a.patch",
+      "sha256": "32994aebe8c5f4c80080234641f9596896030e1a713639feebacde80e34a3487",
+      "size": 607
+     }
+    ]
+   },
+   "region": "sao-tome-and-principe",
+   "release": "data-2027-01-01-r53169423249",
+   "sequenceNumber": 125385,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-01T16:00:00Z"
+  }
+ ],
+ "day": "20270101",
+ "epoch": "d493684523191037",
+ "region": "sao-tome-and-principe",
+ "schema": 1
+}
