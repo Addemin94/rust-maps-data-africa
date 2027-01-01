@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270101T1600Z",
+   "built": "2027-01-01T17:08:12Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "south-sudan.1m.hxb",
+      "sha256": "1d27c6be514412aa1b81bbc671c484ab7065bb22b8311017fa7ed8f7690fcbc9",
+      "size": 29496525
+     },
+     {
+      "name": "south-sudan.route",
+      "sha256": "84d79f9705acf716760a5ba687912956e75db827259782cf451eec57dc43353c",
+      "size": 6264400
+     },
+     {
+      "name": "south-sudan.areas",
+      "sha256": "7d80a4f6cf02f4ffca4ea239a24af419c68f7eb468589110a26b6e155bf74b90",
+      "size": 12762
+     },
+     {
+      "name": "south-sudan.search",
+      "sha256": "615e93081c21707186d24e4806c828e2e6fd294776a1ccab96a008a83a3b35ef",
+      "size": 491612
+     },
+     {
+      "name": "south-sudan.coverage.geojson",
+      "sha256": "adb7235ccd811bcab13272db2a531c056bfb110d1350a00a3275cae1c4537bda",
+      "size": 7747
+     }
+    ],
+    "name": "south-sudan.tar.zst",
+    "sha256": "a4fe7fbc38a690f13d4f321070fb19cd8bbbd224f39258969ecf764ac6679ca8",
+    "size": 34171691
+   },
+   "epoch": "16db9fcd2f643e7a",
+   "epoch_started": "2026-12-21T08:26:55Z",
+   "files": {
+    "areas": {
+     "name": "south-sudan.areas",
+     "sha256": "7d80a4f6cf02f4ffca4ea239a24af419c68f7eb468589110a26b6e155bf74b90",
+     "size": 12762
+    },
+    "hxb": {
+     "logical_sha256": "0fc47e47ef5d3e96e0839b15953c19bec3e6364b609c5f892ff3b055e22e35a9",
+     "name": "south-sudan.1m.hxb",
+     "sha256": "1d27c6be514412aa1b81bbc671c484ab7065bb22b8311017fa7ed8f7690fcbc9",
+     "size": 29496525
+    },
+    "route": {
+     "name": "south-sudan.route",
+     "sha256": "84d79f9705acf716760a5ba687912956e75db827259782cf451eec57dc43353c",
+     "size": 6264400
+    },
+    "search": {
+     "name": "south-sudan.search",
+     "sha256": "615e93081c21707186d24e4806c828e2e6fd294776a1ccab96a008a83a3b35ef",
+     "size": 491612
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "ac11d3161ba40c61c61c6203f38a2a5897e37fe9d34e3732c7c43fafc3341058",
+      "from": "20261231T1100Z",
+      "name": "south-sudan.areas.from-ac11d3161ba4.patch",
+      "sha256": "7fc59690ef09466c3430276b7b3e35503c2f6e88d306f3a464cb5ebce904f099",
+      "size": 166
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "18b5d7bd357625a66c066f7617810ee28dc27ba86777ce80007fd6c75dddc978",
+      "from": "20261231T1100Z",
+      "name": "south-sudan.1m.from-18b5d7bd3576.patch",
+      "sha256": "54bb0ee80bfd887e8c18ba7e2ad498e5eb331785dd76c22f1a1ca6ab8b3ec424",
+      "size": 538676
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "18ea8df71f0497f12cb8f4e67bd6e0583a0c12c23aab5f9c0c7d80fac0ae4267",
+      "from": "20261231T1100Z",
+      "name": "south-sudan.route.from-18ea8df71f04.patch",
+      "sha256": "e44164c5b19e07d6de339ca8115bdaae59b1e50b2f0038b95ae8f9d64c354268",
+      "size": 18048
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "1ec1065fb20a0f34e04955174f1bc2943eee070cbdcc1a130bf2cb6f7f019580",
+      "from": "20261231T1100Z",
+      "name": "south-sudan.search.from-1ec1065fb20a.patch",
+      "sha256": "e8905c6ebcd5588321880617d7d0b6f2944d022231742f21bfb9270d6f8bf9bb",
+      "size": 1020
+     }
+    ]
+   },
+   "region": "south-sudan",
+   "release": "data-2027-01-01-r53169423249",
+   "sequenceNumber": 125385,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-01T16:00:00Z"
+  }
+ ],
+ "day": "20270101",
+ "epoch": "16db9fcd2f643e7a",
+ "region": "south-sudan",
+ "schema": 1
+}
