@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270101T1600Z",
+   "built": "2027-01-01T17:11:55Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "namibia.1m.hxb",
+      "sha256": "8c2d67df1a52aa04d04b601026ce3a08551b7de43db971a96bf5139d85116b7a",
+      "size": 14549347
+     },
+     {
+      "name": "namibia.route",
+      "sha256": "768081ae2acbb142883d37dea69fc00160c659069c34b39a5b2c7270ae355231",
+      "size": 2908872
+     },
+     {
+      "name": "namibia.areas",
+      "sha256": "a53210409a795c4c1ece3b3e811bcfa41975f7899cf109c430cae71cd5820675",
+      "size": 3366
+     },
+     {
+      "name": "namibia.search",
+      "sha256": "8c7faa3fc0d1e6ee8f4e2f8c78baf9febbac2ea79bdc9d5e9d9d45b1b20e3900",
+      "size": 1644123
+     },
+     {
+      "name": "namibia.coverage.geojson",
+      "sha256": "96dcb1c56a33da0fac3ffd641013ea41ce492a14a0a58ba66fef51c781b1394a",
+      "size": 6056
+     }
+    ],
+    "name": "namibia.tar.zst",
+    "sha256": "528508c7cd3371c187509592d866b9ee1c21ce6be5728925d876b05dcbf98387",
+    "size": 17427726
+   },
+   "epoch": "409e0ddcca4f29fe",
+   "epoch_started": "2026-12-21T08:34:24Z",
+   "files": {
+    "areas": {
+     "name": "namibia.areas",
+     "sha256": "a53210409a795c4c1ece3b3e811bcfa41975f7899cf109c430cae71cd5820675",
+     "size": 3366
+    },
+    "hxb": {
+     "logical_sha256": "1375c21b39247e85ecb46fc56ae5e0c0f0442d7940d4ce74425b4160cb8e3038",
+     "name": "namibia.1m.hxb",
+     "sha256": "8c2d67df1a52aa04d04b601026ce3a08551b7de43db971a96bf5139d85116b7a",
+     "size": 14549347
+    },
+    "route": {
+     "name": "namibia.route",
+     "sha256": "768081ae2acbb142883d37dea69fc00160c659069c34b39a5b2c7270ae355231",
+     "size": 2908872
+    },
+    "search": {
+     "name": "namibia.search",
+     "sha256": "8c7faa3fc0d1e6ee8f4e2f8c78baf9febbac2ea79bdc9d5e9d9d45b1b20e3900",
+     "size": 1644123
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "3d9149ed208c1efd667c385caf49a677b7e40a7941b3bcd0123e904a809ab74b",
+      "from": "20261231T1100Z",
+      "name": "namibia.areas.from-3d9149ed208c.patch",
+      "sha256": "89b761c387d6e95edb4827541ea0bb05191f5a2d915eb38c57ac32b5ea53028a",
+      "size": 125
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "cf92f0725e2669daa9f024699b682c16892e72726707c95da05fa113e01d5a4b",
+      "from": "20261231T1100Z",
+      "name": "namibia.1m.from-cf92f0725e26.patch",
+      "sha256": "1076978274af8e95676f1341f19e2ed2536d4f4ad3c5e2583ea82ff50016f729",
+      "size": 383663
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "89488d7ea44cbd180589ebf64a15404b865c6f0dfdbd3c388c9330536c2f9e04",
+      "from": "20261231T1100Z",
+      "name": "namibia.route.from-89488d7ea44c.patch",
+      "sha256": "8616d3a63b76b04df44b88d947a9fb6c09c6098390ffe5b0629028f08283b6c4",
+      "size": 8006
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "a538a8d2190502a661a3b3f3f9216b4e647450de1726b16ac0f355fc814dc435",
+      "from": "20261231T1100Z",
+      "name": "namibia.search.from-a538a8d21905.patch",
+      "sha256": "2d6d04ace91e77e1b0359138bbf96bc240c109328f6ad9a4385926bce0b38d12",
+      "size": 739
+     }
+    ]
+   },
+   "region": "namibia",
+   "release": "data-2027-01-01-r53169423249",
+   "sequenceNumber": 125385,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-01T16:00:00Z"
+  }
+ ],
+ "day": "20270101",
+ "epoch": "409e0ddcca4f29fe",
+ "region": "namibia",
+ "schema": 1
+}
