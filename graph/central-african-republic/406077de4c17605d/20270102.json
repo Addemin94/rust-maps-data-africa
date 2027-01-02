@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270102T1000Z",
+   "built": "2027-01-02T10:46:28Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "central-african-republic.1m.hxb",
+      "sha256": "e4b2589f6babac6d3bf8bebc366f847e7a2ee14b72093a32237124bc74b80b30",
+      "size": 31664637
+     },
+     {
+      "name": "central-african-republic.route",
+      "sha256": "4d72b2a1377213b5075e9e8efdfee1c0c9fe922a32cf0242c4e13c97074df053",
+      "size": 2974216
+     },
+     {
+      "name": "central-african-republic.areas",
+      "sha256": "89c00a2bfe90c295ee13a071fbfb0c3b17509b31eb4c33c3442fbc1944b81b0e",
+      "size": 5480
+     },
+     {
+      "name": "central-african-republic.search",
+      "sha256": "e391cf14bdfc848b7c7ba7e71afdaa7cbab4ead8a68948ae1b2d8fbcbb4ec548",
+      "size": 494125
+     },
+     {
+      "name": "central-african-republic.coverage.geojson",
+      "sha256": "ea2fe6fa3b3cf88f7be7b3a179fad7d80e3b394685e188b5d9a305ff4ce4e653",
+      "size": 9958
+     }
+    ],
+    "name": "central-african-republic.tar.zst",
+    "sha256": "7c2896ae64c9606e7e8e1fd62b262bc87b1f9bf9514b316fba0bc82aca326263",
+    "size": 33943751
+   },
+   "epoch": "406077de4c17605d",
+   "epoch_started": "2026-12-21T08:29:26Z",
+   "files": {
+    "areas": {
+     "name": "central-african-republic.areas",
+     "sha256": "89c00a2bfe90c295ee13a071fbfb0c3b17509b31eb4c33c3442fbc1944b81b0e",
+     "size": 5480
+    },
+    "hxb": {
+     "logical_sha256": "800e71f148ad322c767ed8d27af2153f2f8f356b6d2aabf582212b6fcb978dc3",
+     "name": "central-african-republic.1m.hxb",
+     "sha256": "e4b2589f6babac6d3bf8bebc366f847e7a2ee14b72093a32237124bc74b80b30",
+     "size": 31664637
+    },
+    "route": {
+     "name": "central-african-republic.route",
+     "sha256": "4d72b2a1377213b5075e9e8efdfee1c0c9fe922a32cf0242c4e13c97074df053",
+     "size": 2974216
+    },
+    "search": {
+     "name": "central-african-republic.search",
+     "sha256": "e391cf14bdfc848b7c7ba7e71afdaa7cbab4ead8a68948ae1b2d8fbcbb4ec548",
+     "size": 494125
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "89c00a2bfe90c295ee13a071fbfb0c3b17509b31eb4c33c3442fbc1944b81b0e",
+      "from": "20270101T1600Z",
+      "name": "central-african-republic.areas.from-89c00a2bfe90.patch",
+      "sha256": "fb19da3b18433d3767bb4e7f581def9009b4d5264c611725ae68ef312b98a86a",
+      "size": 108
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "e4b2589f6babac6d3bf8bebc366f847e7a2ee14b72093a32237124bc74b80b30",
+      "from": "20270101T1600Z",
+      "name": "central-african-republic.1m.from-e4b2589f6bab.patch",
+      "sha256": "d7c82448e9ea8a4223f675590de7fc143a5973e74640137e83bc51947a8ddffa",
+      "size": 1002
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "52073d657ee3e5e8dc37e221dc3ac43bdc65bdfd0add70188b73f4e5196facef",
+      "from": "20270101T1600Z",
+      "name": "central-african-republic.route.from-52073d657ee3.patch",
+      "sha256": "1370154759f009340d70671283426dd197310ab2369c21ddc010d5770f10014f",
+      "size": 2358
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "e391cf14bdfc848b7c7ba7e71afdaa7cbab4ead8a68948ae1b2d8fbcbb4ec548",
+      "from": "20270101T1600Z",
+      "name": "central-african-republic.search.from-e391cf14bdfc.patch",
+      "sha256": "dabe929896dcbc3a1d881834c1644d50bca1bd20005ba6caa80799ff7b72f012",
+      "size": 590
+     }
+    ]
+   },
+   "region": "central-african-republic",
+   "release": "data-2027-01-02-r53285259353",
+   "sequenceNumber": 125403,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-02T10:00:00Z"
+  }
+ ],
+ "day": "20270102",
+ "epoch": "406077de4c17605d",
+ "region": "central-african-republic",
+ "schema": 1
+}
