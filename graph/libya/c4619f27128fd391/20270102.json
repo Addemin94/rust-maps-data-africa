@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270102T1000Z",
+   "built": "2027-01-02T10:48:42Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "libya.1m.hxb",
+      "sha256": "b55c1ec545fa443373d7a4a8e651b1578183ebab5b2745647e0db23a086463c1",
+      "size": 19702896
+     },
+     {
+      "name": "libya.route",
+      "sha256": "d1c708c1194e24ad8a853fc127bc700a0d280791745bd6908d4584406199e33e",
+      "size": 9445304
+     },
+     {
+      "name": "libya.areas",
+      "sha256": "846ff929a53142c54cd38f11b0f54d54778ed0eb5690fea61144f279a3545d5f",
+      "size": 1754
+     },
+     {
+      "name": "libya.search",
+      "sha256": "3d21f228f8f56133d22a0bd45c5822f05a2212f148ec3a3a40be5f5c4b999e0d",
+      "size": 3606793
+     },
+     {
+      "name": "libya.coverage.geojson",
+      "sha256": "ba604c93b53b9e588790b50fddd2d9dac1e96d503d800a73021f176f9a358ab4",
+      "size": 44908
+     }
+    ],
+    "name": "libya.tar.zst",
+    "sha256": "a1cf553b2b87996e31583c9f4ead5d1e70e834fd3ed75cb0d2940b52ca980d4e",
+    "size": 27628010
+   },
+   "epoch": "c4619f27128fd391",
+   "epoch_started": "2026-12-21T08:33:18Z",
+   "files": {
+    "areas": {
+     "name": "libya.areas",
+     "sha256": "846ff929a53142c54cd38f11b0f54d54778ed0eb5690fea61144f279a3545d5f",
+     "size": 1754
+    },
+    "hxb": {
+     "logical_sha256": "8dcd3f4a71432464fd5a97e35d9877cc79a7b01392359fa1f9df18630d4988b4",
+     "name": "libya.1m.hxb",
+     "sha256": "b55c1ec545fa443373d7a4a8e651b1578183ebab5b2745647e0db23a086463c1",
+     "size": 19702896
+    },
+    "route": {
+     "name": "libya.route",
+     "sha256": "d1c708c1194e24ad8a853fc127bc700a0d280791745bd6908d4584406199e33e",
+     "size": 9445304
+    },
+    "search": {
+     "name": "libya.search",
+     "sha256": "3d21f228f8f56133d22a0bd45c5822f05a2212f148ec3a3a40be5f5c4b999e0d",
+     "size": 3606793
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "d2287ed934a39816530555b86251b58c97e2c240a398268e543e32837005a00a",
+      "from": "20270101T1600Z",
+      "name": "libya.areas.from-d2287ed934a3.patch",
+      "sha256": "4f54d750f7086002409eefd8dd112e2e2c518ba52820b18bee0b8e966314b245",
+      "size": 120
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "2369d97c05733287f4fffc0d82d524ad8dc3f931f3bc3c673bf8877533538e28",
+      "from": "20270101T1600Z",
+      "name": "libya.1m.from-2369d97c0573.patch",
+      "sha256": "18983c8ad4c54473c043fcf5dfa25b45cc30910b1e323677a6f595d416602476",
+      "size": 4858
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "f36ac2a1a32b768e5be6d0de1ac26eff6e9819213c8ad07f36cd6a942d809617",
+      "from": "20270101T1600Z",
+      "name": "libya.route.from-f36ac2a1a32b.patch",
+      "sha256": "07042778609c4def8d153d7cbf16ad4b389372b12b3530852b93d67c7dabf640",
+      "size": 2619
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "a9b9d2e4a8df56d86d849715359b99359b56c9e950d537dccbdc6910408e47de",
+      "from": "20270101T1600Z",
+      "name": "libya.search.from-a9b9d2e4a8df.patch",
+      "sha256": "ae4e23bdaf9168bd509538be00b884920f3d023c2c81c24a9feb2e83ae865b18",
+      "size": 604
+     }
+    ]
+   },
+   "region": "libya",
+   "release": "data-2027-01-02-r53285259353",
+   "sequenceNumber": 125403,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-02T10:00:00Z"
+  }
+ ],
+ "day": "20270102",
+ "epoch": "c4619f27128fd391",
+ "region": "libya",
+ "schema": 1
+}
