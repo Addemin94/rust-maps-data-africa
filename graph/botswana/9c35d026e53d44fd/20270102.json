@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270102T1000Z",
+   "built": "2027-01-02T10:48:01Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "botswana.1m.hxb",
+      "sha256": "fe1b3391eaa55f5ca4c80b035263a5524a8764390c929b04d2c6c4280ecb67e6",
+      "size": 19183646
+     },
+     {
+      "name": "botswana.route",
+      "sha256": "667b064fb842d2b36d9b1188a7eccb6c32b46ab6d2ff36c2b935454d8b075018",
+      "size": 6294672
+     },
+     {
+      "name": "botswana.areas",
+      "sha256": "8d0abe7c6635613114a283c823fe7664ea775ba276c58bdf9b83e49ad53b0582",
+      "size": 1819
+     },
+     {
+      "name": "botswana.search",
+      "sha256": "cdbd152645f427c48d1f5efcee3ee5090bbd0fb5b06c4861507fe0d6b143e2d9",
+      "size": 635120
+     },
+     {
+      "name": "botswana.coverage.geojson",
+      "sha256": "79b5dce2b46a87691bc931815c795d52a43690b21c72bb84d88cdc7eed9836a0",
+      "size": 48072
+     }
+    ],
+    "name": "botswana.tar.zst",
+    "sha256": "fa4dd8e9554ac0501d08e40c3a1aea3d1e4750a79a13120f2dc12f7c65ec7fe2",
+    "size": 23840947
+   },
+   "epoch": "9c35d026e53d44fd",
+   "epoch_started": "2026-12-21T08:32:28Z",
+   "files": {
+    "areas": {
+     "name": "botswana.areas",
+     "sha256": "8d0abe7c6635613114a283c823fe7664ea775ba276c58bdf9b83e49ad53b0582",
+     "size": 1819
+    },
+    "hxb": {
+     "logical_sha256": "4a909ea1dd6736e1f5f96cf0c03afca37f668e6555c2c62368cfed0111465633",
+     "name": "botswana.1m.hxb",
+     "sha256": "fe1b3391eaa55f5ca4c80b035263a5524a8764390c929b04d2c6c4280ecb67e6",
+     "size": 19183646
+    },
+    "route": {
+     "name": "botswana.route",
+     "sha256": "667b064fb842d2b36d9b1188a7eccb6c32b46ab6d2ff36c2b935454d8b075018",
+     "size": 6294672
+    },
+    "search": {
+     "name": "botswana.search",
+     "sha256": "cdbd152645f427c48d1f5efcee3ee5090bbd0fb5b06c4861507fe0d6b143e2d9",
+     "size": 635120
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "5f559f68433017d56547901c5864d99d2feb76f080a3b53c2416ec457eb85f26",
+      "from": "20270101T1600Z",
+      "name": "botswana.areas.from-5f559f684330.patch",
+      "sha256": "2a6fdaa744bba9fc74cad3b556004d1751535b85d5a20dda2f5feffc8fcceac3",
+      "size": 117
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "caf7d3c9320b8a1f9255d8257e74bffd3af8845cccdadae4d06494ebf7ed46d3",
+      "from": "20270101T1600Z",
+      "name": "botswana.1m.from-caf7d3c9320b.patch",
+      "sha256": "345b025d8b20882f2cbd5d5d06ad355827e94b186472471d663abdf5b1ca2f28",
+      "size": 4840
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "bd5c3f75e9dba9bc10d0b68ce612afd64b79438ee52a03ab7a535ce601411982",
+      "from": "20270101T1600Z",
+      "name": "botswana.route.from-bd5c3f75e9db.patch",
+      "sha256": "f8042f1206ae8282c6bed78a66f01c8f507f57037c1e8678eb1e3d0bebee46e6",
+      "size": 2490
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "d0724fad41fc2192be0b4bb93ae4c11438f48fcdc7309f3ea2f4907558d9dc7e",
+      "from": "20270101T1600Z",
+      "name": "botswana.search.from-d0724fad41fc.patch",
+      "sha256": "e33ec3ed7f379605de737708fbd41877bb6e8c30c551bd67623a56fff574a95a",
+      "size": 600
+     }
+    ]
+   },
+   "region": "botswana",
+   "release": "data-2027-01-02-r53285259353",
+   "sequenceNumber": 125403,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-02T10:00:00Z"
+  }
+ ],
+ "day": "20270102",
+ "epoch": "9c35d026e53d44fd",
+ "region": "botswana",
+ "schema": 1
+}
