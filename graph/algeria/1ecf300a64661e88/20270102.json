@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270102T1000Z",
+   "built": "2027-01-02T10:40:31Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "algeria.1m.hxb",
+      "sha256": "f5b54b683b544da057a5658c3fd0c5a3546754be990c12b9c14f8ea639d670aa",
+      "size": 66165046
+     },
+     {
+      "name": "algeria.route",
+      "sha256": "eec43e12729a454d624538540ed1026f75148bfbef26704148cc55f72c99da2c",
+      "size": 24088288
+     },
+     {
+      "name": "algeria.areas",
+      "sha256": "82b769237c69e3c4366f29fa4a2fd805464928b3ef11e30d149c373c5f9a1efb",
+      "size": 150658
+     },
+     {
+      "name": "algeria.search",
+      "sha256": "1f1add237e47e6e0e63bded7a0ab864dd30120ad96ba252c4a63cecea90d7136",
+      "size": 12550242
+     },
+     {
+      "name": "algeria.coverage.geojson",
+      "sha256": "213c4abff4752af2582f5221675dd32238e581c86597f7ac0561497ececfbd00",
+      "size": 7508
+     }
+    ],
+    "name": "algeria.tar.zst",
+    "sha256": "eaff4c6b55e0b0aa47b0f465cc52b39b6c6275328f28b83b3eddf251f8bee96f",
+    "size": 86729788
+   },
+   "epoch": "1ecf300a64661e88",
+   "epoch_started": "2026-12-21T08:19:00Z",
+   "files": {
+    "areas": {
+     "name": "algeria.areas",
+     "sha256": "82b769237c69e3c4366f29fa4a2fd805464928b3ef11e30d149c373c5f9a1efb",
+     "size": 150658
+    },
+    "hxb": {
+     "logical_sha256": "cef16d2b58761470238c6da7dc9dc8256a5e0efae662563c595e493b468fc5d4",
+     "name": "algeria.1m.hxb",
+     "sha256": "f5b54b683b544da057a5658c3fd0c5a3546754be990c12b9c14f8ea639d670aa",
+     "size": 66165046
+    },
+    "route": {
+     "name": "algeria.route",
+     "sha256": "eec43e12729a454d624538540ed1026f75148bfbef26704148cc55f72c99da2c",
+     "size": 24088288
+    },
+    "search": {
+     "name": "algeria.search",
+     "sha256": "1f1add237e47e6e0e63bded7a0ab864dd30120ad96ba252c4a63cecea90d7136",
+     "size": 12550242
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "90cc1697b30ed388f67db6ab2e45bc0d0ad0ce5d63d041c48f4bf3169c81b816",
+      "from": "20270101T1600Z",
+      "name": "algeria.areas.from-90cc1697b30e.patch",
+      "sha256": "d2b53e741492c807fac22bb654b4801111f35e6819784ae63c2b9520ba3ab1e9",
+      "size": 218
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "636dc902b3ff56e5796581a46de6821ddf9f546866dedcf570447ce5e8883b3a",
+      "from": "20270101T1600Z",
+      "name": "algeria.1m.from-636dc902b3ff.patch",
+      "sha256": "85258ec9946778a9dd5bf4dd75cd1394d2032841da1c8d932ed9f1bbf4ae69a8",
+      "size": 728098
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "57fe84a4dd60a6246ac60631a06070747282eb25be61c2a89cbd1bdbb554f195",
+      "from": "20270101T1600Z",
+      "name": "algeria.route.from-57fe84a4dd60.patch",
+      "sha256": "56dc999d298d336b9ec422de65b141ef9988c4af7ce98f187d3a79609fdb7161",
+      "size": 30819
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "b6443e4e69a165389f840de539db5d02f3b12cef793819dfef1de16ca038498f",
+      "from": "20270101T1600Z",
+      "name": "algeria.search.from-b6443e4e69a1.patch",
+      "sha256": "f085b8934c05c21f47ebf6824f4eecfd756745e9db17c0e660ecb044a4976517",
+      "size": 1967
+     }
+    ]
+   },
+   "region": "algeria",
+   "release": "data-2027-01-02-r53285259353",
+   "sequenceNumber": 125403,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-02T10:00:00Z"
+  }
+ ],
+ "day": "20270102",
+ "epoch": "1ecf300a64661e88",
+ "region": "algeria",
+ "schema": 1
+}
